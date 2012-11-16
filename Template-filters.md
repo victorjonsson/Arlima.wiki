@@ -49,7 +49,7 @@ lorem();
 
 # Article array
 
-*The article array available in the filter callback functions (all variables may be empty).*
+*The article array available in the filter callback functions (all variables may be undefined).*
 
 ````php
 'children' => array(),
@@ -67,7 +67,6 @@ lorem();
     'format' => ''
 ),
 'post_id' => 0,
-'status' => 1,
 'text' => '',
 'title' => 'Unknown',
 'title_fontsize' => 24,
