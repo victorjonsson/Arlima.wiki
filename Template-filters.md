@@ -41,13 +41,13 @@ Lorem te ipsum
 
 Lorem te ipsum
 
-## Example code
+# Example code
 
 ```php
 lorem();
 ```
 
-## Article array
+# Article array
 
 *The article array available in the filter callback functions (all variables may be empty).*
 
