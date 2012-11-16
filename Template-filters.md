@@ -4,6 +4,7 @@ In this document we will go through the different filters you can use to modify 
 - **post** - Wordpress post object (may be false if no post is connected to the article)
 - **list** - Instance of the Arlima_List object that the article belongs to
 - **content** - Empty string, this is where you put the content that you want to put in the template
+- **count** - Current article index in the list
 
 The code looks in general something like this:
 
