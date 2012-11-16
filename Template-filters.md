@@ -4,9 +4,9 @@ an array with the following variables:
 - **article** - Array with article data
 - **post** - Wordpress post object (may be false if no post is connected to the article)
 - **list** - Instance of the Arlima_List object that the article belongs to
-- **content** - Empty string, this is where you put the content the you want to put in the template
+- **content** - Empty string, this is where you put the content that you want to put in the template
 
-The code looks in general something like this
+The code looks in general something like this:
 
 ```php
 <?php
@@ -14,7 +14,7 @@ function my_xyz_callback($data) {
   $data['content'] = '...'; // The content you want to put in the template
   return $data;
 }
-add_filter('arlima_xyz', 'my_arlima_xyz_callback');
+add_filter('arlima_xyz', 'my_xyz_callback');
 ```
 
 #### arlima_article_begin
