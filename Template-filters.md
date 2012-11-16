@@ -1,5 +1,4 @@
-You can use the following filters to modify the content of an article while it's rendered. All filters has
-an array with the following variables:
+In this document we will go through the different filters you can use to modify the content of an article while it's being rendered. All filters has an array with the following variables:
 
 - **article** - Array with article data
 - **post** - Wordpress post object (may be false if no post is connected to the article)
