@@ -73,7 +73,7 @@ function my_article_image_hook( $data ) {
 add_filter('arlima_article_image', 'my_article_image_hook');
 ```
 
-When using this filter you can choose between overriding the value in $data['resized'] (which is used to
+When using this filter you can choose between overriding the value in $data\[\'resized\'\] (which is used to
 generate an IMG tag) or the value in $data['content']. Here's another example
 
 ```php
