@@ -45,11 +45,14 @@ Lorem te ipsum
 # Example code
 
 ```php
+<?php
+
 // Display publish date in top of every article
 function my_article_begin_hook( $data ) {
   $data['content'] = '<div class="article-date">Published ' .date('r', $article['publish_date']). '</div>';
   return $data;
 }
+add_action('arlima_article_end', 'my_article_begin_hook');
 
 // Load large images via wordpress cdn
 function my_article_image_hook( $data ) {
