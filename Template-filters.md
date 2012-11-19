@@ -20,7 +20,17 @@ add_filter('arlima_xyz', 'my_xyz_callback');
 
 #### arlima_article_begin
 
-Lorem te ipusm
+Filter that makes it possible to add content meant to be added to the beginning of the article. The content returned
+by the filter will be accessible in the jquery template through the variable "article_begin". Example code:
+
+```php
+// Display publish date in top of every article
+function my_article_begin_hook( $data ) {
+  $data['content'] = '<div class="article-date">Published ' .date('r', $article['publish_date']). '</div>';
+  return $data;
+}
+add_filter('arlima_article_begin', 'my_article_begin_hook');
+```
 
 #### arlima_article_end
 
@@ -44,15 +54,12 @@ Lorem te ipsum
 
 # Example code
 
+The following code example uses all of the filter provided by Arlima while rendering an article. The code
+could be placed in the file functions.php (located in your theme directory) or in another plugin.
+
 ```php
 <?php
 
-// Display publish date in top of every article
-function my_article_begin_hook( $data ) {
-  $data['content'] = '<div class="article-date">Published ' .date('r', $article['publish_date']). '</div>';
-  return $data;
-}
-add_action('arlima_article_begin', 'my_article_begin_hook');
 
 // Load large images via wordpress cdn
 function my_article_image_hook( $data ) {
@@ -62,7 +69,7 @@ function my_article_image_hook( $data ) {
   }
   return $data;
 }
-add_action('arlima_article_image', 'my_article_image_hook');
+add_filter('arlima_article_image', 'my_article_image_hook');
 
 // Show comment count
 function my_article_content_hook( $data ) {
@@ -72,7 +79,7 @@ function my_article_content_hook( $data ) {
   }
   return $data;
 }
-add_action('arlima_article_content', 'my_article_content_hook');
+add_filter('arlima_article_content', 'my_article_content_hook');
 
 // Show link to related post
 function my_article_relations_hook( $data ) {
@@ -89,7 +96,7 @@ function my_article_relations_hook( $data ) {
   }
   return $data;
 }
-add_action('arlima_article_related_content', 'my_article_relations_hook');
+add_filter('arlima_article_related_content', 'my_article_relations_hook');
 
 // Display an ad after every third article
 function my_article_end_hook( $data ) {
@@ -98,7 +105,7 @@ function my_article_end_hook( $data ) {
   }
   return $data;
 }
-add_action('arlima_article_end', 'my_article_end_hook');
+add_filter('arlima_article_end', 'my_article_end_hook');
 
 ```
 
@@ -127,5 +134,6 @@ add_action('arlima_article_end', 'my_article_end_hook');
 'title_fontsize' => 24,
 'url' => '',
 'created' => 0,
-'publish_date' => 0
+'publish_date' => 0,
+'parent' => -1
 ```
