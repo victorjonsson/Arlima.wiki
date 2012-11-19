@@ -64,10 +64,12 @@ function my_article_image_hook( $data ) {
 }
 add_action('arlima_article_image', 'my_article_image_hook');
 
-// Show stats about facebook shares in the end of every article
+// Show comment count
 function my_article_content_hook( $data ) {
   $data['content'] = arlima_link_entrywords(trim($article['text']), $article['url']);
-  $data['content'] .= '<div class="fb-likes" data-fb-share-link="'.$article['url'].'"></div>';
+  if( $data['post'] ) {
+    $data['content'] .= '<div class="comment-count">'.get_comment_count($data['post']->ID).'</div>';
+  }
   return $data;
 }
 add_action('arlima_article_content', 'my_article_content_hook');
