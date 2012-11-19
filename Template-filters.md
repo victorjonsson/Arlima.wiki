@@ -137,7 +137,7 @@ function my_article_relations_hook( $data ) {
   return $data;
 }
 add_filter('arlima_article_related_content', 'my_article_relations_hook');
-``
+```
 
 ### arlima_future_post
 
