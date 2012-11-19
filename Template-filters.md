@@ -21,7 +21,7 @@ add_filter('arlima_xyz', 'my_xyz_callback');
 
 # Filters
 
-### arlima_article_begin
+### \# arlima_article_begin
 
 With this filter you can add content that's meant to be added to the beginning of the article. The content
 returned by the filter will be accessible in the jquery template through the variable "article_begin".
@@ -39,7 +39,7 @@ add_filter('arlima_article_begin', 'my_article_begin_hook');
 <hr />
 
 
-### arlima_article_end
+### \# arlima_article_end
 
 With this filter you can add content that's meant to be added in the end of the article. The content
 returned by this filter will be accessible in the jquery template through the variable "article_end".
@@ -59,7 +59,7 @@ add_filter('arlima_article_end', 'my_article_end_hook');
 <hr />
 
 
-### arlima_article_image
+### \# arlima_article_image
 
 Use this filter to modify the presentation of image attachments related to the article. The callback will get the
 following variables, in addition to the variables that's always provided (list, article, article counter and post).
@@ -105,7 +105,7 @@ add_filter('arlima_article_image', 'my_article_image_hook');
 
 <hr />
 
-### arlima_article_content
+### \# arlima_article_content
 
 This filter can be used to modify the text content of the article.
 
@@ -124,7 +124,7 @@ add_filter('arlima_article_content', 'my_article_content_hook');
 
 <hr />
 
-### arlima_article_related_content
+### \# arlima_article_related_content
 
 This filter can be used to send content of any type related to current article to the jquery template. *(Tip: install
 the plugin [WP Related Posts](http://google.se/) and arlima will automatically take care of this for you)*
