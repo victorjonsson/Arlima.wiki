@@ -152,7 +152,7 @@ add_filter('arlima_article_related_content', 'my_article_relations_hook');
 
 <hr />
 
-### arlima_future_post
+### \# arlima_future_post
 
 This filter can be used to show a message to the user when a future posts comes up in the article list.
 Note that future posts is only included when previewing a list.
