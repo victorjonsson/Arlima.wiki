@@ -115,6 +115,7 @@ This filter can be used to send content of any type related to current article t
 the plugin [WP Related Posts](http://google.se/) and arlima will automatically take care of this for you)*
 
 ```php
+<?php
 // Show related post
 function my_article_relations_hook( $data ) {
   if( $data['post'] )  {
