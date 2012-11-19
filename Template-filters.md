@@ -36,6 +36,9 @@ function my_article_begin_hook( $data ) {
 add_filter('arlima_article_begin', 'my_article_begin_hook');
 ```
 
+<hr />
+
+
 ### arlima_article_end
 
 With this filter you can add content that's meant to be added in the end of the article. The content
@@ -52,6 +55,9 @@ function my_article_end_hook( $data ) {
 }
 add_filter('arlima_article_end', 'my_article_end_hook');
 ```
+
+<hr />
+
 
 ### arlima_article_image
 
@@ -141,7 +147,9 @@ function my_article_relations_hook( $data ) {
   return $data;
 }
 add_filter('arlima_article_related_content', 'my_article_relations_hook');
-``
+```
+
+<hr />
 
 ### arlima_future_post
 
