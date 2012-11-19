@@ -93,27 +93,11 @@ function my_article_image_hook( $data ) {
 add_filter('arlima_article_image', 'my_article_image_hook');
 ```
 
-
-### arlima_future_post 
-
-Lorem te ipsum
-
 ### arlima_article_content
 
-Lorem te ipsum
-
-### arlima_article_related_content
-
-Lorem te ipsum
-
-# Example code
-
-The following code example uses all of the filter provided by Arlima while rendering an article. The code
-could be placed in the file functions.php (located in your theme directory) or in another plugin.
+This filter can be used to modify the text content of the article.
 
 ```php
-<?php
-
 // Show comment count
 function my_article_content_hook( $data ) {
   $data['content'] = arlima_link_entrywords(trim($article['text']), $article['url']);
@@ -123,8 +107,15 @@ function my_article_content_hook( $data ) {
   return $data;
 }
 add_filter('arlima_article_content', 'my_article_content_hook');
+``
 
-// Show link to related post
+### arlima_article_related_content
+
+This filter can be used to send content of any type related to current article to the jquery template. *(Tip: install
+the plugin [WP Related Posts](http://google.se/) and arlima will automatically take care of this for you)*
+
+```php
+// Show related post
 function my_article_relations_hook( $data ) {
   if( $data['post'] )  {
     $related_post_id = get_post_meta($data['post']->ID, 'my-related-post', true);
@@ -140,8 +131,13 @@ function my_article_relations_hook( $data ) {
   return $data;
 }
 add_filter('arlima_article_related_content', 'my_article_relations_hook');
+``
 
-```
+### arlima_future_post
+
+This filter can be used to show a message to the user when a future posts comes up in the article list.
+Note that future posts is only included when previewing a list.
+
 
 <h1 id="wiki-article-array">Article array</h1>
 
