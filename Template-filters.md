@@ -1,6 +1,6 @@
 In this document we will go through the different filters you can use to modify the content of an article while it's being rendered. All filters has an array with the following variables:
 
-- **article** - Array with [article data](https://github.com/victorjonsson/Arlima/wiki/Template-filters#article-array)
+- **article** - Array with [article data](https://github.com/victorjonsson/Arlima/wiki/Template-filters#wiki-article-array)
 - **post** - Wordpress post object (may be false if no post is connected to the article)
 - **list** - Instance of the Arlima_List object that the article belongs to
 - **content** - Empty string, this is where you put the content that you want to put in the template
@@ -45,10 +45,19 @@ Lorem te ipsum
 # Example code
 
 ```php
-lorem();
+
+// Display an ad after every third article
+function my_article_begin( $data ) {
+  if( $data['count'] % 3 === 0) {
+        $data['content'] = my_cool_ad_function();
+  }
+  return $data;
+}
+add_action('arlima_article_end', 'my_article_begin');
+
 ```
 
-<h1 name="article-array">Article array</h1>
+<h1 id="wiki-article-array">Article array</h1>
 
 *The article array available in the filter callback functions (all variables may be undefined).*
 
