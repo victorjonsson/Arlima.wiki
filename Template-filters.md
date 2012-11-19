@@ -45,15 +45,55 @@ Lorem te ipsum
 # Example code
 
 ```php
+// Display publish date in top of every article
+function my_article_begin_hook( $data ) {
+  $data['content'] = '<div class="article-date">Published ' .date('r', $article['publish_date']). '</div>';
+  return $data;
+}
 
-// Display an ad after every third article
-function my_article_begin( $data ) {
-  if( $data['count'] % 3 === 0) {
-        $data['content'] = my_cool_ad_function();
+// Load large images via wordpress cdn
+function my_article_image_hook( $data ) {
+  if( $data['width'] > 300 ) {
+    $source = str_replace('http://', '', $data['source']);
+    $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
   }
   return $data;
 }
-add_action('arlima_article_end', 'my_article_begin');
+add_action('arlima_article_image', 'my_article_image_hook');
+
+// Show stats about facebook shares in the end of every article
+function my_article_content_hook( $data ) {
+  $data['content'] = arlima_link_entrywords(trim($article['text']), $article['url']);
+  $data['content'] .= '<div class="fb-likes" data-fb-share-link="'.$article['url'].'"></div>';
+  return $data;
+}
+add_action('arlima_article_content', 'my_article_content_hook');
+
+// Show link to related post
+function my_article_relations_hook( $data ) {
+  if( $data['post'] )  {
+    $related_post_id = get_post_meta($data['post']->ID, 'my-related-post', true);
+    if( $related_post_id && ($related_post = get_post($related_post_id)) ) {
+      $related_post->url = get_permlink($related_post->ID);
+      $related_post->html_comment_stats = get_comment_count($related_post->ID);
+      $data['content] = array(
+                          'single' => true,
+                          'posts' => array( $related_post )
+                        );
+    }
+  }
+  return $data;
+}
+add_action('arlima_article_related_content', 'my_article_relations_hook');
+
+// Display an ad after every third article
+function my_article_end_hook( $data ) {
+  if( $data['count'] % 3 === 0 ) {
+    $data['content'] = my_cool_ad_function();
+  }
+  return $data;
+}
+add_action('arlima_article_end', 'my_article_end_hook');
 
 ```
 
