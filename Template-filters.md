@@ -18,10 +18,12 @@ function my_xyz_callback($data) {
 add_filter('arlima_xyz', 'my_xyz_callback');
 ```
 
+# Filters
+
 #### arlima_article_begin
 
-Filter that makes it possible to add content meant to be added to the beginning of the article. The content returned
-by the filter will be accessible in the jquery template through the variable "article_begin". Example code:
+Filter that makes it possible to add content that's meant to be added to the beginning of the article. The content
+returned by the filter will be accessible in the jquery template through the variable "article_begin". Example code:
 
 ```php
 // Display publish date in top of every article
