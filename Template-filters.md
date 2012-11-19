@@ -29,8 +29,8 @@ returned by the filter will be accessible in the jquery template through the var
 ```php
 // Display the publish date in top of every article
 function my_article_begin_hook( $data ) {
-  $data['content'] = '<div class="article-date">Published ' .date('r', $article['publish_date']). '</div>';
-  return $data;
+   $data['content'] = '<div class="article-date">Published ' .date('r', $article['publish_date']). '</div>';
+   return $data;
 }
 add_filter('arlima_article_begin', 'my_article_begin_hook');
 ```
@@ -43,10 +43,10 @@ returned by this filter will be accessible in the jquery template through the va
 ```php
 // Display an ad after every third article
 function my_article_end_hook( $data ) {
-  if( $data['count'] % 3 === 0 ) {
-    $data['content'] = my_cool_ad_function();
-  }
-  return $data;
+   if( $data['count'] % 3 === 0 ) {
+      $data['content'] = my_cool_ad_function();
+   }
+   return $data;
 }
 add_filter('arlima_article_end', 'my_article_end_hook');
 ```
@@ -64,11 +64,11 @@ following variables, in addition to the variables that's always provided (list, 
 ```php
 // Load large images via wordpress cdn
 function my_article_image_hook( $data ) {
-  if( $data['width'] > 300 ) {
-    $source = str_replace('http://', '', $data['source']);
-    $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
-  }
-  return $data;
+   if( $data['width'] > 300 ) {
+      $source = str_replace('http://', '', $data['source']);
+      $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
+   }
+   return $data;
 }
 add_filter('arlima_article_image', 'my_article_image_hook');
 ```
@@ -79,22 +79,22 @@ generate an IMG tag) or the value in `$data['content']`. Here's another example
 ```php
 // Only show images to logged in users (and load large images via wordpress cdn)
 function my_article_image_hook( $data ) {
-  if( $data['width'] > 300 ) {
-    $source = str_replace('http://', '', $data['source']);
-    $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
-  }
+   if( $data['width'] > 300 ) {
+      $source = str_replace('http://', '', $data['source']);
+      $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
+   }
 
-  if( !is_user_logged_in() ) {
-    $data['content'] = '<div class="no-image">Images is only display to logged in users</div>';
-  }
+   if( !is_user_logged_in() ) {
+      $data['content'] = '<div class="no-image">Images is only displayed to logged in users</div>';
+   }
 
-  return $data;
+   return $data;
 }
 add_filter('arlima_article_image', 'my_article_image_hook');
 ```
 
 
-### arlima_future_post
+### arlima_future_post 
 
 Lorem te ipsum
 
