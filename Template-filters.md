@@ -1,4 +1,5 @@
-In this document we will go through the different filters you can use to modify the content of an article while it's being rendered. All filters has an array with the following variables:
+In this document we will go through the different filters you can use to modify the content of an article
+while it's being rendered. All filters has an array with the following variables:
 
 - **article** - Array with [article data](https://github.com/victorjonsson/Arlima/wiki/Template-filters#wiki-article-array)
 - **post** - Wordpress post object (may be false if no post is connected to the article)
@@ -23,7 +24,7 @@ add_filter('arlima_xyz', 'my_xyz_callback');
 ### arlima_article_begin
 
 With this filter you can add content that's meant to be added to the beginning of the article. The content
-returned by the filter will be accessible in the jquery template through the variable "article_begin". Example code:
+returned by the filter will be accessible in the jquery template through the variable "article_begin".
 
 ```php
 // Display the publish date in top of every article
@@ -36,11 +37,42 @@ add_filter('arlima_article_begin', 'my_article_begin_hook');
 
 ### arlima_article_end
 
-Lorem te ipsum
+With this filter you can add content that's meant to be added in the end of the article. The content
+returned by this filter will be accessible in the jquery template through the variable "article_end".
+
+```php
+// Display an ad after every third article
+function my_article_end_hook( $data ) {
+  if( $data['count'] % 3 === 0 ) {
+    $data['content'] = my_cool_ad_function();
+  }
+  return $data;
+}
+add_filter('arlima_article_end', 'my_article_end_hook');
+```
 
 ### arlima_article_image
 
-Lorem te ipsum
+Use this filter to modify the presentation of image attachments related to the article. The callback will get the
+following variables, in addition to the variables that's always provided (list, article, article counter and post)
+
+- **size_name** The name of the image size ('full', 'half' or 'third')
+- **width** The width that the image is supposed to have
+- **resized** URL to the resized image
+- **source** URL to the default attachment
+
+```php
+// Load large images via wordpress cdn
+function my_article_image_hook( $data ) {
+  if( $data['width'] > 300 ) {
+    $source = str_replace('http://', '', $data['source']);
+    $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
+  }
+  return $data;
+}
+add_filter('arlima_article_image', 'my_article_image_hook');
+```
+
 
 ### arlima_future_post
 
@@ -61,17 +93,6 @@ could be placed in the file functions.php (located in your theme directory) or i
 
 ```php
 <?php
-
-
-// Load large images via wordpress cdn
-function my_article_image_hook( $data ) {
-  if( $data['width'] > 300 ) {
-    $source = str_replace('http://', '', $data['source']);
-    $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
-  }
-  return $data;
-}
-add_filter('arlima_article_image', 'my_article_image_hook');
 
 // Show comment count
 function my_article_content_hook( $data ) {
@@ -99,15 +120,6 @@ function my_article_relations_hook( $data ) {
   return $data;
 }
 add_filter('arlima_article_related_content', 'my_article_relations_hook');
-
-// Display an ad after every third article
-function my_article_end_hook( $data ) {
-  if( $data['count'] % 3 === 0 ) {
-    $data['content'] = my_cool_ad_function();
-  }
-  return $data;
-}
-add_filter('arlima_article_end', 'my_article_end_hook');
 
 ```
 
