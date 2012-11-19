@@ -131,6 +131,7 @@ the plugin [WP Related Posts](http://google.se/) and arlima will automatically t
 
 ```php
 <?php
+
 // Show related post
 function my_article_relations_hook( $data ) {
   if( $data['post'] )  {
