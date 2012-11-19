@@ -54,7 +54,7 @@ add_filter('arlima_article_end', 'my_article_end_hook');
 ### arlima_article_image
 
 Use this filter to modify the presentation of image attachments related to the article. The callback will get the
-following variables, in addition to the variables that's always provided (list, article, article counter and post)
+following variables, in addition to the variables that's always provided (list, article, article counter and post).
 
 - **size_name** The name of the image size ('full', 'half' or 'third')
 - **width** The width that the image is supposed to have
@@ -68,6 +68,26 @@ function my_article_image_hook( $data ) {
     $source = str_replace('http://', '', $data['source']);
     $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
   }
+  return $data;
+}
+add_filter('arlima_article_image', 'my_article_image_hook');
+```
+
+When using this filter you can choose between overriding the value in $data['resized'] (which is used to
+generate an IMG tag) or the value in $data['content']. Here's another example
+
+```php
+// Only show images to logged in users (and load large images via wordpress cdn)
+function my_article_image_hook( $data ) {
+  if( $data['width'] > 300 ) {
+    $source = str_replace('http://', '', $data['source']);
+    $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
+  }
+
+  if( !is_user_logged_in() ) {
+    $data['content'] = '<div class="no-image">Images is only display to logged in users</div>';
+  }
+
   return $data;
 }
 add_filter('arlima_article_image', 'my_article_image_hook');
