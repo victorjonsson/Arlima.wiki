@@ -97,6 +97,8 @@ function my_article_image_hook( $data ) {
 add_filter('arlima_article_image', 'my_article_image_hook');
 ```
 
+<hr />
+
 ### arlima_article_content
 
 This filter can be used to modify the text content of the article.
@@ -113,6 +115,8 @@ function my_article_content_hook( $data ) {
 }
 add_filter('arlima_article_content', 'my_article_content_hook');
 ```
+
+<hr />
 
 ### arlima_article_related_content
 
@@ -137,7 +141,7 @@ function my_article_relations_hook( $data ) {
   return $data;
 }
 add_filter('arlima_article_related_content', 'my_article_relations_hook');
-```
+``
 
 ### arlima_future_post
 
