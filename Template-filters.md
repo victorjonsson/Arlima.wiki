@@ -1,6 +1,6 @@
 In this document we will go through the different filters you can use to modify the content of an article while it's being rendered. All filters has an array with the following variables:
 
-- **article** - Array with article data
+- **article** - Array with [article data](#article-array)
 - **post** - Wordpress post object (may be false if no post is connected to the article)
 - **list** - Instance of the Arlima_List object that the article belongs to
 - **content** - Empty string, this is where you put the content that you want to put in the template
@@ -8,7 +8,6 @@ In this document we will go through the different filters you can use to modify 
 
 The code looks in general something like this:
 
-<h2 name="testing">Tja..<h2>
 
 ```php
 <?php
@@ -49,7 +48,7 @@ Lorem te ipsum
 lorem();
 ```
 
-# Article array
+<h1 name="article-array">Article array</h1>
 
 *The article array available in the filter callback functions (all variables may be undefined).*
 
