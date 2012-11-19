@@ -27,6 +27,7 @@ With this filter you can add content that's meant to be added to the beginning o
 returned by the filter will be accessible in the jquery template through the variable "article_begin".
 
 ```php
+<?php
 // Display the publish date in top of every article
 function my_article_begin_hook( $data ) {
    $data['content'] = '<div class="article-date">Published ' .date('r', $article['publish_date']). '</div>';
@@ -41,6 +42,7 @@ With this filter you can add content that's meant to be added in the end of the 
 returned by this filter will be accessible in the jquery template through the variable "article_end".
 
 ```php
+<?php
 // Display an ad after every third article
 function my_article_end_hook( $data ) {
    if( $data['count'] % 3 === 0 ) {
@@ -62,6 +64,7 @@ following variables, in addition to the variables that's always provided (list, 
 - **source** URL to the default attachment
 
 ```php
+<?php
 // Load large images via wordpress cdn
 function my_article_image_hook( $data ) {
    if( $data['width'] > 300 ) {
@@ -77,6 +80,7 @@ When using this filter you can choose between overriding the value in `$data['re
 generate an IMG tag) or the value in `$data['content']`. Here's another example
 
 ```php
+<?php
 // Only show images to logged in users (and load large images via wordpress cdn)
 function my_article_image_hook( $data ) {
    if( $data['width'] > 300 ) {
@@ -98,6 +102,7 @@ add_filter('arlima_article_image', 'my_article_image_hook');
 This filter can be used to modify the text content of the article.
 
 ```php
+<?php
 // Show comment count
 function my_article_content_hook( $data ) {
   $data['content'] = arlima_link_entrywords(trim($article['text']), $article['url']);
@@ -107,7 +112,7 @@ function my_article_content_hook( $data ) {
   return $data;
 }
 add_filter('arlima_article_content', 'my_article_content_hook');
-``
+```
 
 ### arlima_article_related_content
 
