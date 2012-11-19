@@ -44,7 +44,7 @@ Lorem te ipsum
 
 # Example code
 
-```php
+```ruby
 <?php
 
 // Display publish date in top of every article
