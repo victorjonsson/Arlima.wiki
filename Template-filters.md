@@ -20,13 +20,13 @@ add_filter('arlima_xyz', 'my_xyz_callback');
 
 # Filters
 
-#### arlima_article_begin
+### arlima_article_begin
 
 With this filter you can add content that's meant to be added to the beginning of the article. The content
 returned by the filter will be accessible in the jquery template through the variable "article_begin". Example code:
 
 ```php
-// Display publish date in top of every article
+// Display the publish date in top of every article
 function my_article_begin_hook( $data ) {
   $data['content'] = '<div class="article-date">Published ' .date('r', $article['publish_date']). '</div>';
   return $data;
@@ -34,23 +34,23 @@ function my_article_begin_hook( $data ) {
 add_filter('arlima_article_begin', 'my_article_begin_hook');
 ```
 
-#### arlima_article_end
+### arlima_article_end
 
 Lorem te ipsum
 
-#### arlima_article_image
+### arlima_article_image
 
 Lorem te ipsum
 
-#### arlima_future_post
+### arlima_future_post
 
 Lorem te ipsum
 
-#### arlima_article_content
+### arlima_article_content
 
 Lorem te ipsum
 
-#### arlima_article_related_content
+### arlima_article_related_content
 
 Lorem te ipsum
 
