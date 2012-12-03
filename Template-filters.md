@@ -4,7 +4,7 @@ while it's being rendered. All filters has an array with the following variables
 - **article** - Array with [article data](https://github.com/victorjonsson/Arlima/wiki/Template-filters#wiki-article-array)
 - **post** - Wordpress post object (may be false if no post is connected to the article)
 - **list** - Instance of the Arlima_List object that the article belongs to
-- **content** - Empty string, this is where you put the content that you want to accessible in the template
+- **content** - Empty string, this is where you put the content that should be accessible in the template
 - **count** - Current article index in the list
 
 The code looks in general something like this:
