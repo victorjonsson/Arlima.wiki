@@ -4,7 +4,7 @@ while it's being rendered. All filters has an array with the following variables
 - **article** - Array with [article data](https://github.com/victorjonsson/Arlima/wiki/Template-filters#wiki-article-array)
 - **post** - Wordpress post object (may be false if no post is connected to the article)
 - **list** - Instance of the Arlima_List object that the article belongs to
-- **content** - Empty string, this is where you put the content that you want to put in the template
+- **content** - Empty string, this is where you put the content that you want to accessible in the template
 - **count** - Current article index in the list
 
 The code looks in general something like this:
@@ -41,7 +41,7 @@ add_filter('arlima_article_begin', 'my_article_begin_hook');
 
 ### \# arlima_article_end
 
-With this filter you can add content that's meant to be added in the end of the article. The content
+With this filter you can add content that's meant to be added to the end of the article. The content
 returned by this filter will be accessible in the jquery template through the variable "article_end".
 
 ```php
