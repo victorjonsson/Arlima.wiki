@@ -1,7 +1,11 @@
 
 Arlima uses jQuery templates, both in back-end (when rendering the list on your front page) and front-end (when you preview your Arlima articles in wp-admin).
 Arlima comes with one default template (*templates/article.tmpl*). The template rendering class will search after the template file in your
-theme and if not found fall back on template files located in the Arlima template directory. Here's how you create your own templates:
+theme and if not found fall back on template files located in the Arlima template directory. If you only want to modify
+a certain part of a template you probably don't need to create an entirely new template, use [the template filters](wiki/Template-filters) instead
+
+
+Here's how you create your own templates:
 
 **1)** Copy the directory named *templates* in the Arlima plugin directory to your theme.
 
