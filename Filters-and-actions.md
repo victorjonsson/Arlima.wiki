@@ -194,3 +194,33 @@ Note that future posts is only included when previewing a list.
 - [arlima_streamer_colors, arlima_streamer_images](Custom-streamers)
 - [arlima_template_paths](Custom-templates)
 - [arlima_template_css](Custom-css)
+
+
+### arlima_hidden_templates
+
+Use this filter to hide certain templates from being available in the article editor. The filter callback should
+return an array with the name of the templates that should be hidden (file name **without path and extension**)
+
+```
+function hide_some_templates($hidden) {
+    $hidden[] = 'giant'; // Hide the template named giant.tmpl
+    return $hidden;
+}
+add_filter('arlima_hidden_templates', 'hide_some_templates');
+```
+
+### arlima_template_labels
+
+By default the labels of the templates in the article editor will be the file name of the template. You can
+however use this filter if you want to label the templates with something else. The filter callback should
+return an array with the keys being the names of the templates (file name **without path and extension**) and the
+values being the label used in the article editor.
+
+```
+function my_template_labels($labels) {
+    $labels['giant'] = 'A very large article';
+    $labels['super-cool-article'] = 'A very cool looking article';
+    return $labels;
+}
+add_filter('arlima_hidden_templates', 'my_template_labels');
+```
