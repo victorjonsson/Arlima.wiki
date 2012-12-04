@@ -1,9 +1,8 @@
-When programmatically
 
 ### Usage
 
 ```
-arlima_insert_list( $list, $args=array() )
+arlima_render_list( $list, $args=array() )
 ```
 
 Will return or echo a rendered article list
@@ -35,7 +34,7 @@ function change_text_to_readmore_link($args) {
 }
 add_action('arlima_article_content-'.$filter_suffix, 'change_text_to_readmore_link');
 
-arlima_insert_list('my-list-slug', array('filter_suffix' => $filter_suffix, 'width' => 250));
+arlima_render_list('my-list-slug', array('filter_suffix' => $filter_suffix, 'width' => 250));
 ``` 
 
 [Here you can read more about the different arlima filters and actions](Filters-and-actions)
