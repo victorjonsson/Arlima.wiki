@@ -10,10 +10,16 @@ Will return or echo an article list
 
 ### Parameters
 
-**$list*** (int|string|object) — Lorem te ipsum dolor sit amet
+**$list** (int|string|object) — Either id of an article list, slug name of an article list or an instance
+of an Arlima_List object
 
-**[$args]** (array) — Lorem te ipsum dolor sit amet
+**$args** (array) *Optional* — This array contains a set of configuration options.
+
+- *width* (530) The width of your list (used to calculate the dimension of images)
+- *offset* (0) From which index in the list to start the iteration
+- *limit* (0) The maximum amount of articles that should be rendered
+- *filter_suffix* The suffix added to filters applied during the rendering of the articles
 
 ### Applying filters
 
-If you want to 
+If you want to add filters targeted only to your own rendering of the list you should add the argument 
