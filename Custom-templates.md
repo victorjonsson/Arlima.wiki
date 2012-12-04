@@ -54,6 +54,9 @@ The following variables will be present in the template file:
     // HTML string with possible child articles
     sub_articles : '...'
 
+    // HTML content supposed to be added to the beginning of the article
+    article_begin : '...'
+
     // HTML content supposed to be added to the end of the article
     article_end : '...'
 

@@ -1,5 +1,6 @@
-An article format is nothing other than a class name that will be added to the class attribute of the DIV element containing the article.
-Here's how the code could look like if you wanted to add your own formats:
+When you create an article your're able to choose a "format" for the article. An article format is nothing other
+than a class name that will be added to the class attribute of the DIV element containing the article. Here's how
+the code could look like if you wanted to add your own formats:
 
     // Format that will be possible to choose for all templates
     arlima_register_format('my-format-class', 'My format label');
