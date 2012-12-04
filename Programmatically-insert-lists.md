@@ -6,7 +6,7 @@ When programmatically
 arlima_insert_list( $list, $args=array() )
 ```
 
-Will return or echo an article list
+Will return or echo a rendered article list
 
 ### Parameters
 
@@ -18,7 +18,8 @@ of an Arlima_List object
 - *width* (530) The width of your list (used to calculate image dimensions)
 - *offset* (0) From which index in the list to start the iteration
 - *limit* (0) The maximum amount of articles that should be rendered
-- *filter_suffix* The suffix added to filters applied during the rendering of the articles
+- *filter_suffix* ('') The suffix added to filters applied during the rendering of the articles
+- *echo* (true) Whether or not to return or echo the rendered list
 
 ### Applying filters
 
