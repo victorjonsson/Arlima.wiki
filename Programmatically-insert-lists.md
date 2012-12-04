@@ -25,7 +25,7 @@ of an Arlima_List object
 
 If you want to add filters targeted only to your own rendering of the list you should add the argument *filter_suffix*. Example:
 
-```
+```php
 <?php
 
 $filter_suffix = 'my-list';
@@ -33,9 +33,9 @@ function change_text_to_readmore_link($args) {
   $args['content'] = '<p>Read more...</p>';
   return $args;
 }
-add_action('arlima_article_text-'.$filter_suffix, 'change_text_to_readmore_link');
+add_action('arlima_article_content-'.$filter_suffix, 'change_text_to_readmore_link');
 
-arlima_insert_lit('my-list-slug', array('filter_suffix' => $filter_suffix, 'width' => 250));
+arlima_insert_list('my-list-slug', array('filter_suffix' => $filter_suffix, 'width' => 250));
 ``` 
 
 [Here you can read more about the different arlima filters and actions](Filters-and-actions)
