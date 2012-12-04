@@ -1,8 +1,10 @@
 
-Arlima uses jQuery templates, both in back-end (when rendering the list on your front page) and front-end (when you preview your Arlima articles in wp-admin).
-Arlima comes with one default template (*templates/article.tmpl*). The template rendering class will search after the template file in your
-theme and if not found fall back on template files located in the Arlima template directory. If you only want to modify
-a certain part of a template you probably don't need to create an entirely new template, use [the template filters](Template-filters) instead
+Arlima uses jQuery templates, both in back-end (when rendering the list on your front page) and
+front-end (when you preview your Arlima articles in wp-admin). Arlima comes with two default templates
+(templates/article.tmpl and templates/giant.tmpl). The template rendering class will search for the template
+file in your theme and if not found fall back on template files located in the Arlima template directory.
+If you only want to modify a certain part of a template you probably don't need to create an entirely
+new template, use [the template filters](Template-filters) instead
 
 
 Here's how you create your own templates:
@@ -90,6 +92,9 @@ Here you can read more about jQuery TMPL:
 
 - [jQuery TMPL](http://api.jquery.com/jquery.tmpl/)
 - [jQuery TMPL PHP](https://github.com/xyu/jquery-tmpl-php)
+
+
+### Combining template files
 
 We have added a template function that makes it possible to include a template within another template, making
 it possible to reuse your template code. The function is called like *\{\{include parts/my-template-footer.tmpl\}\}*.
