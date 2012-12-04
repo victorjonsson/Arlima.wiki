@@ -15,7 +15,7 @@ of an Arlima_List object
 
 **$args** (array) *Optional* — This array contains a set of configuration options.
 
-- *width* (530) The width of your list (used to calculate the dimension of images)
+- *width* (530) The width of your list (used to calculate image dimensions)
 - *offset* (0) From which index in the list to start the iteration
 - *limit* (0) The maximum amount of articles that should be rendered
 - *filter_suffix* The suffix added to filters applied during the rendering of the articles
