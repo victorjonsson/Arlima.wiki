@@ -10,7 +10,7 @@ Welcome to the Arlima wiki!
 
 - [Custom CSS](wiki/Custom-css)
 - [Creating custom templates](wiki/Custom-templates)
-- [Hooks and filters](wiki/Filters-and-actions)
+- [Filters and actions](wiki/Filters-and-actions)
 - [Programmatically insert article lists](wiki/Programmatically-insert-lists)
 - [Customized streamers](wiki/Custom-streamers)
 - [Article formats](wiki/Custom-formats)

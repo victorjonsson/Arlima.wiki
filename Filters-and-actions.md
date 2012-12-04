@@ -195,6 +195,8 @@ Note that future posts is only included when previewing a list.
 - [arlima_template_paths](Custom-templates)
 - [arlima_template_css](Custom-css)
 
+<hr />
+
 
 ### arlima_hidden_templates
 
@@ -208,6 +210,8 @@ function hide_some_templates($hidden) {
 }
 add_filter('arlima_hidden_templates', 'hide_some_templates');
 ```
+
+<hr />
 
 ### arlima_template_labels
 
