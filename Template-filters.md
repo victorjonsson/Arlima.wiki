@@ -186,3 +186,11 @@ Note that future posts is only included when previewing a list.
 'publish_date' => 0,
 'parent' => -1
 ```
+
+# Other filters and actions
+
+- [arlima_post_search](Modified-search)
+- [arlima_save_list](Cache-management)
+- [arlima_streamer_colors, arlima_streamer_images](Custom-streamers)
+- [arlima_template_paths](Custom-templates)
+- [arlima_template_css](Custom-css)
