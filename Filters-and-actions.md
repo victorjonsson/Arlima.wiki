@@ -73,7 +73,7 @@ following variables, in addition to the variables that's always provided (list, 
 <?php
 // Load large images via wordpress cdn
 function my_article_image_hook( $data ) {
-   if( $data['width'] > 300 ) {
+   if( $data['source'] && $data['width'] > 300 ) {
       $source = str_replace('http://', '', $data['source']);
       $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
    }
@@ -89,15 +89,17 @@ generate an IMG tag) or the value in `$data['content']`. Here's another example
 <?php
 // Only show images to logged in users (and load large images via wordpress cdn)
 function my_article_image_hook( $data ) {
-   if( $data['width'] > 300 ) {
-      $source = str_replace('http://', '', $data['source']);
-      $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
-   }
+   if( $data['source'] ) {  // make sure we have an image
 
-   if( !is_user_logged_in() ) {
-      $data['content'] = '<div class="no-image">Images is only displayed to logged in users</div>';
-   }
+     if( $data['width'] > 300 ) {
+        $source = str_replace('http://', '', $data['source']);
+        $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
+     }
 
+     if( !is_user_logged_in() ) {
+        $data['content'] = '<div class="no-image">Images is only displayed to logged in users</div>';
+     }
+   }      
    return $data;
 }
 add_filter('arlima_article_image', 'my_article_image_hook');
