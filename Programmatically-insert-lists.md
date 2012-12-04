@@ -3,7 +3,7 @@ When programmatically
 ### Usage
 
 ```
-arlima_insert_list( $list, $args )
+arlima_insert_list( $list, $args=array() )
 ```
 
 Will return or echo an article list
