@@ -94,7 +94,7 @@ Here you can read more about jQuery TMPL:
 - [jQuery TMPL PHP](https://github.com/xyu/jquery-tmpl-php)
 
 
-### Combining template files
+## Combining template files
 
 We have added a template function that makes it possible to include a template within another template, making
 it possible to reuse your template code. The function is called like *\{\{include parts/my-template-footer.tmpl\}\}*.
