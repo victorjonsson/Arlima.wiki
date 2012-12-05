@@ -48,12 +48,12 @@ than administrators can modify the article.
 
 **16)** Container where you search for wordpress posts that you then drag to your list.
 
-**17)** Container where you can find som empty article templates that you can drag to your list to start
+**17)** Container where you can find some empty article templates that you can drag to your list to start
 off with when you're about to create a new article.
 
 **18)** The article currently being edited.
 
-**19)** An article list. The list currently being edited will have light blue background color.
+**19)** An article list. The list currently being edited will have a light blue background color.
 
 **20)** Click on this link to get a preview of the entire list (see section 2)
 
