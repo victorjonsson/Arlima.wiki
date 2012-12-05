@@ -30,7 +30,7 @@ returned by the filter will be accessible in the jquery template through the var
 <?php
 // Display the publish date in top of every article
 function my_article_begin_hook( $data ) {
-   $date = date('D d, M Y', $article['publish_date']);
+   $date = date('D d, M Y', $data['article']['publish_date']);
    $data['content'] = sprintf('<div class="article-date">Published %s</div>', $date);
    return $data;
 }
