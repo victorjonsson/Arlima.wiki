@@ -3,7 +3,7 @@ arlima_render_list( $list, $args=array() )
 ```
 
 Will return or echo an article list
- 
+
 
 ### Parameters
 

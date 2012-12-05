@@ -63,4 +63,4 @@ of this list. Click on the green symbol to reload the list.
 **22)** Saves the current list setup so that the lists currently added to the editor will be opened the next
 time you visit the list manager.
 
-**23)** Reloads all lists.
+**23)** Reloads all lists added to the editor.
