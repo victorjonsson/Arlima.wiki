@@ -1,4 +1,3 @@
-
 Arlima uses jQuery templates, both in back-end (when rendering the list on your front page) and
 front-end (when you preview your Arlima articles in wp-admin). Arlima comes with two default templates
 (templates/article.tmpl and templates/giant.tmpl). The template rendering class will search for the template
