@@ -116,7 +116,7 @@ This filter can be used to modify the text content of the article.
 <?php
 // Show comment count
 function my_article_content_hook( $data ) {
-  $data['content'] = arlima_link_entrywords(trim($article['text']), $article['url']);
+  $data['content'] = arlima_link_entrywords(trim($data['article']['text']), $data['article']['url']);
   if( $data['post'] ) {
     $num_comments = get_comment_count($data['post']->ID);
     $data['content'] .= sprintf('<div class="comment-count">%s</div>', $num_comments);
