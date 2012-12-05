@@ -164,7 +164,7 @@ Note that future posts is only included when previewing a list.
 
 *The article array available in the filter callback functions (all variables may be undefined).*
 
-````php
+```js
 'children' => array(),
 'id' => 0,
 'image' => '',
@@ -205,7 +205,8 @@ Note that future posts is only included when previewing a list.
 Use this filter to hide certain templates from being available in the article editor. The filter callback should
 return an array with the name of the templates that should be hidden (file name **without path and extension**)
 
-```
+```php
+<?php
 function hide_some_templates($hidden) {
     $hidden[] = 'giant'; // Hide the template named giant.tmpl
     return $hidden;
@@ -222,7 +223,8 @@ however use this filter if you want to label the templates with something else. 
 return an array with the keys being the names of the templates (file name **without path and extension**) and the
 values being the label used in the article editor.
 
-```
+```php
+<?php
 function my_template_labels($labels) {
     $labels['giant'] = 'A very large article';
     $labels['super-cool-article'] = 'A very cool looking article';
