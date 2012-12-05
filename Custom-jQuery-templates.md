@@ -13,6 +13,7 @@ Here's how you create your own templates:
 **2)** Rename the file article.tmpl located in the copied template directory to something suitable, the file must have the extension *.tmpl*.
 The following variables will be present in the template file:
 
+```js
     // Object containing some info describing the configuration
     // of this particular article
     container : {
@@ -77,14 +78,16 @@ The following variables will be present in the template file:
             ....
         ]
     }
+```
 
 **3)** Add the following code to the file *functions.php* located in your theme directory:
 
+```php
     add_filter('arlima_template_paths', function($paths) {
         array_unshift($paths, __DIR__.'/templates/');
         return $paths;
     });
-
+```
 
 You can have several different templates, you select which template to use when you create the article list (wp-admin/ -> Article lists -> Edit).
 Here you can read more about jQuery TMPL:
@@ -97,4 +100,3 @@ Here you can read more about jQuery TMPL:
 
 We have added a template function that makes it possible to include a template within another template, making
 it possible to reuse your template code. The function is called like *\{\{include parts/my-template-footer.tmpl\}\}*.
-You can read more about this in the default template that comes together with the Arlima plugin.
