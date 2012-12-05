@@ -4,7 +4,7 @@ Welcome to the Arlima wiki!
 
 - [Publishing article lists](wiki/Publishing-article-lists)
 - [Interface walkthrough](wiki/Interface-walkthrough)
-- [Keyboard shortcuts in the list editor](wiki/Keyboard-shortcuts)
+- [Keyboard shortcuts in the list manager](wiki/Keyboard-shortcuts)
 
 
 #### Developer manual
