@@ -1,5 +1,10 @@
 There are several php functions that you can use in your theme to write a custom page template. 
 
+**Related reading**
+
+- [Filters and actions](wiki/Filters-and-actions)
+- [Creating custom jQuery templates](wiki/Custom-jQuery-templates)
+
 ## Template functions
 
 ##### get_the_arlima_list() : *Arlima_List*
