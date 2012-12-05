@@ -21,14 +21,14 @@ get_header();
         
             <?php if( has_arlima_list() && is_arlima_preview() ): ?>
                 <p class="arlima-preview-notice arlima-edit-list">
-                    This is a preview of article list &quot;<?php echo get_the_arlima_list()->getTitle() ?>&quot;
+                    This is a preview of article list 
+                    &quot;<?php echo get_the_arlima_list()->getTitle() ?>&quot;
                     <a href="<?php the_permalink() ?>">Click here to reload latest published version</a>
                 </p>
             <?php elseif( has_arlima_list() ): ?>
                 <?php arlima_edit_link(); ?>
             <?php endif; ?>
-        
-        
+                
             <div class="arlima-content">
                 <?php the_content(); ?>
             </div>
