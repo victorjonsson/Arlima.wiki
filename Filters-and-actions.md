@@ -30,7 +30,8 @@ returned by the filter will be accessible in the jquery template through the var
 <?php
 // Display the publish date in top of every article
 function my_article_begin_hook( $data ) {
-   $data['content'] = sprintf('<div class="article-date">Published %s</div>', date('r', $article['publish_date']));
+   $date = date('D d, M Y', $article['publish_date']);
+   $data['content'] = sprintf('<div class="article-date">Published %s</div>', $date);
    return $data;
 }
 add_filter('arlima_article_begin', 'my_article_begin_hook');
@@ -117,7 +118,8 @@ This filter can be used to modify the text content of the article.
 function my_article_content_hook( $data ) {
   $data['content'] = arlima_link_entrywords(trim($article['text']), $article['url']);
   if( $data['post'] ) {
-    $data['content'] .= sprintf('<div class="comment-count">%s</div>', get_comment_count($data['post']->ID));
+    $num_comments = get_comment_count($data['post']->ID);
+    $data['content'] .= sprintf('<div class="comment-count">%s</div>', $num_comments);
   }
   return $data;
 }
