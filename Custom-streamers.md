@@ -5,16 +5,16 @@ The "Streamer" is what we call a line of text or an image that's positioned abov
 By default you get a wide variety of background colors to choose from. You can how ever add your own colors by using
 the filter &quot;arlima\_streamer\_colors&quot; in file *functions.php* located in the theme directory. Your code might look something like:
 
-    add_filter('arlima_streamer_colors', function($default_colors) {
-        $my_colors = array(
-                '007fc2', // blue
-                'b22e2a', // red
-                'E2E2E2', // gray
-                '894b94' // purple
-            );
-
-        return array_merge($default_colors, $my_colors);
-    });
+```php
+<?php
+add_filter('arlima_streamer_colors', function($default_colors) {
+    $colors[] = '007fc2'; // red
+    $colors[] = 'b22e2a'; // red
+    $colors[] = 'E2E2E2'; // gray
+    $colors[] = '894b94'; // purple
+    return $colors;
+});
+```
 
 ## Adding your own streamer images
 
