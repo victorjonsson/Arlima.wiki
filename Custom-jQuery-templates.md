@@ -14,75 +14,78 @@ Here's how you create your own templates:
 The following variables will be present in the template file:
 
 ```js
-    // Object containing some info describing the configuration
-    // of this particular article
-    container : {
-        id : 'id of this article'
-        class : 'class names that describes how this article is configured'
-    }
+// Object containing some info describing the configuration
+// of this particular article
+container : {
+    id : 'id of this article'
+    class : 'class names that describes how this article is configured'
+}
 
-    // Object containing article text content
-    article : {
-        title : 'The title of this article'
-        url : 'The URL of this article'
-        html_title : 'The title of this article as html',
-        html_text : 'The text content of this article'
-    }
+// Object containing article text content
+article : {
+    title : 'The title of this article'
+    url : 'The URL of this article'
+    html_title : 'The title of this article as html',
+    html_text : 'The text content of this article'
+}
 
-    // Object describing a streamer. This variable will be false if you
-    // haven't chosen a streamer for this article
-    streamer : {
-        type : 'the type of streamer you have selected (text|image|extra)',
-        style : 'inline css, will only be present if you have chosen a custom streamer',
-        content : 'the html content of the streamer'
-    }
+// Object describing a streamer. This variable will be false if you
+// haven't chosen a streamer for this article
+streamer : {
+    type : 'the type of streamer you have selected (text|image|extra)',
+    style : 'inline css, will only be present if you have chosen a custom streamer',
+    content : 'the html content of the streamer'
+}
 
-    // Object containing image data. This variable will be false if
-    // you haven't chosen an image for this article
-    image : {
-        html : 'HTML tag for this image, see the default template for instructions',
-        src : 'URL for this image', // only available when template is rendered with javascript in wp-admin
-        url : 'URL for this image', // only available when template is rendered with php
-        image_class :'Suggested class name for this image',
-        image_size : 'The name of the size of this image'
-    }
+// Object containing image data. This variable will be false if
+// you haven't chosen an image for this article
+image : {
+    html : 'HTML tag for this image, see the default template for instructions',
+    src : 'URL for this image', // only available when template is rendered with javascript in wp-admin
+    url : 'URL for this image', // only available when template is rendered with php
+    image_class :'Suggested class name for this image',
+    image_size : 'The name of the size of this image'
+}
 
-    // Boolean telling us if this particular article is a child article
-    is_child : true|false
 
-    // Boolean telling us if this article is a child article and that it has siblings
-    is_child_split : true|false
+// Boolean telling us if this particular article is a child article
+is_child : true|false
 
-    // HTML string with possible child articles
-    sub_articles : '...'
+// Boolean telling us if this article is a child article and that it has siblings
+is_child_split : true|false
 
-    // HTML content supposed to be added to the beginning of the article
-    article_begin : '...'
+// HTML string with possible child articles
+sub_articles : '...'
 
-    // HTML content supposed to be added to the end of the article
-    article_end : '...'
+// HTML content supposed to be added to the beginning of the article
+article_begin : '...'
 
-    // Object with related articles. This variable is false if not articles is related
-    related : {
-        // Boolean that is true if we only have one related article, will be
-        // false if we have several related articles
-        is_single : true|false,
+// HTML content supposed to be added to the end of the article
+article_end : '...'
 
-        // Array with related articles
-        posts : [
-            {
-                post_title : 'Title of the related article',
-                url : 'URL of the related article',
-                html_comment_stats : 'HTML string with information about the number of comments'
-            },
-            ....
-        ]
-    }
+// Object with related articles. This variable is false if not articles is related
+related : {
+    // Boolean that is true if we only have one related article, will be
+    // false if we have several related articles
+    is_single : true|false,
+
+    // Array with related articles
+    posts : [
+        {
+            post_title : 'Title of the related article',
+            url : 'URL of the related article',
+            html_comment_stats : 'HTML string with information about the number of comments'
+        },
+        ....
+    ]
+}
+
 ```
 
 **3)** Add the following code to the file *functions.php* located in your theme directory:
 
 ```php
+<?php
     add_filter('arlima_template_paths', function($paths) {
         array_unshift($paths, __DIR__.'/templates/');
         return $paths;
