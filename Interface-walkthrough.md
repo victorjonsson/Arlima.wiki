@@ -12,7 +12,7 @@ the drop down menu will be added to the list editor.
 
 **3)** Opens up a new window with a preview of the entire list that's currently being edited. The list
 has to be [related to a wordpress page](Publishing-article-lists) if it should be possible to preview.
-*(Keyboard shortcut ctrl+v on windows and cmd+v on MacOS X)*
+*(Keyboard shortcut ctrl+l on windows and cmd+l on MacOS X)*
 
 **4)** Saves currently edit list *(Keyboard shortcut ctrl+s on windows and cmd+s on MacOS X)*
 
