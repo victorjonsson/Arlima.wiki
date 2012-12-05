@@ -92,14 +92,14 @@ generate an IMG tag) or the value in `$data['content']`. Here's another example
 function my_article_image_hook( $data ) {
    if( $data['source'] ) {  // make sure we have an image
 
-     if( $data['width'] > 300 ) {
+     if( !is_user_logged_in() ) {
+        $data['content'] = '<div class="no-image">Images is only displayed to logged in users</div>';
+     }
+     elseif( $data['width'] > 300 ) {
         $source = str_replace('http://', '', $data['source']);
         $data['resized'] = sprintf('http://i0.wp.com/%s?w=%d', $source, $data['width']);
      }
 
-     if( !is_user_logged_in() ) {
-        $data['content'] = '<div class="no-image">Images is only displayed to logged in users</div>';
-     }
    }      
    return $data;
 }
