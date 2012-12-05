@@ -1,5 +1,4 @@
-
-### How do I use a list as front page?
+### How do I display an article list on my front page?
 
 Lorem te ipsum
 
