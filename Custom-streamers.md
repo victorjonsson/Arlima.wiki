@@ -20,12 +20,12 @@ add_filter('arlima_streamer_colors', function($default_colors) {
 
 You can use the filter &quot;arlima\_streamer\_images&quot; if you want to add your own streamer images. The code might look something like:
 
-    add_filter('arlima_streamer_images', function($default_streamers) {
-        $theme_url = get_stylesheet_directory_uri();
-        $my_streamers =  array(
-                    $theme_url . '/images/my-cool-streamer.png',
-                    $theme_url . '/images/another-cool-streamer.png'
-                );
-
-        return array_merge($default_streamers, $my_streamers);
-    });
+```php
+<?php
+add_filter('arlima_streamer_images', function($streamers) {
+    $theme_url = get_stylesheet_directory_uri();
+    $streamers[] = $theme_url . '/images/my-cool-streamer.png';
+    $streamers[] = $theme_url . '/images/another-cool-streamer.png';
+    return $streamers;
+});
+```
