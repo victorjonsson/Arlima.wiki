@@ -30,7 +30,7 @@ returned by the filter will be accessible in the jquery template through the var
 <?php
 // Display the publish date in top of every article
 function my_article_begin_hook( $data ) {
-   $data['content'] = '<div class="article-date">Published ' .date('r', $article['publish_date']). '</div>';
+   $data['content'] = sprintf('<div class="article-date">Published %s</div>', date('r', $article['publish_date']));
    return $data;
 }
 add_filter('arlima_article_begin', 'my_article_begin_hook');
@@ -75,7 +75,7 @@ following variables, in addition to the variables that's always provided (list, 
 function my_article_image_hook( $data ) {
    if( $data['source'] && $data['width'] > 300 ) {
       $source = str_replace('http://', '', $data['source']);
-      $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
+      $data['resized'] = sprintf('http://i0.wp.com/%s?w=%d', $source, $data['width']);
    }
    return $data;
 }
@@ -93,7 +93,7 @@ function my_article_image_hook( $data ) {
 
      if( $data['width'] > 300 ) {
         $source = str_replace('http://', '', $data['source']);
-        $data['resized'] = 'http://i0.wp.com/'.$source.'?w='.$data['width'];
+        $data['resized'] = sprintf('http://i0.wp.com/%s?w=%d', $source, $data['width']);
      }
 
      if( !is_user_logged_in() ) {
@@ -117,7 +117,7 @@ This filter can be used to modify the text content of the article.
 function my_article_content_hook( $data ) {
   $data['content'] = arlima_link_entrywords(trim($article['text']), $article['url']);
   if( $data['post'] ) {
-    $data['content'] .= '<div class="comment-count">'.get_comment_count($data['post']->ID).'</div>';
+    $data['content'] .= sprintf('<div class="comment-count">%s</div>', get_comment_count($data['post']->ID));
   }
   return $data;
 }
