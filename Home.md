@@ -22,4 +22,5 @@ Welcome to the Arlima wiki!
 
 #### Misc
 
-- [Extending arlima](wiki/Extending-arlima)
+- [Using other plugins together with Arlima](wiki/Extending-arlima)
+- [FAQ](wiki/FAQ)
