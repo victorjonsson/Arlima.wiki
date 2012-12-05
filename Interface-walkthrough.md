@@ -60,7 +60,7 @@ off with when you're about to create a new article.
 **21)** Click on the version number to open a drop down menu that lets you navigate between older versions
 of this list. Click on the green symbol to reload the list.
 
-**22)** Saves the current list setup so that the list currently added to the editor will be opened the next
+**22)** Saves the current list setup so that the lists currently added to the editor will be opened the next
 time you visit the list manager.
 
 **23)** Reloads all lists.
