@@ -6,16 +6,15 @@ a static front page. [Here you can read more about how to create article lists a
 <hr />
 ### How do I remove the page title above the article list?
 
-You need to modify the page template in your theme (this is usually page.php). Here's an example code
-that only displays the title incase it doesn't exist a list.
+You need to modify the page template in your theme (this is usually the file named page.php). Here's an example code that only displays the title incase it doesn't exist an article list.
 
-````php
+```php
 <?php if( !has_arlima_list() ): ?>
   <header>
     <h1><?php the_title(); ?></h1>
   </header>
 <?php endif; ?>
-````
+```
 
 <hr />
 ### Can I use actions or filters to modify the content in my articles?
