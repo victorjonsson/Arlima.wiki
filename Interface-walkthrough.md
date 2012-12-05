@@ -1,6 +1,6 @@
 ![List Manager](list-manager.png)
 
-> Notice that some of the features in the article form may be hidden if not supported by the
+> Notice! Some of the features in the article form may be hidden if not supported by the
 template used in the article
 
 **1)** Drop down with all article lists. Press on the button "add" and the currently chosen list in
