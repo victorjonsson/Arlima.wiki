@@ -10,7 +10,8 @@ Welcome to the Arlima wiki!
 #### Developer manual
 
 - [Custom CSS](wiki/Custom-css)
-- [Creating custom templates](wiki/Custom-templates)
+- [Writing a custom page template](wiki/Writing-a-custom-page-template)
+- [Creating custom jQuery templates](wiki/Custom-templates)
 - [Filters and actions](wiki/Filters-and-actions)
 - [Programmatically insert article lists in your template](wiki/Programmatically-insert-lists)
 - [Customized streamers](wiki/Custom-streamers)
