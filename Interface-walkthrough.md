@@ -1,7 +1,7 @@
-<img src="list-editor.png" alt="arlima" />
+<img src="list-manager.png" alt="arlima" />
 
-*Notice that some of the features in the article form may be hidden depending on what is
-supported by the template used in the article**
+*Notice that some of the features in the article form may be hidden if not supported by the
+template used in the article**
 
 **1)** Drop down with all article lists. Press on the button "add" and the currently chosen list in
 the drop down menu will be added to the list manager.
@@ -62,3 +62,5 @@ of this list. Click on the green symbol to reload the list.
 
 **22)** Saves the current list setup so that the list currently added to the editor will be opened the next
 time you visit the list manager.
+
+**23)** Reloads all lists.
