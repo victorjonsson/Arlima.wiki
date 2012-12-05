@@ -1,6 +1,6 @@
 There are several php functions that you can use in your theme to write a custom page template. 
 
-**Related reading**
+**Related reading:**
 
 - [Filters and actions](wiki/Filters-and-actions)
 - [Creating custom jQuery templates](wiki/Custom-jQuery-templates)
