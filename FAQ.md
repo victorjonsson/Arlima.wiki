@@ -1,7 +1,20 @@
 ### How do I display an article list on my front page?
 
-Lorem te ipsum
+Go to Settings -> Reading in wp-admin and choose the page that you have related your article list to as 
+a static front page. [Here you can read more about how to creating lists and relating them to pages](Publishing-article-lists) 
 
+<hr />
 ### How do I remove the page title above the article list?
 
 Lorem te ipsum
+
+<hr />
+### Can I use actions or filters to modify the content in my articles?
+
+Yes, of course! [Click here to read more](Filters-and-actions)
+
+<hr />
+### None of the filters is helping me. Is there a way to create my own article templates?
+
+Yes, of course! [Click here to read more](Custom-jQuery-templates)
+ 
