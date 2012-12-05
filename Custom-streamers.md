@@ -7,13 +7,14 @@ the filter &quot;arlima\_streamer\_colors&quot; in file *functions.php* located 
 
 ```php
 <?php
-add_filter('arlima_streamer_colors', function($default_colors) {
+function my_streamer_colors($colors) {
     $colors[] = '007fc2'; // red
     $colors[] = 'b22e2a'; // red
     $colors[] = 'E2E2E2'; // gray
     $colors[] = '894b94'; // purple
     return $colors;
-});
+}
+add_filter('arlima_streamer_colors', 'my_streamer_colors');
 ```
 
 ## Adding your own streamer images
@@ -22,10 +23,11 @@ You can use the filter &quot;arlima\_streamer\_images&quot; if you want to add y
 
 ```php
 <?php
-add_filter('arlima_streamer_images', function($streamers) {
+function my_streamer_images($streamers) {
     $theme_url = get_stylesheet_directory_uri();
     $streamers[] = $theme_url . '/images/my-cool-streamer.png';
     $streamers[] = $theme_url . '/images/another-cool-streamer.png';
     return $streamers;
-});
+}
+add_filter('arlima_streamer_images', 'my_streamer_images');
 ```
