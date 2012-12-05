@@ -3,6 +3,7 @@ Welcome to the Arlima wiki!
 #### User manual
 
 - [Publishing article lists](wiki/Publishing-article-lists)
+- [Interface walkthrough](wiki/Interface-walkthrough)
 - [Keyboard shortcuts in the list editor](wiki/Keyboard-shortcuts)
 
 
@@ -11,7 +12,7 @@ Welcome to the Arlima wiki!
 - [Custom CSS](wiki/Custom-css)
 - [Creating custom templates](wiki/Custom-templates)
 - [Filters and actions](wiki/Filters-and-actions)
-- [Programmatically insert article lists](wiki/Programmatically-insert-lists)
+- [Programmatically insert article lists in your template](wiki/Programmatically-insert-lists)
 - [Customized streamers](wiki/Custom-streamers)
 - [Article formats](wiki/Custom-formats)
 - [Cache management](wiki/Cache-management)
