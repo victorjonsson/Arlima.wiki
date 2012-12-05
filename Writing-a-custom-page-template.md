@@ -1,5 +1,19 @@
-There are several php functions that you can use in your theme to write a custom page template.
+There are several php functions that you can use in your theme to write a custom page template. 
 
+## Template functions
+
+##### get_the_arlima_list() : Arlima_List|false
+
+Returns the article list related to currently visited page. Will return false if we're not visiting a page
+or if the the page doesn't have a related article list.
+
+#####  has_arlima_list() : Boolean
+
+Tells whether or not we're visiting a page that has a related article list. 
+
+#### arlima_render_list( $list, $args=array() ) : String
+
+This function is not needed unless your're [programmatically rendering the list](Programmatically-inser-lists)
 
 ## Example code
 Here is piece of example code for a custom page template that you can use in your theme. Name the file page-arlima.php
