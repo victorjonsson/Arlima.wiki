@@ -1,4 +1,8 @@
-Here is example code for a custom page template that you can use in your theme. Name the file page-arlima.php
+There are several php functions that you can use in your theme to write a custom page template.
+
+
+## Example code
+Here is piece of example code for a custom page template that you can use in your theme. Name the file page-arlima.php
 
 ```
 <?php
