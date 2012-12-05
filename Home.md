@@ -25,3 +25,12 @@ Welcome to the Arlima wiki!
 
 - [Using other plugins together with Arlima](wiki/Extending-arlima)
 - [FAQ](wiki/FAQ)
+
+
+#### Some websites using this plugin
+
+- http://www.sportnu.se/
+- http://www.vk.se/
+- http://www.folkbladet.nu/
+- http://hajfi.se/
+- http://victorjonsson.se/
