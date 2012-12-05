@@ -143,7 +143,7 @@ function my_article_relations_hook( $data ) {
     if( $related_post_id && ($related_post = get_post($related_post_id)) ) {
       $related_post->url = get_permlink($related_post->ID);
       $related_post->html_comment_stats = get_comment_count($related_post->ID);
-      $data['content] = array(
+      $data['content'] = array(
                           'single' => true,
                           'posts' => array( $related_post )
                         );
