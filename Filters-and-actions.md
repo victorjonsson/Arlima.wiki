@@ -68,7 +68,7 @@ following variables, in addition to the variables that's always provided (list, 
 - **size_name** The name of the image size ('full', 'half' or 'third')
 - **width** The width that the image is supposed to have
 - **resized** URL to the resized image
-- **source** URL to the default attachment
+- **source** URL to the default attachment (will be false if no image is attached)
 
 ```php
 <?php
