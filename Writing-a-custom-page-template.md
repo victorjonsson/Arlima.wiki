@@ -7,7 +7,7 @@ There are several php functions that you can use in your theme to write a custom
 
 ## Template functions
 
-##### get_the_arlima_list() : *Arlima_List*
+##### get_arlima_list() : *Arlima_List*
 
 Returns the article list related to currently visited page. Will return false if we're not visiting a page
 or if the the page doesn't have a related article list.
