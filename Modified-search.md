@@ -2,6 +2,7 @@ You can modify the functionality of the post search in Arlima admin. This is an 
 whether or not to display posts written by the author Johnny when searching for posts in Arlima admin.
 
 ```php
+<?php
 function my_post_search_hook() {
     arlima_modify_post_search('my_post_search_form', 'my_post_search_modification');
 }
