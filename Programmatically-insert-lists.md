@@ -24,7 +24,6 @@ If you want to add filters targeted only to your own rendering of the list you s
 
 ```php
 <?php
-
 $filter_suffix = 'my-list';
 function change_text_to_readmore_link($args) {
   $args['content'] = '<p>Read more...</p>';
@@ -33,6 +32,7 @@ function change_text_to_readmore_link($args) {
 add_action('arlima_article_content-'.$filter_suffix, 'change_text_to_readmore_link');
 
 arlima_render_list('my-list-slug', array('filter_suffix' => $filter_suffix, 'width' => 250));
-``` 
+
+```
 
 [Here you can read more about the different arlima filters and actions](Filters-and-actions)
