@@ -131,7 +131,7 @@ add_filter('arlima_article_content', 'my_article_content_hook');
 ### \# arlima_article_related_content
 
 This filter can be used to send content of any type related to current article to the jquery template. *(Tip: install
-the plugin [WP Related Posts](http://google.se/) and arlima will automatically take care of this for you)*
+the plugin [Related Posts for Wordpress](http://wordpress.org/extend/plugins/microkids-related-posts/) and arlima will automatically take care of this for you)*
 
 ```php
 <?php
