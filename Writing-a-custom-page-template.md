@@ -22,7 +22,7 @@ Tells whether or not we're visiting a page that has a related article list and t
 
 ##### arlima_render_list( $list, $args=array() ) : *String*
 
-This function is not needed unless your're [programmatically rendering the list](Programmatically-inser-lists)
+This function is not needed unless your're [programmatically rendering the list](Programmatically-insert-lists)
 
 #### arlima_edit_link() : *void*
 
