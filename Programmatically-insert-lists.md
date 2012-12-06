@@ -7,12 +7,6 @@ Will return or echo an article list
 
 ### Parameters
 
-**$list**
-=======
-Will return or echo a rendered article list
-
-### Parameters
-
 **$list** (int|string|object) — Either id of an article list, slug name of an article list or an instance
 of an Arlima_List object
 
