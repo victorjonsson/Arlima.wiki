@@ -18,7 +18,7 @@ Tells whether or not we're visiting a page that has a related article list.
 
 ##### is_arlima_preview() : *Boolean*
 
-Tells whether or not we're visiting a page that has a related article list and the version of the list is a preview version.
+Tells whether or not we're visiting a page that has a related article list and that the version of the list is a preview version.
 
 ##### arlima_render_list( $list, $args=array() ) : *String*
 
@@ -53,7 +53,7 @@ get_header();
             <?php if( is_arlima_preview() ): ?>
                 <p class="arlima-preview-notice arlima-edit-list">
                     This is a preview of article list 
-                    &quot;<?php echo get_the_arlima_list()->getTitle() ?>&quot;
+                    &quot;<?php echo get_arlima_list()->getTitle() ?>&quot;
                     <a href="<?php the_permalink() ?>">Click here to reload latest published version</a>
                 </p>
             <?php elseif( has_arlima_list() ): ?>
