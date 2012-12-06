@@ -6,7 +6,7 @@ a static front page. [Here you can read more about how to create article lists a
 <hr />
 ### How do I remove the page title above the article list?
 
-You need to modify the page template in your theme (this is usually the file named page.php). Here's an example code that only displays the title incase it doesn't exist an article list.
+You need to modify the page template in your theme (this is usually the file named page.php). Here's an example code that won't display the title if there's an article list related to the page.
 
 ```php
 <?php if( !has_arlima_list() ): ?>
@@ -15,6 +15,8 @@ You need to modify the page template in your theme (this is usually the file nam
   </header>
 <?php endif; ?>
 ```
+
+Here you can read more about the [template functions provided by Arlima](Writing-a-custom-page-template)
 
 <hr />
 ### Can I use actions or filters to modify the content in my articles?
@@ -25,4 +27,15 @@ Yes, of course! [Click here to read more](Filters-and-actions)
 ### None of the filters is helping me. Is there a way to create my own article templates?
 
 Yes, of course! [Click here to read more](Custom-jQuery-templates)
+ 
+<hr />
+### My images does not fill up the entire article, what is wrong?
+
+Arlima uses WordPress functions to resize images. These functions will not enlarge images that is to small.
+
+If you know that the source image is wide enough you should make sure that the width of your article list
+is as wide as the content column. You
+
+
+
  
