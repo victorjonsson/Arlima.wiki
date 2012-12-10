@@ -19,7 +19,7 @@ Welcome to the Arlima wiki!
 - [Article formats](wiki/Custom-formats)
 - [Cache management](wiki/Cache-management)
 - [How to modify the post search](wiki/Modified-search)
-
+- Using jQuery templats in the ordinary category loop
 
 #### Misc
 
