@@ -3,7 +3,7 @@ front-end (when you preview your Arlima articles in wp-admin). Arlima comes with
 (templates/article.tmpl and templates/giant.tmpl). The template rendering class will search for the template
 file in your theme and if not found fall back on template files located in the Arlima template directory.
 If you only want to modify a certain part of a template you probably don't need to create an entirely
-new template, use [the template filters](Template-filters) instead
+new template, use [the template filters](Filters-and-actions) instead
 
 
 Here's how you create your own templates:
