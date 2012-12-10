@@ -196,7 +196,7 @@ Note that future posts is only included when previewing a list.
 - [arlima_post_search](Modified-search)
 - [arlima_save_list](Cache-management)
 - [arlima_streamer_colors, arlima_streamer_images](Custom-streamers)
-- [arlima_template_paths](Custom-templates)
+- [arlima_template_paths](Custom-jQuery-templates)
 - [arlima_template_css](Custom-css)
 
 <hr />
@@ -222,8 +222,7 @@ add_filter('arlima_hidden_templates', 'hide_some_templates');
 
 By default the labels of the templates in the article editor will be the file name of the template. You can
 however use this filter if you want to label the templates with something else. The filter callback should
-return an array with the keys being the names of the templates (file name **without path and extension**) and the
-values being the label used in the article editor.
+return an array with the keys being the names of the templates (file name **without path and extension**) and the values being the label used in the article editor.
 
 ```php
 <?php
