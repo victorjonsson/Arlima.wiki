@@ -1,10 +1,12 @@
-When you create an article your're able to choose a "format" for the article. An article format is nothing other
-than a class name that will be added to the class attribute of the DIV element containing the article. Here's how
-the code could look like if you wanted to add your own formats:
+When you create an article your're able to choose a "format" for the article. An article format is nothing other than a class name that will be added to the class attribute of the DIV element containing the article. Here's how the code could look like if you wanted to add your own formats:
 
+```php
+<?php
+if( is_admin() && function_exists('arlima_register_format') ) {
     // Format that will be possible to choose for all templates
     arlima_register_format('my-format-class', 'My format label');
 
     // Format that only will be possible to choose for the template giant.tmpl
     arlima_register_format('my-other-format', 'My other format label', array('giant'));
-
+}
+´´´
