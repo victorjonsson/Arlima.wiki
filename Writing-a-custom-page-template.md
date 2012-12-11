@@ -29,7 +29,7 @@ This function is not needed unless your're [programmatically rendering the list]
 Function that displays a link to wp-admin where currently visited article list can be edited
 
 ## Example code
-Here is piece of example code for a custom page template that you can use in your theme. Name the file page-arlima.php
+Here's a piece of example code for a custom page template that you can use in your theme. Name the file page-arlima.php
 
 ```
 <?php
