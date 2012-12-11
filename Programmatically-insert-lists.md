@@ -29,7 +29,7 @@ function change_text_to_readmore_link($args) {
   $args['content'] = '<p>Read more...</p>';
   return $args;
 }
-add_action('arlima_article_content-'.$filter_suffix, 'change_text_to_readmore_link');
+add_filter('arlima_article_content-'.$filter_suffix, 'change_text_to_readmore_link');
 
 arlima_render_list('my-list-slug', array('filter_suffix' => $filter_suffix, 'width' => 250));
 
