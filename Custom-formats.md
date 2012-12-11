@@ -9,4 +9,4 @@ if( is_admin() && function_exists('arlima_register_format') ) {
     // Format that only will be possible to choose for the template giant.tmpl
     arlima_register_format('my-other-format', 'My other format label', array('giant'));
 }
-´´´
+```
