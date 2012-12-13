@@ -1,5 +1,7 @@
 There are two ways you can publish an article list on your website. The most straight forward way is to create
-an ordinary page and choose which article lists to be displayed. The other alternative is to use a short code. But first of all you need to create the list.
+an ordinary page and choose which article lists to be displayed. The other alternative is to use a short code. 
+
+## Creating an article list page
 
 1. Go to "Article lists" -> "Edit lists" in wp-admin. On this page you can create, delete and edit the properties of your lists.
 2. Open the page where you want to display your article list in wp-admin
@@ -12,7 +14,7 @@ about the features that's available in the list manager](https://github.com/vict
 Go to "Settings" -> "Reading" in wp-admin and choose the page that you related your article 
 list to as a static front page.
 
-### Inserting article lists using a short code
+## Inserting article lists using a short code
 
 ```
 [arlima list="List slug" offset=0 limit=0 filter_suffix="some suffix"]
