@@ -231,5 +231,5 @@ function my_template_labels($labels) {
     $labels['super-cool-article'] = 'A very cool looking article';
     return $labels;
 }
-add_filter('arlima_hidden_templates', 'my_template_labels');
+add_filter('arlima_template_labels', 'my_template_labels');
 ```
