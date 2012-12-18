@@ -36,3 +36,21 @@ Arlima uses WordPress functions to resize images. These functions will not enlar
 If you know that the source image is wide enough you should make sure that the width of your article list
 is as wide as the content column. Open your page in wp-admin and increase the number in the input labeled "Width" in the Arlima meta box until the images gets wide enough. 
 
+### How do I display the categories that each post in my list belongs to?
+
+You need to write code in that case. There are several different WordPress filters you can hook into if you want to modify the content of an article ([Here you can read more about these filters]((Filters-and-actions)).
+
+Here's a piece of example code that displays all categories in the end of each article
+
+```php
+function add_arlima_category_labels($data) {
+    $data['content'] = arlima_link_entrywords(trim($data['article']['text']), $data['article']['url']);
+    // Display the first category if the article is connected to a post
+    if( $data['post'] ) {
+        $categories = get_the_category();
+        $data['content'] .= '<p><strong>Post category:</strong> '.$categories[0]->name.'</p>';
+    }
+    return $data;
+}
+add_action('arlima_article_content', 'add_arlima_category_labels');
+```
