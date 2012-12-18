@@ -43,6 +43,7 @@ You need to write code in that case. There are several different WordPress filte
 Here's a piece of example code that displays all categories in the end of each article
 
 ```php
+<?php
 function add_arlima_category_labels($data) {
     $data['content'] = arlima_link_entrywords(trim($data['article']['text']), $data['article']['url']);
     // Display the first category if the article is connected to a post
