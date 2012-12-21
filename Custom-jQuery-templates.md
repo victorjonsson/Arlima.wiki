@@ -87,7 +87,7 @@ related : {
 ```php
 <?php
 function my_arlima_template_path($paths) {
-  array_unshift($paths, __DIR__.'/templates/');
+  array_unshift($paths, dirname(__FILE__).'/templates/');
   return $paths;
 }
 add_filter('arlima_template_paths', 'my_arlima_template_path');
