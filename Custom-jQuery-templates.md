@@ -86,10 +86,11 @@ related : {
 
 ```php
 <?php
-    add_filter('arlima_template_paths', function($paths) {
-        array_unshift($paths, __DIR__.'/templates/');
-        return $paths;
-    });
+function my_arlima_template_path($paths) {
+  array_unshift($paths, __DIR__.'/templates/');
+  return $paths;
+}
+add_filter('arlima_template_paths', 'my_arlima_template_path');
 ```
 
 You can have several different templates, you select which template to use when you create the article list (wp-admin/ -> Article lists -> Edit).
