@@ -1,0 +1,1 @@
+This page has moved to [Filters and actions](https://github.com/victorjonsson/Arlima/wiki/Filters-and-actions)
