@@ -1,5 +1,4 @@
-You can modify the functionality of the post search in Arlima admin. This is an example code that makes it possible to choose
-whether or not to display posts written by the author Johnny when searching for posts in Arlima admin.
+You can modify the functionality of the post search in the list manager. This is example code makes it possible to choose whether or not to display posts written by the author Johnny when searching for posts in the list manager.
 
 ```php
 <?php
