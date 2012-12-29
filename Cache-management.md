@@ -4,7 +4,7 @@ cache expiring code might look something like:
 ```php
 <?php
 add_action('arlima_save_list', function($list) {
-    foreach( explode(',', $list->options['pagestopurge']) as $page_url ) {
+    foreach( explode(',', $list->getOption('pagestopurge') as $page_url ) {
         some_slick_cache_purger( sprintf('%s/%s/', home_url(), trim($page_url, '/')) );
     }
 });
