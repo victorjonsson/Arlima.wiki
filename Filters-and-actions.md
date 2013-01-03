@@ -240,6 +240,20 @@ function my_arlima_image_quality( $default_quality ) {
 add_filter('arlima_image_quality', 'my_arlima_image_quality');
 ```
 
+<hr />
+### arlima_hidden_templates
+
+In the article form the editor can choose to override the default template of the list ([checkpoint 9 in the interface walkthrough](https://github.com/victorjonsson/Arlima/wiki/Interface-walkthrough)). With this filter you can remove templates from that list.
+
+```php
+<?php
+function my_hidden_templates( $hidden_templates ) {
+    $hidden_templates[] = 'widget';  // only the name of the template, without path and extension
+    $hidden_templates[] = 'giant';
+    return $hidden_templates;
+}
+add_filter('arlima_hidden_templates', 'my_hidden_templates');
+```
 
 # Other filters and actions
 
