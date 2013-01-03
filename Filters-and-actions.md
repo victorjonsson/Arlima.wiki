@@ -63,8 +63,7 @@ add_filter('arlima_article_end', 'my_article_end_hook');
 
 ### \# arlima_article_image
 
-Use this filter to modify the presentation of image attachments related to the article. The callback will get the
-following variables, in addition to the variables that's always provided (list, article, article counter and post).
+Use this filter to modify the presentation of image attachments related to the article. The callback will get the following variables, in addition to the variables that's always provided (list, article, article counter and post). 
 
 - **size_name** The name of the image size ('full', 'half' or 'third')
 - **width** The width that the image is supposed to have
@@ -106,6 +105,8 @@ function my_article_image_hook( $data ) {
 }
 add_filter('arlima_article_image', 'my_article_image_hook');
 ```
+
+**Let your filter callback return false instead of the $data array if you don't want to display the image**
 
 <hr />
 
