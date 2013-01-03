@@ -214,7 +214,7 @@ add_filter('arlima_image_quality', 'my_arlima_image_quality');
 <hr />
 ### \# arlima_template_object
 
-Use this filter to modify the object that is used to [create template variables](Custom-jQuery-templates). This filter is the last action taking place before the article is rendered.
+This filter enables you to modify the object that is used to create [the variables available in the jQuery template](Custom-jQuery-templates). This filter is the last action taking place before the article is rendered.
 
 ## Other filters and actions
 
