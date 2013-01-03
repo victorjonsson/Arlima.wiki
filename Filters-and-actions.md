@@ -6,7 +6,7 @@ while it's being rendered. All filters has an array with the following variables
 - **list** - Instance of the Arlima_List object that the article belongs to
 - **content** - Empty string, this is where you put the content that should be accessible in the template
 - **count** - Current article index in the list
-- **filter_suffix** - The possibly used prefix for this filter ([read more here](Programmatically-insert-lists#apply-filters))
+- **filter_suffix** - The possibly used prefix for this filter ([read more here](Programmatically-insert-lists#wiki-apply-filters))
 
 The code looks in general something like this:
 
