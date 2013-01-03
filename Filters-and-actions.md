@@ -191,16 +191,7 @@ Note that future posts is only included when previewing a list.
 'parent' => -1
 ```
 
-# Other filters and actions
-
-- [arlima_post_search](Modified-search)
-- [arlima_save_list](Cache-management)
-- [arlima_streamer_colors, arlima_streamer_images](Custom-streamers)
-- [arlima_template_paths](Custom-jQuery-templates)
-- [arlima_template_css](Custom-css)
-
 <hr />
-
 
 ### arlima_hidden_templates
 
@@ -248,3 +239,12 @@ function my_arlima_image_quality( $default_quality ) {
 }
 add_filter('arlima_image_quality', 'my_arlima_image_quality');
 ```
+
+
+# Other filters and actions
+
+- [arlima_post_search](Modified-search)
+- [arlima_save_list](Cache-management)
+- [arlima_streamer_colors, arlima_streamer_images](Custom-streamers)
+- [arlima_template_paths](Custom-jQuery-templates)
+- [arlima_template_css](Custom-css)
