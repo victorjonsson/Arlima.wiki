@@ -20,7 +20,7 @@ function my_xyz_callback($data) {
 add_filter('arlima_xyz', 'my_xyz_callback');
 ```
 
-# Filters
+## Filters
 
 ### \# arlima_article_begin
 
@@ -212,19 +212,9 @@ add_filter('arlima_image_quality', 'my_arlima_image_quality');
 ```
 
 <hr />
-### \# arlima_hidden_templates
+### \# arlima_template_object
 
-In the article form the editor can choose to override the default template of the list ([checkpoint 9 in the interface walkthrough](https://github.com/victorjonsson/Arlima/wiki/Interface-walkthrough)). With this filter you can remove templates from that list.
-
-```php
-<?php
-function my_hidden_templates( $hidden_templates ) {
-    $hidden_templates[] = 'widget';  // only the name of the template, without path and extension
-    $hidden_templates[] = 'giant';
-    return $hidden_templates;
-}
-add_filter('arlima_hidden_templates', 'my_hidden_templates');
-```
+Use this filter to modify the object that is used to [create template variables](Custom-jQuery-templates). This filter is the last action taking place before the article is rendered.
 
 ## Other filters and actions
 
@@ -234,7 +224,7 @@ add_filter('arlima_hidden_templates', 'my_hidden_templates');
 - [arlima_template_paths](Custom-jQuery-templates)
 - [arlima_template_css](Custom-css)
 
-<h1 id="wiki-article-array">Article array</h1>
+<h2 id="wiki-article-array">Article array</h2>
 
 *The article array available in the filter callback functions (all variables may be undefined).*
 
