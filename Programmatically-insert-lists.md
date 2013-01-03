@@ -18,7 +18,7 @@ of an Arlima_List object
 - *filter_suffix* ('') The suffix added to filters applied during the rendering of the articles
 - *echo* (true) Whether or not to return or echo the rendered list
 
-### Applying filters
+<h4 id="apply-filters">Applying filters</h4>
 
 If you want to add filters targeted only to your own rendering of the list you should add the argument *filter_suffix*. Example:
 
