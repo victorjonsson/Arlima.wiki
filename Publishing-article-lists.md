@@ -17,12 +17,13 @@ list to as a static front page.
 ## Inserting article lists using a short code
 
 ```
-[arlima list="List slug" offset=0 limit=0 filter_suffix="some suffix"]
+[arlima list="List slug" width=480 offset=0 limit=0 filter_suffix="some suffix"]
 ``` 
 
 #### Parameters
 
 - **list** — Either slug name or ID of the list you want to display
-- **offset** *(optionsl)* —
+- **width** *(optional)* — Used to calculate the size of the images.
+- **offset** *(optional)* —
 - **limit** *(optional)* — The number of articles that should be displayed
 - **filter_suffix** *(optional)* — If you want to use filters specifically targeted to the rendering of this list. ([Read more here](Programmatically-insert-lists))
