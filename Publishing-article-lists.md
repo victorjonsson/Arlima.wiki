@@ -27,3 +27,7 @@ list to as a static front page.
 - **offset** *(optional)* —
 - **limit** *(optional)* — The number of articles that should be displayed
 - **filter_suffix** *(optional)* — If you want to use filters specifically targeted to the rendering of this list. ([Read more here](Programmatically-insert-lists))
+
+## Programmatically insert lists
+
+[Here you can read more about how to programmatically render a list](Programmatically-insert-lists)
