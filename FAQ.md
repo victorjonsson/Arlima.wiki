@@ -39,7 +39,7 @@ is as wide as the content column. Open your page in wp-admin and increase the nu
 <hr />
 ### How do I display the categories that each post in my list belongs to?
 
-You need to write code in that case. There are several different WordPress filters you can hook into if you want to modify the content of an article ([Here you can read more about these filters](Filters-and-actions)).
+You need to write code in that case. There are several different WordPress filters you can hook into if you want to modify the content of an article ([Here you can read more about these filters](Filters-and-actions)). 
 
 Here's a piece of example code that displays all categories in the end of each article
 
