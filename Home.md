@@ -33,5 +33,6 @@ Welcome to the Arlima wiki!
 - http://www.sportnu.se/
 - http://www.vk.se/
 - http://www.folkbladet.nu/
+- http://www.dalademokraten.se/
 - http://www.utryckning.se/
 - http://victorjonsson.se/
