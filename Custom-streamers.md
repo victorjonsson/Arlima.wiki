@@ -2,8 +2,11 @@ The "Streamer" is what we call a line of text or an image that's positioned abov
 
 ## Adding your own background colors to text streamers
 
-By default you get a wide variety of background colors to choose from. You can how ever add your own colors by using
-the filter &quot;arlima\_streamer\_colors&quot; in file *functions.php* located in the theme directory. Your code might look something like:
+Since version 2.7 you can define which background colors that should be available in the settings page (open up wp-admin and navigate to Arlima -> Settings).
+
+#### Using filter arlima_streamer_colors
+
+By default you get a wide variety of background colors to choose from. You can how ever add your own colors by using the filter &quot;arlima\_streamer\_colors&quot; in file *functions.php* located in the theme directory. Your code might look something like:  
 
 ```php
 <?php
