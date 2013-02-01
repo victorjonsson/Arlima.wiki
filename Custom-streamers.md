@@ -2,7 +2,7 @@ The "Streamer" is what we call a line of text or an image that's positioned abov
 
 ## Adding your own background colors to text streamers
 
-Since version 2.7 you can define which background colors that should be available in the settings page (open up wp-admin and navigate to Arlima -> Settings).
+Since version 2.7 you can define your own background colors on the settings page (open up wp-admin and navigate to Arlima -> Settings).
 
 #### Using filter arlima_streamer_colors
 
