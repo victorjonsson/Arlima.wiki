@@ -1,0 +1,5 @@
+In version 2.7 a new feature was released that makes it possible to edit articles directly on your front page. This feature is "experimental" at the moment so don't be surprised if you run into some bugs using it.
+
+Navigate to a page that has a related article list. Hold down the cmd-key (ctrl-key if you're on windows). Now when you put your mouse over the title or the body text of an article you will see that the background color switches to light yellow. This means that the section you're mouse is hovering above is editable. Click with your mouse (while having ctrl/cmd key pressed down) and the text will become editable. You can let go of the ctrl/cmd key once the text is turned into an editor. Click somewhere outside the text editor when you're finished editing the text and the changes till be saved.
+
+While editing titles you can also change the font size. Hold down the cmd key (ctrl key if you're on windows) and press on of the arrow keys &uarr; or &darr; to toggle the font size. 
