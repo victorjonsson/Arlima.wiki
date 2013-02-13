@@ -16,7 +16,7 @@ of an Arlima_List object
 - *offset* (0) From which index in the list to start the iteration
 - *limit* (0) The maximum amount of articles that should be rendered
 - *filter_suffix* ('') The suffix added to filters applied during the rendering of the articles
-- *echo* (true) Whether or not to return or echo the rendered list
+- *echo* (true) Whether or not to echo the content of the rendered list, or return it as a string
 
 <h2 id="apply-filters">Applying filters</h2>
 
