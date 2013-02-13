@@ -96,7 +96,7 @@ add_filter('arlima_template_paths', 'my_arlima_template_path');
 You can have several different templates, you select which template to use when you create the article list (wp-admin/ -> Article lists -> Edit).
 Here you can read more about jQuery TMPL:
 
-- [jQuery TMPL](http://api.jquery.com/jquery.tmpl/)
+- [jQuery TMPL](https://github.com/jquery/jquery-tmpl)
 - [jQuery TMPL PHP](https://github.com/xyu/jquery-tmpl-php)
 
 
