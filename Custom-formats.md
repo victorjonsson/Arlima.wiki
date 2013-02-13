@@ -2,11 +2,12 @@ When you create an article your're able to choose a "format" for the article (ch
 
 ```php
 <?php
-if( is_admin() && function_exists('arlima_register_format') ) {
+function my_arlima_formats() {
     // Format that will be possible to choose for all templates
     arlima_register_format('my-format-class', 'My format label');
 
     // Format that only will be possible to choose for the template giant.tmpl
     arlima_register_format('my-other-format', 'My other format label', array('giant'));
 }
+add_action('arlima_register_formats', 'my_arlima_formats');
 ```
