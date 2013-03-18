@@ -216,6 +216,11 @@ add_filter('arlima_image_quality', 'my_arlima_image_quality');
 
 This filter enables you to modify the object that is used to create [the variables available in the jQuery template](Custom-jQuery-templates). This filter is the last action taking place before the article is rendered.
 
+<hr />
+### \# arlima_search_post_types
+
+Makes it possible to modify which post types that is queried in the list manager when searching for posts 
+
 ## Other filters and actions
 
 - [arlima_post_search](Modified-search)
