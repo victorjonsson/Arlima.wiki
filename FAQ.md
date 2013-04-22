@@ -58,9 +58,9 @@ add_action('arlima_article_content', 'add_arlima_category_labels');
 ```
 
 <hr />
-### Is it possible to display the number of comments for each article?
+### Is it possible to display the number of comments for each post?
 
-Yes, there are several different ways you can go about it. One solution is to hook in to "arlima_article_content" and add the comment number to the end of the article content.
+Yes, there are several different ways you can go about it. One solution is to hook in to "arlima_article_content" and add the number of comments to the end of the article content.
 
 ```php
 <?php
