@@ -56,3 +56,21 @@ function add_arlima_category_labels($data) {
 }
 add_action('arlima_article_content', 'add_arlima_category_labels');
 ```
+
+<hr />
+### Is it possible to display the number of comments for each article?
+
+Yes, there are several different ways you can go about it. One solution is to hook in to "arlima_article_content" and add the comment number to the end of the article content.
+
+```php
+<?php
+function arlima_comment_count($data) {
+    $data['content'] = arlima_link_entrywords(trim($data['article']['text']), $data['article']['url']);
+    if( $data['post'] && $comments = get_comment_count($data['post']->ID) ) {
+        $comments_text = ' comment'.($comments['approved'] > 1 ? 's':'');
+        $data['content'] .= '<p class="comment-count">'.$comments['approved'].$comments_text.'</p>';
+    }
+    return $data;
+}
+add_filter('arlima_article_content', 'arlima_comment_count');
+```
