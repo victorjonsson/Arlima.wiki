@@ -54,7 +54,7 @@ function add_arlima_category_labels($data) {
     }
     return $data;
 }
-add_action('arlima_article_content', 'add_arlima_category_labels');
+add_filter('arlima_article_content', 'add_arlima_category_labels');
 ```
 
 <hr />
