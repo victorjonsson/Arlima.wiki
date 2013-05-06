@@ -9,7 +9,7 @@ function my_arlima_css($files) {
     return $files;
 }
 add_filter('arlima_template_stylesheets', 'my_arlima_css');
-``` 
+```
 
 <hr />
 
