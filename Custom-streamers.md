@@ -20,6 +20,24 @@ function my_streamer_colors($colors) {
 add_filter('arlima_streamer_colors', 'my_streamer_colors');
 ```
 
+## Adding your own streamer classes
+
+As of version 2.7.21 you can add your own streamer classes that the editor can choose from when creating 
+the article. Let's say that you want to a special looking streamer for all your sport related articles. First you add the filter:
+
+```php
+<?php
+function my_arlima_streamers($classes) {
+  $classes['sport'] = 'Sport article'; // key being the class name and value being the label in arlima
+  return $classes;
+}
+add_filter('arlima_streamer_classes', 'my_arlima_streamers');
+```
+
+Then you can access the streamer in....
+
+wip...
+
 ## Adding your own streamer images
 
 You can use the filter &quot;arlima\_streamer\_images&quot; if you want to add your own streamer images. The code might look something like:
