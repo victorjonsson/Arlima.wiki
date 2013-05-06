@@ -23,7 +23,7 @@ add_filter('arlima_streamer_colors', 'my_streamer_colors');
 ## Adding your own streamer classes
 
 As of version 2.7.21 you can add your own streamer classes that the editor can choose from when creating 
-the article. Let's say that you want to a special looking streamer for all your sport related articles. First you add the filter:
+an article. Let's say that you want a special looking streamer for all your sport related articles. First you add the filter:
 
 ```php
 <?php
@@ -34,9 +34,18 @@ function my_arlima_streamers($classes) {
 add_filter('arlima_streamer_classes', 'my_arlima_streamers');
 ```
 
-Then you can access the streamer in....
+The class name will be prefixed with `text-`, the CSS for your sport streamers could be something like:
 
-wip...
+```css
+.streamer.text-sport {
+    background: #cbeaff;
+    border: #b6d2e1 solid 4px;
+    color: #4d6983;
+    padding: 12px;
+}
+```
+
+*Here you can read more about how to add [custom CSS files to arlima](https://github.com/victorjonsson/Arlima/wiki/Custom-css)*
 
 ## Adding your own streamer images
 
