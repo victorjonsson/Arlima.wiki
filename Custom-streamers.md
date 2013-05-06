@@ -34,7 +34,7 @@ function my_arlima_streamers($classes) {
 add_filter('arlima_streamer_classes', 'my_arlima_streamers');
 ```
 
-The class name will be prefixed with `text-`, the CSS for your sport streamers could be something like:
+The class name will be prefixed with `text-`, the CSS for your sport streamers could look something like:
 
 ```css
 .streamer.text-sport {
