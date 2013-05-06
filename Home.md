@@ -7,7 +7,7 @@ Welcome to the Arlima wiki!
 - [Keyboard shortcuts in the list manager](wiki/Keyboard-shortcuts)
 - ["Quick edit" — Edit articles directly on your front page](wiki/Quick-Edit)
 - Importing article lists from remote websites
-- Importing RSS-feeds
+- [Importing RSS-feeds](wiki/Importing-RSS-feeds)
 
 #### Developer manual
 
