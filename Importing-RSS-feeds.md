@@ -1,0 +1,4 @@
+When importing an RSS-feed in Arlima you will get access to the feed content in the list manager. The feed will be presented as an ordinary article list. You will not be able to edit the content of the imported list, instead you drag articles from the imported list to one of your own lists. Once an article is dragged over to one of your own lists the text will become editable, possible image in the feed article will be downloaded to your Wordpress installation.
+
+1. Navigate to "Manage lists" -> "Settings" in wp-admin. Scroll down to the meta box labeled "Import". Add the URI of the RSS-feed in the text input and click on the button "import".
+2. Go to "Manage lists" in wp-admin. Choose the imported list in the list navigator ([bullet point #1](https://github.com/victorjonsson/Arlima/wiki/Interface-walkthrough) in the interface walkthorugh)
