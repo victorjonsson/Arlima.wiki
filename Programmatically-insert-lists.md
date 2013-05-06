@@ -1,4 +1,4 @@
-```
+```bash
 arlima_render_list( $list, $args=array() )
 ```
 
