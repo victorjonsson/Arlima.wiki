@@ -2,4 +2,4 @@ When importing an RSS-feed in Arlima you will get access to the feed content in 
 
 1. Navigate to "Manage lists" -> "Settings" in wp-admin. Scroll down to the meta box labeled "Import". Add the URI of the RSS-feed in the text input and click on the button labeled "import".
 2. Go to "Manage lists" in wp-admin. Choose the imported list in the list navigator ([bullet point #1](https://github.com/victorjonsson/Arlima/wiki/Interface-walkthrough) in the interface walkthrough). You will find the imported list in the bottom of the dropdown menu, below the title "Imported lists"
-3. Click on the button "Add" to the right of the list navigator and the imported list will popup, looking as an ordinary list except that it will have a grey border instead of a blue border.
+3. Click on the button "Add" to the right of the list navigator and the imported list will popup looking as an ordinary list except that it will have a grey border instead of a blue border.
