@@ -128,7 +128,7 @@ By default the editor can choose between the four different image sizes full, ha
         </div>
     {{/if}}
 
-    <!-- Make it possible to insert code via PHP using the filter arlima_article_begin -->
+    <!-- Make it possible to insert content via PHP using the filter arlima_article_begin -->
     {{html article_begin}}
 
     <!-- Bullet point 7 in the interface walkthrough -->
@@ -140,11 +140,14 @@ By default the editor can choose between the four different image sizes full, ha
         {{/if}}
     {{/if}}
 
-    <!-- The article title -->
+    <!-- Article title -->
     {{html article.html_title}}
 
+    <!-- The article text, use the filter arlima_article_content to modify the content -->
     {{html article.html_text}}
 
+    <!-- Display posts related to the post that is connected to this article. This will automatically
+         be taken care of if you install the plugin "Microkids Related Posts" -->
     {{if related}}
         <div class="teaser-related-posts">
             <aside>
@@ -179,5 +182,6 @@ By default the editor can choose between the four different image sizes full, ha
 
 </div>
 
+<!-- Make it possible to insert code via PHP using the filter arlima_article_end -->
 {{html article_end}}
 ```
