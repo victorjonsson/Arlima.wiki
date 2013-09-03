@@ -18,7 +18,9 @@ of an Arlima_List object
 - *filter_suffix* ('') The suffix added to filters applied during the rendering of the articles
 - *echo* (true) Whether or not to echo the content of the rendered list, or return it as a string
 - *no_list_message* (true) Whether or not to echo a message telling the user that the list does not exist in case the list rendering won't show any articles or if the list in fact does not exist.
-- *section* (false) Lorem te ipsum...
+- *section* (false) Use this argument if you only want to render a specific section of the list (read more about [sections](https://github.com/victorjonsson/Arlima/wiki/Article-list-sections))
+
+<strong>* The arguments no_list_message and section is available as of version 2.1.8</strong>
 
 <h2 id="apply-filters">Applying filters</h2>
 
