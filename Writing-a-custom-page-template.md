@@ -7,12 +7,12 @@ There are several php functions that you can use in your theme to write a custom
 
 ## Template functions
 
-#### arlima_get_list() : *Arlima_List*
+##### arlima_get_list() : *Arlima_List*
 
 Returns the article list related to currently visited page. Will return false if we're not visiting a page
 or if the the page doesn't have a related article list.
 
-#### arlima_load_list() : *Arlima_List*
+##### arlima_load_list() : *Arlima_List*
 
 This function is available a of version 2.1.8...
 
@@ -28,11 +28,11 @@ Tells whether or not we're visiting a page that has a related article list and t
 
 This function is not needed unless your're [programmatically rendering the list](Programmatically-insert-lists)
 
-#### arlima_edit_link() : *void*
+##### arlima_edit_link() : *void*
 
 Function that displays a link to wp-admin where currently visited article list can be edited
 
-### Deprecated functions
+##### Deprecated functions
 
 <strong>*As of verstion 2.1.8*</strong>
 
