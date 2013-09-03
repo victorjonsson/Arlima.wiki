@@ -33,7 +33,7 @@ This function is not needed unless your're [programmatically rendering the list]
 *This function is available as of version 2.1.8.* Use this function to load an article list. The parameter *$version* can be either the ID number of a certain version or the string 'preview' if you want to load the latest preview version of the list. Set variable *$include_future_post* to true if you want the list to 
 include articles that is connected to future posts. 
 
-### Deprecated functions (*As of verstion 2.1.8*)
+### Deprecated functions (<em>as of verstion 2.1.8</em>)
 
  * *is_arlima_preview()* — Use arlima_is_preivew() instead
  * *has_arlima_list()* — Use arlima_has_list() instead
