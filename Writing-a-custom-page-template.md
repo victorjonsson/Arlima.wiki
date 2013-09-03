@@ -7,10 +7,14 @@ There are several php functions that you can use in your theme to write a custom
 
 ## Template functions
 
-##### get_arlima_list() : *Arlima_List*
+#### get_arlima_list() : *Arlima_List*
 
 Returns the article list related to currently visited page. Will return false if we're not visiting a page
 or if the the page doesn't have a related article list.
+
+#### arlima_load_list() : *Arlima_List*
+
+This function is available a of version 2.1.8...
 
 #####  has_arlima_list() : *Boolean*
 
@@ -27,6 +31,14 @@ This function is not needed unless your're [programmatically rendering the list]
 #### arlima_edit_link() : *void*
 
 Function that displays a link to wp-admin where currently visited article list can be edited
+
+### Deprecated functions
+
+<strong>*As of verstion 2.1.8*</strong>
+
+ * *is_arlima_preview()* — Use arlima_is_preivew() instead
+ * *has_arlima_list()* — Use arlima_has_list() instead
+ * *get_arlima_list()* — Use arlima_get_list() instead
 
 ## Example code
 Here's a piece of example code for a custom page template that you can use in your theme. Name the file page-arlima.php
