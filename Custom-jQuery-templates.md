@@ -104,3 +104,80 @@ Here you can read more about jQuery TMPL:
 
 We have added a template function that makes it possible to include a template within another template, making
 it possible to reuse your template code. The function is called like *\{\{include parts/my-template-footer.tmpl\}\}*.
+
+## Image support
+
+<strong>*As of version 2.1.8*</strong>
+
+By default the editor can choose between the four different image sizes full, half, third and quarter. By using the template function *\{\{image-support\}\}* you can restrict which image sizes that the editor can choose from. The function can be called anywhere in the template. 
+
+## Template example
+
+```html
+<div id="${container.id}" class="${container.class} tmpl-article">
+
+  <!-- only allow image sizes third and quarter on parent articles, allow any image size on child articles -->
+  {{image-support size="third, quarter" children-size="*"}}
+
+  <article>
+
+    <!-- Bullet point 5 in the interface walkthrough -->
+    {{if streamer}}
+        <div style="${streamer.style}" class="streamer ${streamer.type}">
+            <span>{{html streamer.content}}</span>
+        </div>
+    {{/if}}
+
+    <!-- Make it possible to insert code via PHP using the filter arlima_article_begin -->
+    {{html article_begin}}
+
+    <!-- Bullet point 7 in the interface walkthrough -->
+    {{if image}}
+        {{if image.src}}
+            <img src="{{html image.src}}" class="${image.image_class} ${image.image_size}" alt="" />
+        {{else}}
+            {{html image.html}}
+        {{/if}}
+    {{/if}}
+
+    <!-- The article title -->
+    {{html article.html_title}}
+
+    {{html article.html_text}}
+
+    {{if related}}
+        <div class="teaser-related-posts">
+            <aside>
+                {{if related.single}}
+                    <h3>Reade more</h3>
+                {{else}}
+                    <h3>Related articles</h3>
+                {{/if}}
+                <ul>
+                    {{each related.posts}}
+                        <li>
+                            <a href="${this.url}" class="related">${this.post_title}</a>
+                            {{if this.html_comment_stats}}
+                                <span title="Number of comments" class="num-comments">
+                                    {{html this.html_comment_stats}}
+                                </span>
+                            {{/if}}
+                        </li>
+                    {{/each}}
+                </ul>
+            </aside>
+        </div>
+    {{/if}}
+
+  </article>
+
+  {{if sub_articles}}
+    <div class="teaser-children">
+        {{html sub_articles}}
+    </div>
+  {{/if}}
+
+</div>
+
+{{html article_end}}
+```
