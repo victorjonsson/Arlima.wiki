@@ -28,9 +28,10 @@ Function that displays a link to wp-admin where currently visited article list c
 
 This function is not needed unless your're [programmatically rendering the list](Programmatically-insert-lists)
 
-##### arlima_load_list($id_or_slug, $version=false, $include_future_post=false) : *Arlima_List*
+##### arlima_load_list( $id_or_slug, $version=false, $include_future_post=false ) : *Arlima_List*
 
-*This function is available as of version 2.1.8.* Use this function to load an article list. The parameter *$version* can be either the version id of a certain version or the string 'preview' if you want to load the latest preview version of the list. 
+*This function is available as of version 2.1.8.* Use this function to load an article list. The parameter *$version* can be either the ID number of a certain version or the string 'preview' if you want to load the latest preview version of the list. Set variable *$include_future_post* to true if you want the list to 
+include articles that is connected to future posts. 
 
 ### Deprecated functions (*As of verstion 2.1.8*)
 
