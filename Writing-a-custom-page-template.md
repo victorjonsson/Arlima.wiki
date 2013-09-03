@@ -12,10 +12,6 @@ There are several php functions that you can use in your theme to write a custom
 Returns the article list related to currently visited page. Will return false if we're not visiting a page
 or if the the page doesn't have a related article list.
 
-##### arlima_load_list() : *Arlima_List*
-
-This function is available a of version 2.1.8...
-
 #####  arlima_has_list() : *Boolean*
 
 Tells whether or not we're visiting a page that has a related article list. 
@@ -24,17 +20,19 @@ Tells whether or not we're visiting a page that has a related article list.
 
 Tells whether or not we're visiting a page that has a related article list and that the version of the list is a preview version.
 
-##### arlima_render_list( $list, $args=array() ) : *String*
-
-This function is not needed unless your're [programmatically rendering the list](Programmatically-insert-lists)
-
 ##### arlima_edit_link() : *void*
 
 Function that displays a link to wp-admin where currently visited article list can be edited
 
-##### Deprecated functions
+##### arlima_render_list( $list, $args=array() ) : *String*
 
-<strong>*As of verstion 2.1.8*</strong>
+This function is not needed unless your're [programmatically rendering the list](Programmatically-insert-lists)
+
+##### arlima_load_list($id_or_slug, $version=false, $include_future_post=false) : *Arlima_List*
+
+*This function is available as of version 2.1.8.* Use this function to load an article list. The parameter *$version* can be either the version id of a certain version or the string 'preview' if you want to load the latest preview version of the list. 
+
+### Deprecated functions (*As of verstion 2.1.8*)
 
  * *is_arlima_preview()* — Use arlima_is_preivew() instead
  * *has_arlima_list()* — Use arlima_has_list() instead
