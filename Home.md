@@ -31,10 +31,11 @@ Welcome to the Arlima wiki!
 
 #### Some websites using this plugin
 
-- http://www.sportnu.se/
 - http://www.vk.se/
+- http://www.sportnu.se/
 - http://www.folkbladet.nu/
 - http://www.dalademokraten.se/
+- http://malarnasfacktidning.se/
 - http://tidningenelektrikern.se/
 - http://www.utryckning.se/
 - http://victorjonsson.se/
