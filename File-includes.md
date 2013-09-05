@@ -1,3 +1,3 @@
-<strong>*As of version 2.1.8*</strong>
+<strong>*As of version 2.8*</strong>
 
 Lorem...
