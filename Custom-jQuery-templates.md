@@ -107,7 +107,7 @@ it possible to reuse your template code. The function is called like *\{\{includ
 
 ## Image support
 
-<strong>*As of version 2.1.8*</strong>
+<strong>*As of version 2.8*</strong>
 
 By default the editor can choose between the four different image sizes full, half, third and quarter. By using the template function *\{\{image-support\}\}* you can restrict which image sizes that the editor can choose from. The function can be called anywhere in the template. 
 
