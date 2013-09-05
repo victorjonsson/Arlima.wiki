@@ -13,6 +13,7 @@ function my_post_search_form() { ?>
 <?php }
 
 function my_post_search_modification($args, $posted_data) {
+    // http://codex.wordpress.org/Template_Tags/get_posts
     if( isset($posted_data['exclude_johnny']) ) {
         $args['author'] = '-'.get_user_by( 'login', 'johnny' )->ID;
     }
