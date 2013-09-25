@@ -12,6 +12,8 @@ function my_arlima_formats() {
 add_action('arlima_register_formats', 'my_arlima_formats');
 ```
 
+And in your stylesheet you would have something like:
+
 ```css
 .tmpl-article.my-format-class {
   /* some cool looking CSS that only will be applied to articles having this format */
@@ -21,3 +23,5 @@ add_action('arlima_register_formats', 'my_arlima_formats');
   /* some cool looking CSS that only will be applied to articles having this format */
 }
 ```
+
+*Note that you must use a [custom css file](https://github.com/victorjonsson/Arlima/wiki/Custom-css) if you want the format to be displayed in the article preview* 
