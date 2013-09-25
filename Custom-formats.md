@@ -11,3 +11,13 @@ function my_arlima_formats() {
 }
 add_action('arlima_register_formats', 'my_arlima_formats');
 ```
+
+```css
+.tmpl-article.my-format-class {
+  /* some cool looking CSS that only will be applied to articles having this format */
+}
+
+.tmpl-article.my-other-format {
+  /* some cool looking CSS that only will be applied to articles having this format */
+}
+```
