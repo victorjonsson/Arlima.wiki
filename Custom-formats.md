@@ -24,4 +24,4 @@ And in your stylesheet you would have something like:
 }
 ```
 
-* **Notice!** You must use a [custom css file](https://github.com/victorjonsson/Arlima/wiki/Custom-css) if you want the format to be displayed in the article preview* 
+*<strong>Notice!</strong> You must use a [custom css file](https://github.com/victorjonsson/Arlima/wiki/Custom-css) if you want the format to be displayed in the article preview* 
