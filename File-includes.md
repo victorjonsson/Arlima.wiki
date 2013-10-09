@@ -31,7 +31,7 @@ if( !$args ) {
 
 ### 2) Let Arlima know about your file
 
-The second step is to let Arlima know about your file. You do this by hooking into the action *arlima_article_includes* and return an array with your files
+The second step is to let Arlima know about your file. You do this by hooking into the action *arlima_article_includes* and return an array with your files.
 
 ```php
 <?php
