@@ -1,0 +1,1 @@
+This page has moved to [wiki/File-includes](https://github.com/victorjonsson/Arlima/wiki/File-includes)
