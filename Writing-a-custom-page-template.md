@@ -55,19 +55,19 @@ get_header();
 
         <article id="post-<?php the_ID(); ?>" <?php post_class(); ?>>
         
-            <?php if( !has_arlima_list() ): ?>
+            <?php if( !arlima_has_list() ): ?>
                 <header class="entry-header">
                     <h1 class="entry-title"><?php the_title(); ?></h1>
                 </header>
             <?php endif; ?>
         
-            <?php if( is_arlima_preview() ): ?>
+            <?php if( arlima_is_preview() ): ?>
                 <p class="arlima-preview-notice arlima-edit-list">
                     This is a preview of article list 
                     &quot;<?php echo get_arlima_list()->getTitle() ?>&quot;
                     <a href="<?php the_permalink() ?>">Click here to reload latest published version</a>
                 </p>
-            <?php elseif( has_arlima_list() ): ?>
+            <?php elseif( arlima_has_list() ): ?>
                 <?php arlima_edit_link(); ?>
             <?php endif; ?>
                 
