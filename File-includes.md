@@ -1,13 +1,33 @@
-<strong>*As of version 2.8*</strong>
-
-> Notice! This page is a work in progress...
-
 There's in fact three different ways to include a PHP function in an Arlima article. The easiest solution would be to use one of the 
 [article filters](https://github.com/victorjonsson/Arlima/wiki/Filters-and-actions) or an ordinary [short code](http://codex.wordpress.org/Shortcode_API). But as of version 2.8 of Arlima you can include an entire PHP file within your article. 
 
-### 1) Create a file in your theme
+## Example
 
-Lorem te ipsum...
+Let's say that you want to create a count down script that your editors can use to display the days left until a big event of some sort. You want your editors to have full control over the date to count down to and what text that should be displayed.  
+
+### 1) Create the file to be included
+
+Somewhere in your theme you create the PHP file, containing the php logic of your count down. You start of with a function call to `arlima_file_args` to declare which arguments the editors can use to customize the count down.
+
+**arlima-count-down.php**
+
+```php
+<?php
+$args = arlima_file_args(array(
+    'event_date' => '2014-12-24', // The date to count down to
+    'text' => '%s until christmas'
+));
+if( !$args ) {
+    // Important to return immediately if arlima_file_args returned
+    // false, this means that Arlima has included the file only to
+    // get information about which arguments the file has 
+    return;
+}
+?>
+<div class="tmp-article count-down">
+
+</div>
+```
 
 ### 2) Let Arlima know about your file
 
