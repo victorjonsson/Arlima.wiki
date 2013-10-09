@@ -7,7 +7,7 @@ Let's say that you want to create a count down script that your editors can use 
 
 ##### 1) Create the file to be included
 
-Somewhere in your theme you create the PHP file, containing the php logic of your count down. You start of with a function call to `arlima_file_args` to declare which arguments the editors can use to customize the count down.
+Somewhere in your theme you create the PHP file, containing the logic of your count down. You start off with a function call to `arlima_file_args` to declare which arguments your editors can use to customize the count down.
 
 **arlima-count-down.php**
 
@@ -31,7 +31,16 @@ if( !$args ) {
 
 ### 2) Let Arlima know about your file
 
-Lorem te ipsum...
+The second step is to let Arlima know about your file. You do this by hooking into the action *arlima_article_includes* and return an array with your files
+
+```php
+<?php
+function my_file_includes($files) {
+   $files[] = get_stylesheet_directory() . '/arlima-count-down.php';
+   return $files;
+}
+add_filter('arlima_article_includes', 'my_file_includes');
+```
 
 ### 3) Add the file to your list
 
