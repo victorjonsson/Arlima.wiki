@@ -44,4 +44,4 @@ add_filter('arlima_article_includes', 'my_file_includes');
 
 ### 3) Add the file to your list
 
-Now you open the list manager in wp-admin and a new meta box will have appeared in bottom right corner, labeled "File includes". In this meta box you will see the file name *arlima-count-down.php*. Drag the file over to a suitable place in your list and you're set to go!
+Now you open the list manager in wp-admin and a new meta box will have appeared in bottom right corner, labeled "File includes". In this meta box you will see the file name *arlima-count-down.php*. Drag the file over to your list and you're set to go!
