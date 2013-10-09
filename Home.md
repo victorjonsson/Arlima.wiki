@@ -20,6 +20,7 @@ Welcome to the Arlima wiki!
 - [Article formats](wiki/Custom-formats)
 - [Cache management](wiki/Cache-management)
 - [How to modify the post search](wiki/Modified-search)
+- [Include PHP files in articles](wiki/File-includes)
 - Using jQuery templates in the ordinary category loop
 - Modifying the behavior of the article form in the list manager (js events)
 
