@@ -3,11 +3,11 @@ There's in fact three different ways to include a PHP function in an Arlima arti
 
 ### Example
 
-Let's say that you want to create a count down script that your editors can use to display the days left until a big event of some sort. You want your editors to have full control over the date to count down to and what text that should be displayed.  
+Let's say that you want to create a count down script that your editors can use to display the days left until a big event is taking place. You want your editors to have full control over the date to count down to and what text that should be displayed.  
 
 ##### 1) Create the file to be included
 
-Somewhere in your theme you create the PHP file, containing the logic of your count down. You start off with a function call to `arlima_file_args` to declare which arguments your editors can use to customize the count down.
+Somewhere in your theme you create a PHP file, containing the logic of your count down. You start off with a function call to `arlima_file_args` to declare which arguments your editors can use to customize the count down.
 
 **arlima-count-down.php**
 
@@ -18,7 +18,7 @@ $args = arlima_file_args(array(
     'text' => '%s left until christmas eve 2014'
 ));
 if( !$args ) {
-    // Important to return immediately if arlima_file_args returned
+    // Important to return immediately if arlima_file_args() returned
     // false, this means that Arlima has included the file only to
     // get information about which arguments the file has 
     return;
@@ -44,4 +44,4 @@ add_filter('arlima_article_includes', 'my_file_includes');
 
 ### 3) Add the file to your list
 
-Lorem te ipsum...
+Now you open the list manager in wp-admin and a new meta box will have appeared in bottom right corner, labeled "File includes". In this meta box you will see the file name *arlima-count-down.php*. Drag the file over to a suitable place in your list and you're set to go!
