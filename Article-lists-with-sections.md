@@ -1,1 +1,1 @@
-This page has moved to [wiki/Article-list-sections](https://github.com/victorjonsson/Arlima/wiki/Article-lists-with-sections/)
+This page has moved to [wiki/Article-list-sections](https://github.com/victorjonsson/Arlima/wiki/Article-lists-sections/)
