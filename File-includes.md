@@ -29,7 +29,7 @@ if( !$args ) {
 </div>
 ```
 
-### 2) Let Arlima know about your file
+#### 2) Let Arlima know about your file
 
 The second step is to let Arlima know about your file. You do this by hooking into the action *arlima_article_includes* and return an array with your files.
 
@@ -42,6 +42,6 @@ function my_file_includes($files) {
 add_filter('arlima_article_includes', 'my_file_includes');
 ```
 
-### 3) Add the file to your list
+#### 3) Add the file to your list
 
 Now you open the list manager in wp-admin and a new meta box will have appeared in bottom right corner, labeled "File includes". In this meta box you will see the file name *arlima-count-down.php*. Drag the file over to your list and you're set to go!
