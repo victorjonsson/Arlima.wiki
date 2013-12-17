@@ -45,7 +45,7 @@ The class name will be prefixed with `text-`, the CSS for your sport streamers c
 }
 ```
 
-*Here you can read more about how to add [custom CSS files to arlima](https://github.com/victorjonsson/Arlima/wiki/Custom-css)*
+*Here you can read more about how to [customize the CSS used in Arlima](https://github.com/victorjonsson/Arlima/wiki/Custom-css)*
 
 ## Adding your own streamer images
 
