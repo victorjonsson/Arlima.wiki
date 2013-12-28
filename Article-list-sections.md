@@ -20,7 +20,7 @@ else:
   global $post;
   $current_list = arlima_get_list();
   $list_connector = new Arlima_ListConnector();
-  $connection = $list_connector->getRelationData($post-ID);
+  $connection = $list_connector->getRelationData($post->ID);
   for($i=0; $i<6; $i++): ?>
     <div class="arlima-section section-<?php echo $i ?>">
       <?php arlima_render_list($current_list, array('section'=>$i, 'width'=>$connection['attr']['width'])) ?>
