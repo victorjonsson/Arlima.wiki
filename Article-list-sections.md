@@ -4,7 +4,7 @@ When you create a list (wp-admin -> Manage Lists -> Edit lists) you can choose i
 
 When a list is supporting sections a green button with a plus sign will appear in the right corner of the list  in the list manager. By pressing the button a "section divider" will be inserted in the list. This divider defines where one sections end and another one begins.
 
-There is now template support out-of-the-box for this feature so you will have write your own logic. Here's an example:
+There is no template support out-of-the-box for this feature so you will have write your own logic in the theme. Here's an example of a page templates that supports list sections:
 
 ```php
 <?php
