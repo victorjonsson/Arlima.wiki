@@ -8,7 +8,7 @@ Here's how you create your own templates:
 
 **2)** Rename the file article.tmpl located in the copied template directory to something suitable, the file must have the extension *.tmpl*.
 
-In the template you will have **access to the [aricle data](https://github.com/victorjonsson/Arlima/wiki/Filters-and-actions#wiki-article-array)** and the following variables (see the [template example](#wiki-template-example) for a full example):
+In the template you will have **access to the [aricle data](https://github.com/victorjonsson/Arlima/wiki/Filters-and-actions#wiki-article-array)** and the following variables (see the [template example](#wiki-template-example) for more info):
 
 ```js
 {{class}}  // Class names that describes how the article is configured
