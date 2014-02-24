@@ -27,6 +27,7 @@ Welcome to the Arlima wiki!
 
 #### Misc
 
+- [Upgrading from version 2.x to 3.0](wiki/Upgrading-from-version-2.x-to-3.0)
 - [Using other plugins together with Arlima](wiki/Extending-arlima)
 - [FAQ](wiki/FAQ)
 
