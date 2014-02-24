@@ -2,8 +2,8 @@ We have since the beginning of 2014 started to work on version 3.0 of Arlima. Th
 
 The major changes in the new version can be boiled down to the following:
 
-- jquery-tmpl have been replaced with Mustache
-- jQuery nestedSortable have been removed. The plugin now only relies on jQuery-UI
+- jquery-tmpl has been replaced with Mustache
+- jQuery nestedSortable has been removed. The plugin now only relies on jQuery-UI
 - Some major refactoring of the javascript code in the list manager
 - All previously deprecated functions and arguments are now removed.
 
