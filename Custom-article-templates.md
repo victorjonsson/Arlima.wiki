@@ -7,76 +7,22 @@ Here's how you create your own templates:
 **1)** Copy the directory named *templates* in the Arlima plugin directory to your theme.
 
 **2)** Rename the file article.tmpl located in the copied template directory to something suitable, the file must have the extension *.tmpl*.
-The following variables will be present in the template file:
+
+In the template you will have **access to the [aricle data](https://github.com/victorjonsson/Arlima/wiki/Filters-and-actions#wiki-article-array)** and the following variables (see the [template example](#wiki-template-example) for a full example):
 
 ```js
-// Object containing some info describing the configuration
-// of this particular article
-container : {
-    id : 'id of this article'
-    class : 'class names that describes how this article is configured'
-}
-
-// Object containing article text content
-article : {
-    title : 'The title of this article'
-    url : 'The URL of this article'
-    html_title : 'The title of this article as html',
-    html_text : 'The text content of this article'
-}
-
-// Object describing a streamer. This variable will be false if you
-// haven't chosen a streamer for this article
-streamer : {
-    type : 'the type of streamer you have selected (text|image|extra)',
-    style : 'inline css, will only be present if you have chosen a custom streamer',
-    content : 'the html content of the streamer'
-}
-
-// Object containing image data. This variable will be false if
-// you haven't chosen an image for this article
-image : {
-    html : 'HTML tag for this image, see the default template for instructions',
-    src : 'URL for this image', // only available when template is rendered with javascript in wp-admin
-    url : 'URL for this image', // only available when template is rendered with php
-    image_class :'Suggested class name for this image',
-    image_size : 'The name of the size of this image'
-}
-
-
-// Boolean telling us if this particular article is a child article
-is_child : true|false
-
-// Boolean telling us if this article is a child article and that it has siblings
-is_child_split : true|false
-
-// HTML string with possible child articles
-sub_articles : '...'
-
-// HTML content supposed to be added to the beginning of the article
-article_begin : '...'
-
-// HTML content supposed to be added to the end of the article
-article_end : '...'
-
-// Object with related articles. This variable is false if not articles is related
-related : {
-    // Boolean that is true if we only have one related article, will be
-    // false if we have several related articles
-    is_single : true|false,
-
-    // Array with related articles
-    posts : [
-        {
-            post_title : 'Title of the related article',
-            url : 'URL of the related article',
-            html_comment_stats : 'HTML string with information about the number of comments'
-        },
-        ....
-    ]
-}
-
+{{class}}  // Class names that describes how the article is configured
+{{{article_begin}}}  // Content added via the filter arlima_article_begin 
+{{{article_end}}}  // Content added via the filter arlima_article_end 
+{{{html_streamer}}} // The HTML code of possible streamer
+{{{html_title}}} // The HTML code for the article title
+{{{html_content}}} // The HTML code of the article text
+{{{related}}} // Array with posts that is related to the article
+{{{child_articles}}} // HTML content of rendered child articles
 ```
+
+**Notice!** The first element in your article template should wrap all the content of your article. This wrapping element must have the attribute `data-post="{{post}}"`. You should also add `class="{{class}}"` on the same element to get the article preview in the list manager to be displayed properly.
+
 
 **3)** Add the following code to the file *functions.php* located in your theme directory:
 
@@ -92,9 +38,6 @@ add_filter('arlima_template_paths', 'my_arlima_template_path');
 You can have several different templates, you select which template to use when you create the article list (wp-admin/ -> Article lists -> Edit).
 Here you can read more about jQuery TMPL:
 
-- [jQuery TMPL](https://github.com/jquery/jquery-tmpl)
-- [jQuery TMPL PHP](https://github.com/xyu/jquery-tmpl-php)
-
 
 ## Combining template files
 
@@ -103,81 +46,70 @@ it possible to reuse your template code. The function is called like *\{\{includ
 
 ## Image support
 
-<strong>*As of version 2.8*</strong>
-
-By default the editor can choose between the four different image sizes full, half, third and quarter. By using the template function *\{\{image-support\}\}* you can restrict which image sizes that the editor can choose from. The function can be called anywhere in the template. 
+By default the editor can choose between the siz different image sizes full, half, third, quarter, fifth and sixth. By using the template function *\{\{image-support\}\}* you can restrict which image sizes that the editor can choose from. The function can be called anywhere in the template. 
 
 ## Template example
 
 ```html
-<div id="${container.id}" class="${container.class} tmpl-article">
+<div data-post="{{post}}" class="{{class}} tmpl-article">
+    <article>
 
-  <!-- only allow image sizes third and quarter on parent articles, allow any image size on child articles -->
-  {{image-support size="third, quarter" children-size="*"}}
+        <!-- Make it possible to insert content via PHP using the filter arlima_article_begin -->
+        {{{article_begin}}}
 
-  <article>
-
-    <!-- Bullet point 5 in the interface walkthrough -->
-    {{if streamer}}
-        <div style="${streamer.style}" class="streamer ${streamer.type}">
-            <span>{{html streamer.content}}</span>
+        <!-- Bullet point 5 in the interface walkthrough -->
+        <div class="streamer-wrapper">
+            {{{html_streamer}}}
         </div>
-    {{/if}}
 
-    <!-- Make it possible to insert content via PHP using the filter arlima_article_begin -->
-    {{html article_begin}}
+        <!-- only allow image sizes third and quarter on parent articles, allow any image size on child articles -->
+        {{image-support size="third, quarter" children-size="*"}}
 
-    <!-- Bullet point 7 in the interface walkthrough -->
-    {{if image}}
-        {{if image.src}}
-            <img src="{{html image.src}}" class="${image.image_class} ${image.image_size}" alt="" />
-        {{else}}
-            {{html image.html}}
-        {{/if}}
-    {{/if}}
+        <!-- Bullet point 7 in the interface walkthrough -->
+        {{{html_image}}}
 
-    <!-- Article title -->
-    {{html article.html_title}}
+        <!-- Article title -->
+        {{{html_title}}}
 
-    <!-- The article text, use the filter arlima_article_content to modify the content -->
-    {{html article.html_text}}
+        <!-- The article text, use the filter arlima_article_content to modify the content -->
+        {{{html_content}}}
 
-    <!-- Display posts related to the post that is connected to this article. This will automatically
+        <!-- Display posts related to the post that is connected to this article. This will automatically
          be taken care of if you install the plugin "Microkids Related Posts" -->
-    {{if related}}
-        <div class="teaser-related-posts">
-            <aside>
-                {{if related.single}}
-                    <h3>Reade more</h3>
-                {{else}}
-                    <h3>Related articles</h3>
-                {{/if}}
-                <ul>
-                    {{each related.posts}}
-                        <li>
-                            <a href="${this.url}" class="related">${this.post_title}</a>
-                            {{if this.html_comment_stats}}
-                                <span title="Number of comments" class="num-comments">
-                                    {{html this.html_comment_stats}}
-                                </span>
-                            {{/if}}
-                        </li>
-                    {{/each}}
-                </ul>
-            </aside>
+        {{#related}}
+            <div class="teaser-related-posts">
+                <aside>
+                    {{#related.single}}
+                        <h3>Read more</h3>
+                    {{/related.single}}
+                    {{^related.single}}
+                        <h3>Related articles</h3>
+                    {{/related.single}}
+                    <ul>
+                        {{#related.posts}}
+                            <li>
+                                <a href="{{url}}" class="related">{{post_title}}</a>
+                                {{#html_comment_stats}}
+                                    <span title="Number of comments" class="num-comments">
+                                        {{{html_comment_stats}}}
+                                    </span>
+                                {{/html_comment_stats}}
+                            </li>
+                        {{/related.posts}}
+                    </ul>
+                </aside>
+            </div>
+        {{/related}}
+    </article>
+
+    <!-- Make it possible to insert content via PHP using the filter arlima_article_begin -->                    
+    {{{article_end}}}
+
+    {{#child_articles}}
+        <div class="teaser-children">
+            {{{child_articles}}}
         </div>
-    {{/if}}
-
-  </article>
-
-  {{if sub_articles}}
-    <div class="teaser-children">
-        {{html sub_articles}}
-    </div>
-  {{/if}}
+    {{/child_articles}}
 
 </div>
-
-<!-- Make it possible to insert code via PHP using the filter arlima_article_end -->
-{{html article_end}}
 ```
