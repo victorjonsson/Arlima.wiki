@@ -12,7 +12,7 @@ Welcome to the Arlima wiki!
 
 - [Custom CSS](wiki/Custom-css)
 - [Creating a custom page template](wiki/Writing-a-custom-page-template)
-- [Filters and actions](wiki/Filters-and-actions)
+- [Filters and actions](wiki/Filters-and-actions) *(updated for version 3.0)*
 - [Programmatically insert article lists in your template](wiki/Programmatically-insert-lists)
 - [Creating custom jQuery templates](wiki/Custom-jQuery-templates)
 - [Customized streamers](wiki/Custom-streamers)
