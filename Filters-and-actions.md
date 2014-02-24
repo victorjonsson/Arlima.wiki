@@ -231,29 +231,37 @@ Makes it possible to modify which post types that is queried in the list manager
 
 <h2 id="wiki-article-array">Article array</h2>
 
-*The article array available in the filter callback functions (all variables may be undefined).*
+*The article array available in the filter callbacks and article templates (all variables may be undefined).*
 
 ```js
 'children' => array(),
 'id' => 0,
-'image' => '',
-'image_options' => array(),
-'options' => array(
-    'pre_title' => '',
-    'streamer_color' => '',
-    'streamer_content' => '',
-    'streamer_image' => '',
-    'streamer_type' => 'extra',
-    'hiderelated' => false,
-    'template' => '',
-    'format' => ''
+'image' => array(
+    'attachment' => 0,
+    'alignment' => '',
+    'size' => ''
 ),
-'post_id' => 0,
-'text' => '',
+'options' => array(
+    'preTitle' => '',
+    'streamerColor' => '',
+    'streamerContent' => '',
+    'streamerType' => 'extra',
+    'hideRelated' => false,
+    'template' => '',
+    'format' => '',
+    'scheduled' => '',
+    'scheduledInterval' => ''
+    'sectionDivider' => '',
+    'fileInclude' => '',
+    'fileArgs' => ''
+),
+'post' => 0,
+'content' => '',
 'title' => 'Unknown',
-'title_fontsize' => 24,
+'size' => 24,
 'url' => '',
 'created' => 0,
-'publish_date' => 0,
+'published' => 0,
 'parent' => -1
+'url' => ''
 ```
