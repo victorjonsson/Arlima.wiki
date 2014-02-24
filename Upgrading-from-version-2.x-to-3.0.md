@@ -11,4 +11,5 @@ There should not be any problems to upgrade form version 2.x to 3.0 as long as y
 
 **Article templates** have to be re-written following the Mustasche syntax. You can take a look at article.tmpl shipped with the plugin to get you going.
 
-****  
+**Article object** used in the Arlima filters and the article template has some renamed properties.
+ 
