@@ -3,7 +3,7 @@ There's in fact three different ways to include a PHP function in an Arlima arti
 
 ## Example
 
-Let's say that you want to create a count down script that your editors can use to display the days left until a big event is taking place. You want your editors to have full control over the date to count down to and what text that should be displayed.  
+Let's say that you want to create a count down script that your editors can use to display the days left until a big event is taking place. You want your editors to have full control over the date and the text that should be displayed.  
 
 #### 1) Create the file to be included
 
