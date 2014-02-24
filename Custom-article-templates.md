@@ -102,7 +102,7 @@ By default the editor can choose between the siz different image sizes full, hal
         {{/related}}
     </article>
 
-    <!-- Make it possible to insert content via PHP using the filter arlima_article_begin -->                    
+    <!-- Make it possible to insert content via PHP using the filter arlima_article_end -->                    
     {{{article_end}}}
 
     {{#child_articles}}
