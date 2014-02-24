@@ -42,7 +42,7 @@ include articles that is connected to future posts.
 ## Example code
 Here's a piece of example code for a custom page template that you can use in your theme. Name the file page-arlima.php
 
-```
+```php
 <?php
 /**
  * Template Name: Article List Page
