@@ -234,34 +234,33 @@ Makes it possible to modify which post types that is queried in the list manager
 *The article array available in the filter callbacks and article templates (all variables may be undefined).*
 
 ```js
-'children' => array(),
-'id' => 0,
+'id' => 0, // Article id
 'image' => array(
-    'attachment' => 0,
-    'alignment' => '',
-    'size' => ''
+    'attachment' => 0, // Attachment ID of the image
+    'alignment' => '', // Alignment of the image
+    'size' => '' // The size of the image
 ),
 'options' => array(
-    'preTitle' => '',
-    'streamerColor' => '',
-    'streamerContent' => '',
-    'streamerType' => 'extra',
-    'hideRelated' => false,
-    'template' => '',
-    'format' => '',
-    'scheduled' => '',
-    'scheduledInterval' => ''
-    'sectionDivider' => '',
-    'fileInclude' => '',
-    'fileArgs' => ''
+    'preTitle' => '', // Text used as prefix in the article title
+    'streamerType' => 'extra', // Which type of streamer this article has
+    'streamerContent' => '', // The content of the possible streamer that this article has
+    'streamerColor' => '', // The background color of the possible streamer that this article has
+    'hideRelated' => false, // Whether or not to display related articles
+    'template' => '', // The templates used for this article (falls back on the default template of the list)
+    'format' => '', // The format label for this article 
+    'scheduled' => '', // If this article is scheduled t be displayed at certain days and hours
+    'scheduledInterval' => '' // At which day and at which hours this scheduled article should be displayed
+    'sectionDivider' => '', // Whether or not this article is a "section divider"
+    'fileInclude' => '', // Path to PHP-file that should be included
+    'fileArgs' => '' // query string used as arguments when loading the included file
 ),
-'post' => 0,
-'content' => '',
-'title' => 'Unknown',
-'size' => 24,
-'url' => '',
-'created' => 0,
-'published' => 0,
-'parent' => -1
-'url' => ''
+'post' => 0, // Post ID of possibly connected post
+'title' => 'Unknown', // the title of the article
+'content' => '', // the body content of the article
+'size' => 24, // A level of importance (used as font size by Arlima)
+'created' => 0, // timestamp for when the article was created
+'published' => 0, // timestamp for when article is considered published (inherited from connected worpress post)
+'parent' => -1 // article id if parent exists
+'url' => '', // url of the article
+'children' => array() // Array with child articles, if there is some
 ```
