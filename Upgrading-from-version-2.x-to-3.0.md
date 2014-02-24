@@ -1,0 +1,14 @@
+We have since the beginning of 2014 started to work on version 3.0 of Arlima. This is a critical upgrade of the code to make sure that Arlima can be used with future versions of WordPress without having to bend forks with mind-power. 
+
+The major changes in the new version can be boiled down to the following:
+
+- jquery-tmpl have been replaced with Mustasche
+- jQuery nestedSortable have been removed. The plugin now only relays on jQuery-UI
+- Some major refactoring of the javascript code in the list manager
+- All previously deprecated functions and arguments are now removed.
+
+There should not be any problems to upgrade form version 2.x to 3.0 as long as you don't have custom code that interacts with Arlima, here's what you need to look into if that is the case:
+
+**Article templates** have to be re-written following the Mustasche syntax. You can take a look at article.tmpl shipped with the plugin to get you going.
+
+****  
