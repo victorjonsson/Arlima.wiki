@@ -1,0 +1,1 @@
+This page has moved to [Creating custom article templates](Custom-jQuery-templates)
