@@ -11,5 +11,5 @@ There should not be any problems to upgrade form version 2.x to 3.0 as long as y
 
 **Article templates** have to be re-written following the Mustache syntax. You can take a look at article.tmpl shipped with the plugin to get you going. [Click here for more info](https://github.com/victorjonsson/Arlima/wiki/Custom-article-templates)
 
-**Article object** used in the Arlima filters and the Mustache templates has some [renamed properties](https://github.com/victorjonsson/Arlima/wiki/Filters-and-actions#wiki-article-array).
+**The article object** used in the Arlima filters and the Mustache templates has some [renamed properties](https://github.com/victorjonsson/Arlima/wiki/Filters-and-actions#wiki-article-array).
  
