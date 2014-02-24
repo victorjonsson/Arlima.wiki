@@ -1,10 +1,6 @@
-Arlima uses jQuery templates, both on back-end (when rendering the list on your front page) and
-front-end (when you preview your Arlima articles in wp-admin). Arlima comes with two default templates
-(templates/article.tmpl and templates/giant.tmpl). The template rendering class will search for the template
-file in your theme and if not found fall back on template files located in the Arlima template directory.
-If you only want to modify a certain part of a template you probably don't need to create an entirely
-new template, use [the template filters](Filters-and-actions) instead
-
+Arlima uses [Mustache](http://mustache.github.io/) templates, both on back-end (when rendering the list on your front page) and
+front-end (when you preview your Arlima articles in wp-admin). Arlima comes with three default templates
+(templates/article.tmpl, templates/giant.tmpl and templates/widget.tmpl). The template rendering class will search for the template file in your theme and if not found fall back on template files located in the Arlima template directory. If you only want to modify a certain part of a template you probably don't need to create an entirely new template, use [the template filters](Filters-and-actions) instead
 
 Here's how you create your own templates:
 
