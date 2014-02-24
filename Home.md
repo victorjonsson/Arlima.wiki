@@ -14,7 +14,7 @@ Welcome to the Arlima wiki!
 - [Creating a custom page template](wiki/Writing-a-custom-page-template)
 - [Filters and actions](wiki/Filters-and-actions) *(updated for version 3.0)*
 - [Programmatically insert article lists in your template](wiki/Programmatically-insert-lists)
-- [Creating custom jQuery templates](wiki/Custom-article-templates) *(updated for version 3.0)*
+- [Creating custom article templates](wiki/Custom-article-templates) *(updated for version 3.0)*
 - [Customized streamers](wiki/Custom-streamers)
 - [Article formats](wiki/Custom-formats)
 - [Cache management](wiki/Cache-management)
