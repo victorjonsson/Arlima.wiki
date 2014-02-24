@@ -19,6 +19,7 @@ In the template you will have **access to the [aricle data](https://github.com/v
 {{{html_content}}} // The HTML code of the article text
 {{{related}}} // Array with posts that is related to the article
 {{{child_articles}}} // HTML content of rendered child articles
+{{is_child}} // Whether or not this article is a child article
 ```
 
 **Notice!** The first element in your article template should wrap all the content of your article. This wrapping element must have the attribute `data-post="{{post}}"`. You should also add `class="{{class}}"` on the same element to get the article preview in the list manager to be displayed properly.
