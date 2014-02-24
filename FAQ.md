@@ -46,7 +46,7 @@ Here's a piece of example code that displays all categories in the end of each a
 ```php
 <?php
 function add_arlima_category_labels($data) {
-    $data['content'] = arlima_link_entrywords(trim($data['article']['text']), $data['article']['url']);
+    $data['content'] = arlima_link_entrywords(trim($data['article']['content']), $data['article']['url']);
     // Display the first category if the article is connected to a post
     if( $data['post'] ) {
         $categories = get_the_category();
@@ -65,7 +65,7 @@ Yes, there are several different ways you can go about it. One solution is to ho
 ```php
 <?php
 function arlima_comment_count($data) {
-    $data['content'] = arlima_link_entrywords(trim($data['article']['text']), $data['article']['url']);
+    $data['content'] = arlima_link_entrywords(trim($data['article']['content']), $data['article']['url']);
     if( $data['post'] && $comments = get_comment_count($data['post']->ID) ) {
         $comments_text = ' comment'.($comments['approved'] > 1 ? 's':'');
         $data['content'] .= '<p class="comment-count">'.$comments['approved'].$comments_text.'</p>';
