@@ -1,1 +1,1 @@
-This page has moved to [Creating custom article templates](Custom-jQuery-templates)
+This page has moved to [Creating custom article templates](Custom-article-templates)
