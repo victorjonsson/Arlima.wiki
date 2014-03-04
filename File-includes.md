@@ -7,7 +7,7 @@ Let's say that you want to create a count down script that your editors can use 
 
 #### 1) Create the file to be included
 
-Somewhere in your theme you create a PHP file, containing the logic of your count down. You start off with a function call to `arlima_file_args` to declare which arguments your editors can use to customize the count down.
+Somewhere in your theme you create a PHP file, containing the logic of your count down. You start off with a function call to `arlima_file_args` to declare which arguments your editors can use to customize the count down. These arguments will be available in the article form in the list manager.
 
 **arlima-count-down.php**
 
