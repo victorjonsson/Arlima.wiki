@@ -3,7 +3,7 @@ Welcome to the Arlima wiki!
 #### User manual
 
 - [Publishing article lists](wiki/Publishing-article-lists)
-- [Interface walkthrough](wiki/Interface-walkthrough)
+- [Interface walkthrough](wiki/Interface-walkthrough) *(updated for version 3.0)*
 - [Keyboard shortcuts in the list manager](wiki/Keyboard-shortcuts) *(updated for version 3.0)*
 - Importing article lists from remote websites
 - [Importing RSS-feeds](wiki/Importing-RSS-feeds)
