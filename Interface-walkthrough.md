@@ -19,7 +19,7 @@ wordpress page](Publishing-article-lists) if it should be possible to preview. *
 **6)** Drop down menu where you can control the following:
 
 - Template — Makes it possible to override the default template used in the list.
-- Format — Here you can [read more about article formats](#Custom-formats)
+- Format — Here you can [read more about article formats](Custom-formats)
 - Schedule — Use this option if you only want the article to appear on certain days and/or hours of the day.
 - Admin lock — Control whether or not it should require admin privileges to edit the article.
 
@@ -44,7 +44,7 @@ on the link &quot;edit&quot; to edit the post in wp-admin.
 **14)** Container where you can find some empty article templates that you can drag to your list to start
 off with when you're about to create a new article.
 
-**15)** Container where you can find the [file includes](#File-includes)
+**15)** Container where you can find the [file includes](File-includes)
 
 **16)** Reloads all lists added to the editor.
 
