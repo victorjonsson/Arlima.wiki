@@ -4,7 +4,7 @@
 template used in the article
 
 **1)** Drop down with all article lists. Press on the button "add" and the currently chosen list in
-the drop down list will be added to the list manager.
+the drop down menu will be added to the list manager.
 
 **2)** Input where you can search for a specific list
 
