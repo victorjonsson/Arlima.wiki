@@ -36,6 +36,7 @@ Welcome to the Arlima wiki!
 - http://www.vk.se/
 - http://www.folkbladet.nu/
 - http://www.dalademokraten.se/
+- http://lifesciencesweden.se/
 - http://malarnasfacktidning.se/
 - http://tidningenelektrikern.se/
 - http://www.utryckning.se/
