@@ -1,4 +1,4 @@
-The "Streamer" is what we call a line of text or an image that's positioned above the article image (bullet point 5 in the [interface walkthrough](https://github.com/victorjonsson/Arlima/wiki/Interface-walkthrough)).
+The "Streamer" is what we call a line of text or an image that's positioned above the article image (bullet point 4 in the [interface walkthrough](https://github.com/victorjonsson/Arlima/wiki/Interface-walkthrough)).
 
 ## Adding your own background colors to text streamers
 
