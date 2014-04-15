@@ -1,4 +1,4 @@
-When you create an article your're able to choose a "format" for the article (check point 6 in the [interface walkthrough](Interface-walkthrough)). An article format is nothing more than a class that will be added to the DIV element containing the article. Here's how the code could look like if you wanted to add your own formats:
+When you create an article your're able to choose a "format" for the article (check point 6 in the [interface walkthrough](Interface-walkthrough)). An article format is nothing more than a class that will be added to the DIV element containing the article. Here's how the code could look like if you want to add your own formats:
 
 ```php
 <?php
