@@ -22,7 +22,7 @@ Welcome to the Arlima wiki!
 - [Include PHP files in articles](wiki/File-includes)
 - [Article list sections](wiki/Article-list-sections)
 - Using Arlima in the ordinary category loop
-- [Modifing the list manager with javascript](wiki/Modifing-the-list-manager-with-javascript)*(updated for version 3.0)*
+- [Modifing the list manager with javascript](wiki/Modifing-the-list-manager-with-javascript) *(updated for version 3.0)*
 
 #### Misc
 
