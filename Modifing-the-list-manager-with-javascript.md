@@ -55,7 +55,7 @@ jQuery(document).on('previewUpdate', function(evt, part) {
       lockHTML = '<span class="lock-icon"></span>';
 
   if( hasPost && (part == 'all' || part == 'content') ) {
-      // First remove possible icon added the time this event was triggered
+      // First remove possible icon added the last time this event was triggered
       ArlimaArticlePreview.getContentElement().find('.lock-icon').remove();
       if( isBehindPaywall ) {
           ArlimaArticlePreview.getContentElement().find('p').eq(0).prepend(lockHTML);
