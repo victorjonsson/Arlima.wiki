@@ -1,5 +1,6 @@
-## Adding javascript files
+Sometimes you may have logic in your theme that alters the presentation of your articles (for example some comments graphic loaded by a third-party javascript). This changes of the presentation will not appear in the article preview. You can tackle this by using the javascript events that gets triggered by the list manager. 
 
+## Adding javascript files
 ```php
 add_filter('arlima_admin_scripts-main', 'add_my_scripts_to_list_manager');
 function add_my_scripts_to_list_manager($scripts) {
