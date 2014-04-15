@@ -47,7 +47,7 @@ it possible to reuse your template code. The function is called like *\{\{includ
 
 ## Image support
 
-By default the editor can choose between the siz different image sizes full, half, third, quarter, fifth and sixth. By using the template function *\{\{image-support\}\}* you can restrict which image sizes that the editor can choose from. The function can be called anywhere in the template. 
+By default the editor can choose between the six different image sizes full, half, third, quarter, fifth and sixth. By using the template function *\{\{image-support\}\}* you can restrict which image sizes that the editor can choose from. The function can be called anywhere in the template. 
 
 ## Template example
 
