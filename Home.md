@@ -34,6 +34,7 @@ Welcome to the Arlima wiki!
 #### Some websites using this plugin
 
 - http://www.vk.se/
+- http://norran.se/
 - http://www.folkbladet.nu/
 - http://www.dalademokraten.se/
 - http://lifesciencesweden.se/
