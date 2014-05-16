@@ -7,7 +7,7 @@
 3. Open up a page (or create it) in wp-admin. Down to the right you will see a meta box labeled "Arlima" where 4. you choose the list that you created on step 2.
 5. Go to "Article lists" -> "Manage lists" and start stuffing your article list with interesting content.
 
-## Doing stuff
+## Top links
 
 - [Custom CSS](https://github.com/victorjonsson/Arlima/wiki/Custom-css)
 - [Filters and actions](https://github.com/victorjonsson/Arlima/wiki/Filters-and-actions)
