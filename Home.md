@@ -24,6 +24,12 @@ Welcome to the Arlima wiki!
 - Using Arlima in the ordinary category loop
 - [Modifing the list manager with javascript](wiki/Modifing-the-list-manager-with-javascript) *(updated for version 3.0)*
 
+#### Contributer manual
+
+- [Install, configure and build](wiki/Install,-configure-and-build)
+- Server-side, in depth
+- Front-end, in depth
+
 #### Misc
 
 - [Upgrading from version 2.x to 3.0](wiki/Upgrading-from-version-2.x-to-3.0)
