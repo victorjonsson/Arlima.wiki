@@ -24,7 +24,7 @@ Now you can call the grunt tasks for Arlima!
 ```
 
 ### PHPunit
-To be able to run the unit tests you must install phpunit and add it to your PATH. It also requires that you have a local installation of WordPress. **Notice!** The tests does not mock WordPress nor the database. It will actually create stuff in your WordPress so you should therefor never run the tests in a production environment.
+To be able to run the unit tests you must install [phpunit](http://phpunit.de/) and add it to your PATH. It also requires that you have a local installation of WordPress. **Notice!** The tests does not mock WordPress nor the database. It will actually create stuff in your WordPress so you should therefor never run the tests in a production environment.
 
 ### Localization
 Translating the pot files requires that you hav `msgfmt` installed and added to your PATH.
