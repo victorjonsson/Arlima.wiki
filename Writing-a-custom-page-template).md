@@ -1,1 +1,0 @@
-This page has [moved](https://github.com/victorjonsson/Arlima/wiki/Writing-a-custom-page-template)
