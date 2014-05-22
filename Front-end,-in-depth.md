@@ -1,0 +1,11 @@
+
+In this document we will go through the javascript at work behind Arlima's user interface. In short you could say
+that the interface consists out of six different &quot;views&quot;, each with its own set of javascript objects containing
+the logic needed for each view. In the image below we try to illustrate these views.
+
+![Javascript objects](front-end-js-objects.png)
+
+The point of this illustration is to give you hint of where to start looking if you want to implement a feature in any
+of these views.
+
+*wip, more to come...*
