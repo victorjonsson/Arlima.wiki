@@ -8,6 +8,9 @@ The point of this illustration is to give you hint of where to start looking if 
 
 ### Workflow
 
+In this image we try to illustrate a typical workflow using Arlima and the some of the javascript objects at 
+work at the different stages.
+
 ![Javascript objects](front-end-workflow.png)
 
 *wip, more to come...*
