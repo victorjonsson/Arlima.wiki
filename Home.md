@@ -28,7 +28,7 @@ Welcome to the Arlima wiki!
 
 - [Install, configure and build](wiki/Install,-configure-and-build)
 - Server-side, in depth
-- Front-end, in depth
+- [Front-end, in depth](wiki/Front-end,-in-depth)
 
 #### Misc
 
