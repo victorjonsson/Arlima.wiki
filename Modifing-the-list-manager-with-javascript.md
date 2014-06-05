@@ -44,6 +44,7 @@ jQuery(document).on('previewUpdate', function(evt, part) {
 add_filter('arlima_wp_post', function($post) {
   // Add info about paywall to post object exposed in the list manager
   $post->is_behind_paywall = is_paywall_protected( $post );
+  return $post;
 });
 ```
 
