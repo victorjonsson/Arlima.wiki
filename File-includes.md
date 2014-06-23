@@ -24,7 +24,7 @@ if( !$args ) {
     return;
 }
 ?>
-<div class="tmp-article count-down">
+<div class="tmpl-article count-down">
    <?php printf($args['text'], human_time_dif(strtotime($args['date'])) ) ?>
 </div>
 ```
