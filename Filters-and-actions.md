@@ -108,6 +108,20 @@ add_filter('arlima_article_image', 'my_article_image_hook');
 
 If you **don't want to display the image** you should let the filter function return false instead of the $data array.
 
+You can use the filter `arlima_article_image_tag` if you only want to decorate the HTML of the generated image. 
+
+```php
+// Add caption to arlima images displayed in full
+function my_arlima_image_captions($html, $img_size, $article) {
+  if( $img_size == 'full' ) {
+    $attach = get_post($article['image']['attachment']);
+    $html = sprintf('<div class="img-wrapper">%s<div class="caption">%s</div></div>', $html, $attach->post_excerpt);
+  }
+  return $html; 
+}
+add_filter('arlima_article_image_tag', 'my_arlima_image_captions', 10, 3);
+```
+
 <hr />
 
 ### \# arlima_article_content
