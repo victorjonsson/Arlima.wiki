@@ -271,7 +271,7 @@ Makes it possible to modify which post types that is queried in the list manager
 'size' => 24, // A level of importance (used as font size by Arlima)
 'created' => 0, // timestamp for when the article was created
 'published' => 0, // timestamp for when article is considered published (inherited from connected worpress post)
-'parent' => -1 // Parent article index, will -1 if the article doesn't have a parent
+'parent' => -1 // At what index in the list the parent article can be found, will -1 if the article doesn't have a parent
 'url' => '', // url of the article
 'children' => array() // Array with child articles, if there is some
 ```
