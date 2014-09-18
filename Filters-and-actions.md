@@ -135,7 +135,7 @@ function my_article_content_hook( $data ) {
   $data['content'] = arlima_link_entrywords(trim($data['article']['content']), $data['article']['url']);
   if( $data['post'] ) {
     $num_comments = get_comment_count($data['post']->ID);
-    $data['content'] .= sprintf('<div class="comment-count">%s</div>', $num_comments);
+    $data['content'] .= sprintf('<div class="comment-count">%s</div>', $num_comments['approved']);
   }
   return $data;
 }
