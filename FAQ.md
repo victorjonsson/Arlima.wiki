@@ -31,7 +31,7 @@ Yes, of course! [Click here to read more](Custom-jQuery-templates)
 <hr />
 ### My images does not fill up the article horizontally, what is wrong?
 
-Arlima uses WordPress functions to resize images. These functions will not enlarge images that is to small.
+Arlima uses WordPress functions to resize images. These functions will not enlarge images that is too small.
 
 If you know that the source image is wide enough you should make sure that the width of your article list
 is as wide as the content column. Open your page in wp-admin and increase the number in the input labeled "Width" in the Arlima meta box until the images gets wide enough. 
