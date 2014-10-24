@@ -23,7 +23,7 @@ add_filter('arlima_xyz', 'my_xyz_callback');
 
 ### \# arlima_article_begin
 
-With this filter you can add content that's meant to be added to the beginning of the article. The content
+With this filter you can insert content that's meant to be added to the beginning of the article. The content
 returned by the filter will be accessible in the article template through the variable "article_begin".
 
 ```php
@@ -41,7 +41,7 @@ add_filter('arlima_article_begin', 'my_article_begin_hook');
 
 ### \# arlima_article_end
 
-With this filter you can add content that's meant to be added to the end of the article. The content
+With this filter you can insert content that's meant to be added to the end of the article. The content
 returned by this filter will be accessible in the article template through the variable "article_end".
 
 ```php
