@@ -62,7 +62,7 @@ add_filter('arlima_article_end', 'my_article_end_hook');
 
 Use this filter to modify the presentation of image attachments related to the article. The callback will get the following variables, in addition to the variables that's always provided (list, article, article counter and post). 
 
-- **size_name** The name of the image size (full, half, third, fourth, fifth or 'third')
+- **size_name** The name of the image size (full, half, third, fourth, fifth or sixth)
 - **width** The width that the image is supposed to have
 - **resized** URL to the resized image
 - **source** URL to the default attachment (will be false if no image is attached)
