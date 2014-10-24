@@ -3,7 +3,7 @@ There are several php functions that you can use in your theme to write a custom
 **Related documents:**
 
 - [Filters and actions](Filters-and-actions)
-- [Creating custom jQuery templates](Custom-jQuery-templates)
+- [Creating custom article templates (mustache)](Custom-jQuery-templates)
 
 ## Template functions
 
