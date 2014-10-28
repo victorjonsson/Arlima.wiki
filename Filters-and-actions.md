@@ -224,7 +224,7 @@ Makes it possible to modify which post types that is queried in the list manager
 <hr />
 ### \# arlima_tmpl_width
 
-Use this filter to override the width of the article preview in the list manager.
+The article preview in the list manager will have the same width as the list that the article belongs to. You declare the width of the list when you [relate the list to a page](https://github.com/victorjonsson/Arlima/wiki/Publishing-article-lists#creating-an-article-list-page)). You can, however, override the declared width by using the filter `arlima_tmpl_width`.
 
 ```php
 function my_arlima_tmpl_width( $preview_width, $list ) {
