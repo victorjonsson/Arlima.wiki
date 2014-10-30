@@ -16,7 +16,7 @@ Welcome to the Arlima wiki!
 - [Programmatically insert article lists in your template](wiki/Programmatically-insert-lists)
 - [Creating custom article templates](wiki/Custom-article-templates) *(updated for version 3.0)*
 - [Customized streamers](wiki/Custom-streamers)
-- [Article formats](wiki/Custom-formats)
+- [Article formats](wiki/Article-formats)
 - [Cache management](wiki/Cache-management)
 - [How to modify the post search](wiki/Modified-search)
 - [Include PHP files in articles](wiki/File-includes)
