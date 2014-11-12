@@ -7,7 +7,7 @@ Let's say that you want to create a count down script that your editors can use 
 
 #### 1) Create the file to be included
 
-Somewhere in your theme you create a PHP file, containing the logic of your count down. You start off with a function call to `arlima_file_args` to declare which arguments you can pass on when including the file. These arguments will be possible to edit in the article form.
+Somewhere in your theme you create a PHP file, containing the logic of your count down. You start off with a function call to `arlima_file_args` to declare which arguments you can pass on when including the file (here's a full description of the different types of [file arguments](#File-arguments)). These arguments will be possible to edit in the article form.
 
 **arlima-count-down.php**
 
@@ -66,14 +66,93 @@ Now you open the list manager in wp-admin and a new meta box will have appeared 
 
 ## File arguments
 
-Here you can find the configurations for the different argument types  
+A file argument can be declared using the following attributes
+
+```php
+array(
+   'type' => 'text', // Any of the supported argument types, optional
+   'property' => 'my_arg', // the name of the argument
+   'value' => 'default value',
+   'display' => 'block', // Either block or inline, optional 
+   'width' => '100%', // The width of the field, optional
+   'label' => array(
+      'text' => 'Text label',
+      'placeholder' => 'Can be used instead of text', // optional
+      'display' => 'inline', // Either inline or block, optional
+      'description' => '...' // Optional
+   )
+)
+```
+
+Here you can find the configurations for the different argument types:  
 
 #### Text
 
+```php
+arlima_file_args(array(
+  array(
+    'property' => 'my_arg',
+    'value' => 'default value',
+    'rows' => 5, // If you want a textarea with 5 rows instead of an input     
+    'label' => array(
+      'text' => 'Text label',
+    )
+  )
+);
+```
+
 #### Boolean
 
-#### Number
+```php
+arlima_file_args(array(
+  array(
+    'type' => 'boolean'
+    'property' => 'my_arg',
+    'value' => true,
+    'label' => array(
+      'text' => 'Text label',
+      'yes' => 'Okey' // optional text for positive value
+      'no' => 'No way!' // optional text for negative value
+    )
+  )
+);
+```
 
 #### List
 
+```php
+arlima_file_args(array(
+  array(
+    'type' => 'list'
+    'property' => 'my_arg',
+    'options' => 'Blue, Green, Black, Pink'
+    'value' => 'Black',
+    'label' => array(
+      'text' => 'Text label',
+    )
+  )
+);
+```
+
 #### Date
+
+```php
+arlima_file_args(array(
+  array(
+    'type' => 'date'
+    'property' => 'my_arg',
+    'value' => date('Y-m-d'),
+    'settings' => array(
+      // Any the jquery datepicker options you want
+      'dateFormat' => 'yy-mm-dd'
+    )
+    'label' => array(
+      'text' => 'Text label',
+    )
+  )
+);
+```
+
+#### Number
+
+Use the same attributes as for the text-argument but add `'type' => 'number'`
