@@ -14,8 +14,26 @@ Somewhere in your theme you create a PHP file, containing the logic of your coun
 ```php
 <?php
 $args = arlima_file_args(array(
-    'date' => '2014-12-24', // The date to count down to
-    'text' => '%s left until christmas eve 2014'
+    array(
+        'type' => 'date',
+        'property' => 'count_down_to',
+        'value' => date('Y-m-d', time()+86400),
+        'width' => '30%',
+        'label' => array(
+            'text' => 'Count down to:'
+        ),
+        'settings' => array(
+            'dateFormat' => 'yy-mm-dd'
+        )
+    ),
+    array(
+        'property' => 'text',
+        'value' => '%s left until christmas eve 2014',
+        'label' => array(
+            'text' => 'Text:',
+            'description' => 'Text to be displayed when count down finished'
+        )
+    )
 ));
 if( !$args ) {
     // Important to return immediately if arlima_file_args() returned
@@ -25,7 +43,7 @@ if( !$args ) {
 }
 ?>
 <div class="tmpl-article count-down">
-   <?php printf($args['text'], human_time_dif(strtotime($args['date'])) ) ?>
+    <?php printf($args['text'], human_time_diff(strtotime($args['count_down_to'])) ) ?>
 </div>
 ```
 
@@ -45,3 +63,17 @@ add_filter('arlima_article_includes', 'my_file_includes');
 #### 3) Add the file to your list
 
 Now you open the list manager in wp-admin and a new meta box will have appeared in the bottom right corner, labeled "File includes". In this meta box you will see the file name *arlima-count-down.php*. Drag the file over to your list and you're set to go!
+
+## File arguments
+
+Here you can find the configurations for the different argument types  
+
+#### Text
+
+#### Boolean
+
+#### Number
+
+#### List
+
+#### Date
