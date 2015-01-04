@@ -48,6 +48,7 @@ add_action('arlima_list_manager_article_connection', function() { ?>
 add_filter('arlima_template_object', function($obj, $article) {
    if( !empty($article['post']) ) 
       $obj['related'] = get_related_posts($article['post']);
+   return $obj;
 }, 10, 2);
 
 ```
