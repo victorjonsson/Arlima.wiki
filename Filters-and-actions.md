@@ -140,7 +140,7 @@ add_filter('arlima_article_content', 'my_article_content_hook');
 
 ### \# arlima_article_related_content
 
-This filter can be used to send content of any type related to current article to the article template. *(Tip: install the plugin [Related Posts for Wordpress](http://wordpress.org/extend/plugins/microkids-related-posts/) and Arlima will automatically take care of this for you)*. If you don't want any related content to be sent to the template you should return false, instead of the $data array.
+This filter can be used to send content of any type related to current article to the article template.
 
 ```php
 // Show related post
