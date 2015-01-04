@@ -45,12 +45,12 @@ add_action('arlima_list_manager_article_connection', function() { ?>
 
 
 // Make related posts available in the article template
-add_filter('arlima_template_object', function($obj, $article) {
-   if( !empty($article['post']) ) 
-      $obj['related'] = get_related_posts($article['post']);
-   return $obj;
-}, 10, 2);
-
+// 
+add_filter('arlima_article_related_content', function($count, $article, $post) {
+   if( !empty($post) && empty($article['options']['hideRelated']) ) 
+      return get_related_posts($article['post']);
+   return false;
+}, 10, 3);
 ```
 
 **article.tmpl**
