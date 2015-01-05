@@ -21,10 +21,9 @@ function get_related_posts( $post_id = false) {
             $data = array('single' => count($related_posts) == 1, 'posts'=>array());
             foreach ( $related_posts as $related ) {
                 $related->url = get_permalink ( $related->ID );
-                $related->html_comment_stats = 0;
                 $stats = wp_count_comments($post_id);
-                if( is_object($stats) && property_exists($stats, 'approved') )
-                    $related->html_comment_stats = $stats->approved;
+                if( is_object($stats) && !empty($stats->approved) )
+                    $related->num_comments = $stats->approved;
 
                 $data['posts'][] = $related;
             }
@@ -69,11 +68,11 @@ add_filter('arlima_article_related_content', function($count, $article, $post) {
                 {{#related.posts}}
                     <li>
                         <a href="{{url}}" class="related">{{post_title}}</a>
-                        {{#html_comment_stats}}
+                        {{#num_comments}}
                             <span title="Number of comments" class="num-comments">
-                                {{{html_comment_stats}}}
+                                {{{num_comments}}}
                             </span>
-                        {{/html_comment_stats}}
+                        {{/num_comments}}
                     </li>
                 {{/related.posts}}
             </ul>
