@@ -5,7 +5,7 @@ Here's an example of how you could integrate MRP with Arlima.
 ```php
 
 /**
- * Get an array with related posts that can be used in article templates used by Arlima.
+ * Get an array with related posts that can be used in Arlima's article templates.
  * @param bool|int $post_id - Optional
  * @return array|bool
  */
@@ -45,7 +45,6 @@ add_action('arlima_list_manager_article_connection', function() { ?>
 
 
 // Make related posts available in the article template
-// 
 add_filter('arlima_article_related_content', function($count, $article, $post) {
    if( !empty($post) && empty($article['options']['hideRelated']) ) 
       return get_related_posts($article['post']);
