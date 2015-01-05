@@ -34,8 +34,8 @@ function get_related_posts( $post_id = false) {
     return $data;
 }
 
-// Add checkbox that can be used by editors to determin if 
-// related posts should be displayed in the article
+// Add checkbox that can be used by editors to control whether 
+// or not related posts should be displayed in the article
 add_action('arlima_list_manager_article_connection', function() { ?> 
    <label class="alignright">
      Hide related posts:
