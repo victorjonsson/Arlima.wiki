@@ -42,8 +42,10 @@ Welcome to the Arlima wiki!
 - http://www.vk.se/
 - http://norran.se/
 - http://www.folkbladet.nu/
+- http://esport.aftonbladet.se/
+- http://magazin24.se/
+- http://lifesciencesweden.se/
 - http://malarnasfacktidning.se/
 - http://tidningenelektrikern.se/
-- http://lifesciencesweden.se/
-- http://www.utryckning.se/
-- http://victorjonsson.se/
+- http://orebrotribune.se/
+- http://handelstrender.se/
