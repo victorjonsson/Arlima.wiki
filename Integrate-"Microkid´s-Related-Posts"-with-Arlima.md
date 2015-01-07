@@ -1,4 +1,4 @@
-Here's an example of how you could integrate MRP with Arlima.
+Here's an example of how to integrate MRP with Arlima.
 
 **functions.php**
 
