@@ -1,17 +1,40 @@
-Lorem te ipsum
+Lorem te ipsum...
 
 
 
 ### Assemble list objects
 
-To assemble list objects you can use `Arlima_ListBuilder` which can be accessed statically via `Arlima_List::builder`. This can "assemble" list objects following a set of instructions, it also uses method chaining.
+To assemble list objects you can use `Arlima_ListBuilder` which can be accessed statically via `Arlima_List::builder`. This class can "assemble" list objects following a set of instructions, it also uses method chaining.
 
 Use either the method `id()` or `slug()` to reference a list object
 
 ```php
-
 // Load the latest version of a list (future articles excluded)
 $list = Arlima_List::builder()->id(12)->build();
 $list = Arlima_List::builder()->slug('my-list')->build();
 
+// Load latest version of a list including future articles
+$list = Arlima_List::builder()
+              ->id(12)
+              ->includeFuturePosts()
+              ->build();
+
+// Load a specific version of a list including future articles
+$list = Arlima_List::builder()
+              ->id(12)
+              ->version(1192)
+              ->includeFuturePosts()
+              ->build();
+
+// Load preview version of a list
+$list = Arlima_List::builder()
+              ->id(12)
+              ->loadPreview()
+              ->build();
+
+// Load latest version of a list that is connected to 
+// a specific page (excluding future articles)
+$list = Arlima_List::builder()
+              ->fromPage(341)
+              ->build();
 ```
