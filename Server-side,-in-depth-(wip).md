@@ -48,4 +48,4 @@ $list = Arlima_List::builder()
 $list = Arlima_List::builder()->import('http://website.de/feed')->build();
 ```
 
-Note that you also can use the template function (arlima_load_list)[https://github.com/victorjonsson/Arlima/wiki/Writing-a-custom-page-template#arlima_load_list-id_or_slug-versionfalse-include_future_postfalse---arlima_list]
+Note that you also can use the template function [arlima_load_list](https://github.com/victorjonsson/Arlima/wiki/Writing-a-custom-page-template#arlima_load_list-id_or_slug-versionfalse-include_future_postfalse---arlima_list)
