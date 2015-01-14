@@ -37,4 +37,13 @@ $list = Arlima_List::builder()
 $list = Arlima_List::builder()
               ->fromPage(341)
               ->build();
+
+// Load external list, including future posts
+$list = Arlima_List::builder()
+              ->import('http://website.fi/sport/arlima-export/')
+              ->includeFuturePosts();
+              ->build();
+
+// Load a remote RSS feed
+$list = Arlima_List::builder()->import('http://website.de/feed')->build();
 ```
