@@ -4,7 +4,7 @@ In this document we will try to go through the integral parts of Arlimas system 
 
 ### Assemble list objects
 
-To assemble list objects you can use `Arlima_ListBuilder` which can be accessed statically via `Arlima_List::builder`. This class can "assemble" list objects following a set of instructions, it also uses method chaining.
+To get hold of list objects you can use `Arlima_ListBuilder` which can be accessed statically via `Arlima_List::builder`. This class can construct list objects following a set of instructions, it also uses method chaining.
 
 Use either the method `id()` or `slug()` to reference a list object.
 
