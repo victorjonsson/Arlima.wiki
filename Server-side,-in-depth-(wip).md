@@ -6,6 +6,8 @@ In this document we will try to go through the integral parts of Arlimas system 
 
 Lorem te ipsum...
 
+--- IMAGE ---
+
 ### Object repositories
 
 Lorem te ipsum dolor sit amet...
