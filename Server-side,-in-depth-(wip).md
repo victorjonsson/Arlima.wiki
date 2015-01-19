@@ -1,4 +1,4 @@
-In this document we will try to go through the integral parts of Arlimas system design on the server side. What you will find reading this documentation is that Arlima is a self contained system integrated with WordPress in form of a plugin. This is an intentional design, treating portability and modifiability as two highly prioritized quality attributes of the system architecture.
+In this document we will try to go through the integral parts of Arlimas system design on the server side. What you will find reading this documentation is that Arlima is a self-ontained system integrated with WordPress in form of a plugin. This is an intentional design, treating portability and modifiability as two highly prioritized quality attributes of the system architecture.
 
  --- Image ---
 
@@ -16,14 +16,14 @@ $list = Arlima_List::builder()->slug('my-list')->build();
 // Load latest version of a list including future articles
 $list = Arlima_List::builder()
               ->id(12)
-              ->includeFuturePosts()
+              ->includeFutureArticles()
               ->build();
 
 // Load a specific version of a list including future articles
 $list = Arlima_List::builder()
               ->id(12)
               ->version(1192)
-              ->includeFuturePosts()
+              ->includeFutureArticles()
               ->build();
 
 // Load preview version of a list
@@ -41,7 +41,7 @@ $list = Arlima_List::builder()
 // Load external list, including future posts
 $list = Arlima_List::builder()
               ->import('http://website.fi/sport/arlima-export/')
-              ->includeFuturePosts();
+              ->includeFutureArticles();
               ->build();
 
 // Load a remote RSS feed
