@@ -30,7 +30,7 @@ Lorem te ipsum dolor sit amet...
 
 ### Constructing list objects
 
-To get hold of list objects you can use `Arlima_ListBuilder` which can be accessed statically via `Arlima_List::builder`. This class can construct list objects following a set of instructions, it also uses method chaining.
+To get hold of list objects containing articles belonging to certain versions you can use `Arlima_ListBuilder`, which can be accessed statically via `Arlima_List::builder`. This class can construct list objects following a set of instructions, it also uses method chaining.
 
 Use either the method `id()` or `slug()` to reference a list object.
 
