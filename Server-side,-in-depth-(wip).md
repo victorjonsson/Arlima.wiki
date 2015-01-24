@@ -16,7 +16,9 @@ Looking at the model below you'll see the design of Arlima at its core. Arlima h
 
 ### Conceptual model 
 
-Lorem te ipsum...
+At a conceptual level you could say that Arlima is a tool for arranging a bunch of articles in a bunch of different lists. You then probably think that these articles is the same as WordPress posts but that is not the case. Arlima has its own article object which is nothing other than a container for data representing something. This "something" might be a post in a WordPress database but it might just as well be an article on an external website, it might even be something totally different like a reference to a PHP-file in the local filesystem that should be executed when the article gets rendered.  
+
+In the conceptual model below we try to illustrate some of the entities and how they relate to one another.
 
 ![Concept](concept.png)
 
