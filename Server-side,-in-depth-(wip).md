@@ -1,4 +1,4 @@
-In this document we will try to go through the integral parts of Arlimas system design on the server side. What you will find reading this documentation is that Arlima is a somewhat stand-alone system integrated with WordPress in form of a plugin. This is an intentional design, treating portability and modifiability as two highly prioritized quality attributes of the system architecture.
+In this document we will go through the integral parts of Arlimas system design on the server side. What you will find reading this documentation is that Arlima is a somewhat stand-alone system integrated with WordPress in form of a plugin. This is an intentional design, treating portability and modifiability as two highly prioritized quality attributes of the system architecture.
 
 **Table of contents**
 
