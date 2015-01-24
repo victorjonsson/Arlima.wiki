@@ -10,7 +10,7 @@ Looking at the model below you can see the design of Arlima at it's core. Arlima
 
 Lorem te ipsum...
 
---- IMAGE ---
+![Concept](concept.png)
 
 ### Object repositories
 
