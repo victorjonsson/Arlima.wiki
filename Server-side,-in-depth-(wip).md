@@ -1,5 +1,13 @@
 In this document we will try to go through the integral parts of Arlimas system design on the server side. What you will find reading this documentation is that Arlima is a somewhat stand-alone system integrated with WordPress in form of a plugin. This is an intentional design, treating portability and modifiability as two highly prioritized quality attributes of the system architecture.
 
+**Table of contents**
+
+- [UML](#uml) — The overall design of the core system. 
+- [Conceptual model](#conceptual-model) — What is what and how do they all relate to one another.
+- [Object repositories](#object-repositories) — Lorem te ipsum
+- [List builder](#Constructing-list-objects) — Putting it all together
+
+
 ### UML
 
 Looking at the model below you can see the design of Arlima at it's core. Arlima's server bits has two 
@@ -18,7 +26,7 @@ Lorem te ipsum dolor sit amet...
 
 ![UML, repositories](repos2.png)
 
-### Assemble list objects
+### Constructing list objects
 
 To get hold of list objects you can use `Arlima_ListBuilder` which can be accessed statically via `Arlima_List::builder`. This class can construct list objects following a set of instructions, it also uses method chaining.
 
