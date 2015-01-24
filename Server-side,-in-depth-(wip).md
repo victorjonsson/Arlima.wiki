@@ -12,7 +12,7 @@ In this document we will try to go through the integral parts of Arlimas system 
 
 Looking at the model below you'll see the design of Arlima at its core. Arlima has two responsibilites on the server side, creation of objects and rendering of lists. Arlima does this with help of the underlying CMS (WordPress) and Mustache. Arlima never interacts directly with these two helper systems, all is handled via the facades `TemplateEngine` and `CMSInterface`
 
-![UML](uml.png?v2)
+![UML](uml.png?v3)
 
 ### Conceptual model 
 
