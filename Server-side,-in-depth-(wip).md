@@ -16,7 +16,7 @@ Lorem te ipsum...
 
 Lorem te ipsum dolor sit amet...
 
-![UML, repositories](repos.png)
+![UML, repositories](repos.png?v2)
 
 ### Assemble list objects
 
