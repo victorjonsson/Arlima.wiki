@@ -78,6 +78,7 @@ Note that you also can use the template function [arlima_load_list](https://gith
 
 
 | Visibility | Function |
+|------------|----------|
 | public | strong>public function count()</strong> : <em>int</em |
 | public | strong>public function offsetGet(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em |
 | public | strong>public function offsetUnset(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em |
