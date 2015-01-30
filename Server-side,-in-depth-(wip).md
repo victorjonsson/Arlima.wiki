@@ -94,7 +94,7 @@ Note that you also can use the template function [arlima_load_list](https://gith
 | public | strong>public function getPostID()</strong> : <em>mixed</em |
 | public | strong>public function getTitle(</strong><em>string</em> <strong>$linebreak_replace=' '</strong><strong>)</strong> : <em>mixed</em |
 | public | strong>public function getContent()</strong> : <em>mixed</em |
-| public | strong>public function canBeRendered()</strong> : <em>bool</em<br />Whether or not this article should be rendered.<br />It should not be rendered in case...<br />... the article is missing both title and content<br />... the article is scheduled to be displayed at another time<br />... it's not published |
+| public | strong>public function canBeRendered()</strong> : <em>bool</em<br /><br />Whether or not this article should be rendered.<br />It should not be rendered in case...<br />... the article is missing both title and content<br />... the article is scheduled to be displayed at another time<br />... it's not published |
 | public | strong>public function getSize()</strong> : <em>mixed</em |
 | public | strong>public function getAttachment()</strong> : <em>mixed</em |
 | public | strong>public function getImageAlignment()</strong> : <em>mixed</em |
@@ -103,9 +103,9 @@ Note that you also can use the template function [arlima_load_list](https://gith
 | public | strong>public function hasImage()</strong> : <em>bool</em |
 | public | strong>public function isChild()</strong> : <em>mixed</em |
 | public | strong>public function isScheduled()</strong> : <em>bool</em |
-| public | strong>public function isEmpty()</strong> : <em>bool</em<br />Is this article considered empty? No title nor content nor image |
+| public | strong>public function isEmpty()</strong> : <em>bool</em<br /><br />Is this article considered empty? No title nor content nor image |
 | public | strong>public function isPublished()</strong> : <em>bool</em |
 | public | strong>public function hasPost()</strong> : <em>bool</em |
-| public | strong>public function getURL()</strong> : <em>string</em<br />Get the URL of this article which is either the URL of the post connected to the article<br />or the option "overridingURL". This function will return an empty string if<br />the article does'nt have any URL |
-| public | strong>public function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false</strong><strong>)</strong> : <em>string</em<br />Get an article option, will return the value of $default if the option does'nt exist |
-| protected | strong>protected function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval</strong><strong>)</strong> : <em>bool</em<br />Will try to parse a schedule-interval-formatted string and determine<br />if we're currently in this time interval |
+| public | strong>public function getURL()</strong> : <em>string</em<br /><br />Get the URL of this article which is either the URL of the post connected to the article<br />or the option "overridingURL". This function will return an empty string if<br />the article does'nt have any URL |
+| public | strong>public function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false</strong><strong>)</strong> : <em>string</em<br /><br />Get an article option, will return the value of $default if the option does'nt exist |
+| protected | strong>protected function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval</strong><strong>)</strong> : <em>bool</em<br /><br />Will try to parse a schedule-interval-formatted string and determine<br />if we're currently in this time interval |
