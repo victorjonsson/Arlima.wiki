@@ -76,8 +76,6 @@ $list = Arlima_List::builder()->import('http://website.de/feed')->build();
 
 Note that you also can use the template function [arlima_load_list](https://github.com/victorjonsson/Arlima/wiki/Writing-a-custom-page-template#arlima_load_list-id_or_slug-versionfalse-include_future_postfalse---arlima_list).
 
-<strong>function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false)</strong> : <em>string</em><br /><em>Get an article option, will return the value of $default if the option does'nt exist</em>
-
 | Visibility | Function |
 |:-----------|:---------|
 | public | <strong>function addChild(</strong><em>array</em> <strong>$article_data)</strong> : <em>void</em> |
