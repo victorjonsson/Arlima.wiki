@@ -94,7 +94,7 @@ Note that you also can use the template function [arlima_load_list](https://gith
 | public | <strong>function getPostID()</strong> : <em>mixed</em></em> |
 | public | <strong>function getTitle(</strong><em>string</em> <strong>$linebreak_replace=' '</strong><strong>)</strong> : <em>mixed</em></em> |
 | public | <strong>function getContent()</strong> : <em>mixed</em></em> |
-| public | <strong>function canBeRendered()</strong> : <em>bool</em><hr /><em>Whether or not this article should be rendered.<br />
+| public | <strong>function canBeRendered()</strong> : <em>bool</em><br /><em>Whether or not this article should be rendered.<br />
 It should not be rendered in case...<br />
 ... the article is missing both title and content<br />
 ... the article is scheduled to be displayed at another time<br />
@@ -107,12 +107,12 @@ It should not be rendered in case...<br />
 | public | <strong>function hasImage()</strong> : <em>bool</em></em> |
 | public | <strong>function isChild()</strong> : <em>mixed</em></em> |
 | public | <strong>function isScheduled()</strong> : <em>bool</em></em> |
-| public | <strong>function isEmpty()</strong> : <em>bool</em><hr /><em>Is this article considered empty? No title nor content nor image</em> |
+| public | <strong>function isEmpty()</strong> : <em>bool</em><br /><em>Is this article considered empty? No title nor content nor image</em> |
 | public | <strong>function isPublished()</strong> : <em>bool</em></em> |
 | public | <strong>function hasPost()</strong> : <em>bool</em></em> |
-| public | <strong>function getURL()</strong> : <em>string</em><hr /><em>Get the URL of this article which is either the URL of the post connected to the article<br />
+| public | <strong>function getURL()</strong> : <em>string</em><br /><em>Get the URL of this article which is either the URL of the post connected to the article<br />
 or the option "overridingURL". This function will return an empty string if<br />
 the article does'nt have any URL</em> |
-| public | <strong>function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false</strong><strong>)</strong> : <em>string</em><hr /><em>Get an article option, will return the value of $default if the option does'nt exist</em> |
-| protected | <strong>function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval</strong><strong>)</strong> : <em>bool</em><hr /><em>Will try to parse a schedule-interval-formatted string and determine<br />
+| public | <strong>function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false</strong><strong>)</strong> : <em>string</em><br /><em>Get an article option, will return the value of $default if the option does'nt exist</em> |
+| protected | <strong>function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval</strong><strong>)</strong> : <em>bool</em><br /><em>Will try to parse a schedule-interval-formatted string and determine<br />
 if we're currently in this time interval</em> |
