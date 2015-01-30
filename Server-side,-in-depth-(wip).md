@@ -78,20 +78,20 @@ Note that you also can use the template function [arlima_load_list](https://gith
 
 | Visibility | Function |
 |:-----------|:---------|
-| public | <strong>function toArray()</strong> : <em>array</em></em> |
-| public | <strong>function hasChildren()</strong> : <em>mixed</em></em> |
-| public | <strong>function addChild(</strong><em>mixed</em> <strong>$article_data</strong><strong>)</strong> : <em>mixed</em></em> |
+| public | <strong>function toArray()</strong> : <em>array</em><br /><em>Get all data of the article as an array</em> |
+| public | <strong>function hasChildren()</strong> : <em>bool</em><br /><em>Tells whether or not this article is a parent of other articles (see getChildren())</em> |
+| public | <strong>function addChild(</strong><em>array</em> <strong>$article_data</strong><strong>)</strong> : <em>mixed</em></em> |
 | public | <strong>function getChildArticles()</strong> : <em>Arlima_Article[]</em></em> |
-| public | <strong>function getPublishTime()</strong> : <em>mixed</em></em> |
-| public | <strong>function getCreationTime()</strong> : <em>mixed</em></em> |
-| public | <strong>function getId()</strong> : <em>mixed</em></em> |
-| public | <strong>function getParentIndex()</strong> : <em>mixed</em></em> |
-| public | <strong>function getPostID()</strong> : <em>mixed</em></em> |
-| public | <strong>function getTitle(</strong><em>string</em> <strong>$linebreak_replace=' '</strong><strong>)</strong> : <em>mixed</em></em> |
-| public | <strong>function getContent()</strong> : <em>mixed</em></em> |
-| public | <strong>function canBeRendered()</strong> : <em>bool</em><br /><em>Whether or not this article should be rendered.<br />It should not be rendered in case...<br />... the article is missing both title and content<br />... the article is scheduled to be displayed at another time<br />... it's not published</em> |
-| public | <strong>function getSize()</strong> : <em>mixed</em></em> |
-| public | <strong>function getAttachment()</strong> : <em>mixed</em></em> |
+| public | <strong>function getPublishTime()</strong> : <em>int</em><br /><em>Get unix timestamp in seconds of when this article is considered published</em> |
+| public | <strong>function getCreationTime()</strong> : <em>int</em><br /><em>Get unix timestamp in seconds of when this article is created</em> |
+| public | <strong>function getId()</strong> : <em>int</em></em> |
+| public | <strong>function getParentIndex()</strong> : <em>int</em><br /><em>Will return -1 if this article does'nt have a parent article (see ischild())</em> |
+| public | <strong>function getPostID()</strong> : <em>int</em><br /><em>Get id of possibly connected post</em> |
+| public | <strong>function getTitle(</strong><em>string</em> <strong>$linebreak_replace=' '</strong><strong>)</strong> : <em>string</em><br /><em>Get title of the article. Set parameter $linebreak_replace to '<br>' if you want to convert double-underscore to a linebreak</em> |
+| public | <strong>function getContent()</strong> : <em>string</em><br /><em>Get the body content of the article</em> |
+| public | <strong>function canBeRendered()</strong> : <em>bool</em><br /><em>Whether or not this article should be rendered. It should not be rendered in case the articleis missing both title and content or the article is scheduled to be displayed at another timeor if it's not yet published</em> |
+| public | <strong>function getSize()</strong> : <em>int</em><br /><em>Get "size" of the article. This is normally used as font-size of the articletitle when the article get rendered</em> |
+| public | <strong>function getAttachment()</strong> : <em>int|string</em><br /><em>Get id of possibly connected attachment (alias for image). Will return empty stringif no attachment exists</em> |
 | public | <strong>function getImageAlignment()</strong> : <em>mixed</em></em> |
 | public | <strong>function getImageSize()</strong> : <em>mixed</em></em> |
 | public | <strong>function getImageURL()</strong> : <em>mixed</em></em> |
@@ -101,6 +101,6 @@ Note that you also can use the template function [arlima_load_list](https://gith
 | public | <strong>function isEmpty()</strong> : <em>bool</em><br /><em>Is this article considered empty? No title nor content nor image</em> |
 | public | <strong>function isPublished()</strong> : <em>bool</em></em> |
 | public | <strong>function hasPost()</strong> : <em>bool</em></em> |
-| public | <strong>function getURL()</strong> : <em>string</em><br /><em>Get the URL of this article which is either the URL of the post connected to the article or the option "overridingURL". This function will return an empty string if the article does'nt have any URL</em> |
+| public | <strong>function getURL()</strong> : <em>string</em><br /><em>Get the URL of this article which is either the URL of the post connected to the articleor the option "overridingURL". This function will return an empty string ifthe article does'nt have any URL</em> |
 | public | <strong>function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false</strong><strong>)</strong> : <em>string</em><br /><em>Get an article option, will return the value of $default if the option does'nt exist</em> |
-| protected | <strong>function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval</strong><strong>)</strong> : <em>bool</em><br /><em>Will try to parse a schedule-interval-formatted string and determine<br />if we're currently in this time interval</em> |
+| protected | <strong>function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval</strong><strong>)</strong> : <em>bool</em><br /><em>Will try to parse a schedule-interval-formatted string and determineif we're currently in this time interval</em> |
