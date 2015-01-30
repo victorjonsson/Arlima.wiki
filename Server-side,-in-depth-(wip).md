@@ -80,12 +80,12 @@ Note that you also can use the template function [arlima_load_list](https://gith
 |:-----------|:---------|
 | public | <strong>function addChild(</strong><em>array</em> <strong>$article_data)</strong> : <em>void</em> |
 | public | <strong>function canBeRendered()</strong> : <em>bool</em><br /><em>Whether or not the article should be rendered. It should not be rendered in case the article is missing both title and content or the article is scheduled to be displayed at another time or if it's not yet published</em> |
-| public | <strong>function getAttachment()</strong> : <em>int|string</em><br /><em>Get id of possibly connected attachment (alias for image). Will return empty string if no attachment exists</em> |
 | public | <strong>function getChildArticles()</strong> : <em>Arlima_Article[]</em> |
 | public | <strong>function getContent()</strong> : <em>string</em><br /><em>Get the body content of the article</em> |
 | public | <strong>function getCreationTime()</strong> : <em>int</em><br /><em>Get an unix timestamp (in seconds) of when the article was created</em> |
 | public | <strong>function getId()</strong> : <em>int</em> |
 | public | <strong>function getImageAlignment()</strong> : <em>mixed</em> |
+| public | <strong>function getImageId()</strong> : <em>int|string</em><br /><em>Get id of possibly connected image. Will return empty string if no images is attached to the article</em> |
 | public | <strong>function getImageSize()</strong> : <em>mixed</em> |
 | public | <strong>function getImageURL()</strong> : <em>mixed</em> |
 | public | <strong>function getParentIndex()</strong> : <em>int</em><br /><em>Will return -1 if the article does'nt have a parent article (see ischild())</em> |
