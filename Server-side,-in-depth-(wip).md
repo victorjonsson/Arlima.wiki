@@ -78,11 +78,6 @@ Note that you also can use the template function [arlima_load_list](https://gith
 
 | Visibility | Function |
 |:-----------|:---------|
-| public | <strong>function count()</strong> : <em>int</em></em> |
-| public | <strong>function offsetGet(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em></em> |
-| public | <strong>function offsetUnset(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em></em> |
-| public | <strong>function offsetExists(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em></em> |
-| public | <strong>function offsetSet(</strong><em>mixed</em> <strong>$offset</strong>, <em>mixed</em> <strong>$value</strong><strong>)</strong> : <em>mixed</em></em> |
 | public | <strong>function toArray()</strong> : <em>array</em></em> |
 | public | <strong>function hasChildren()</strong> : <em>mixed</em></em> |
 | public | <strong>function addChild(</strong><em>mixed</em> <strong>$article_data</strong><strong>)</strong> : <em>mixed</em></em> |
