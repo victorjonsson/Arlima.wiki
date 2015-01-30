@@ -78,11 +78,6 @@ Note that you also can use the template function [arlima_load_list](https://gith
 
 | Visibility | Function |
 |:-----------|:---------|
-| public | <strong>function count()</strong> : <em>int</em></em> |
-| public | <strong>function offsetGet(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em></em> |
-| public | <strong>function offsetUnset(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em></em> |
-| public | <strong>function offsetExists(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em></em> |
-| public | <strong>function offsetSet(</strong><em>mixed</em> <strong>$offset</strong>, <em>mixed</em> <strong>$value</strong><strong>)</strong> : <em>mixed</em></em> |
 | public | <strong>function toArray()</strong> : <em>array</em></em> |
 | public | <strong>function hasChildren()</strong> : <em>mixed</em></em> |
 | public | <strong>function addChild(</strong><em>mixed</em> <strong>$article_data</strong><strong>)</strong> : <em>mixed</em></em> |
@@ -106,6 +101,6 @@ Note that you also can use the template function [arlima_load_list](https://gith
 | public | <strong>function isEmpty()</strong> : <em>bool</em><br /><em>Is this article considered empty? No title nor content nor image</em> |
 | public | <strong>function isPublished()</strong> : <em>bool</em></em> |
 | public | <strong>function hasPost()</strong> : <em>bool</em></em> |
-| public | <strong>function getURL()</strong> : <em>string</em><br /><em>Get the URL of this article which is either the URL of the post connected to the article<br />or the option "overridingURL". This function will return an empty string if<br />the article does'nt have any URL</em> |
+| public | <strong>function getURL()</strong> : <em>string</em><br /><em>Get the URL of this article which is either the URL of the post connected to the article or the option "overridingURL". This function will return an empty string if the article does'nt have any URL</em> |
 | public | <strong>function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false</strong><strong>)</strong> : <em>string</em><br /><em>Get an article option, will return the value of $default if the option does'nt exist</em> |
 | protected | <strong>function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval</strong><strong>)</strong> : <em>bool</em><br /><em>Will try to parse a schedule-interval-formatted string and determine<br />if we're currently in this time interval</em> |
