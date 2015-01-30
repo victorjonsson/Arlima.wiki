@@ -89,11 +89,7 @@ Note that you also can use the template function [arlima_load_list](https://gith
 | public | <strong>function getPostID()</strong> : <em>mixed</em></em> |
 | public | <strong>function getTitle(</strong><em>string</em> <strong>$linebreak_replace=' '</strong><strong>)</strong> : <em>mixed</em></em> |
 | public | <strong>function getContent()</strong> : <em>mixed</em></em> |
-| public | <strong>function canBeRendered()</strong> : <em>bool</em><br /><em>Whether or not this article should be rendered.<br />
-It should not be rendered in case...<br />
-... the article is missing both title and content<br />
-... the article is scheduled to be displayed at another time<br />
-... it's not published</em> |
+| public | <strong>function canBeRendered()</strong> : <em>bool</em><br /><em>Whether or not this article should be rendered.<br />It should not be rendered in case...<br />... the article is missing both title and content<br />... the article is scheduled to be displayed at another time<br />... it's not published</em> |
 | public | <strong>function getSize()</strong> : <em>mixed</em></em> |
 | public | <strong>function getAttachment()</strong> : <em>mixed</em></em> |
 | public | <strong>function getImageAlignment()</strong> : <em>mixed</em></em> |
