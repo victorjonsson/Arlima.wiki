@@ -75,3 +75,54 @@ $list = Arlima_List::builder()->import('http://website.de/feed')->build();
 ```
 
 Note that you also can use the template function [arlima_load_list](https://github.com/victorjonsson/Arlima/wiki/Writing-a-custom-page-template#arlima_load_list-id_or_slug-versionfalse-include_future_postfalse---arlima_list).
+
+| Function |
+| <strong>public function count()</strong> : <em>int</em> |
+| <strong>public function offsetGet(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em> |
+| <strong>public function offsetUnset(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em> |
+| <strong>public function offsetExists(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em> |
+| <strong>public function offsetSet(</strong><em>mixed</em> <strong>$offset</strong>, <em>mixed</em> <strong>$value</strong><strong>)</strong> : <em>mixed</em> |
+| <strong>public function toArray()</strong> : <em>array</em> |
+| <strong>public function hasChildren()</strong> : <em>mixed</em> |
+| <strong>public function addChild(</strong><em>mixed</em> <strong>$article_data</strong><strong>)</strong> : <em>mixed</em> |
+| <strong>public function getChildArticles()</strong> : <em>Arlima_Article[]</em> |
+| <strong>public function getPublishTime()</strong> : <em>mixed</em> |
+| <strong>public function getCreationTime()</strong> : <em>mixed</em> |
+| <strong>public function getId()</strong> : <em>mixed</em> |
+| <strong>public function getParentIndex()</strong> : <em>mixed</em> |
+| <strong>public function getPostID()</strong> : <em>mixed</em> |
+| <strong>public function getTitle(</strong><em>string</em> <strong>$linebreak_replace=' '</strong><strong>)</strong> : <em>mixed</em> |
+| <strong>public function getContent()</strong> : <em>mixed</em> |
+| <strong>public function canBeRendered()</strong> : <em>bool</em>
+
+Whether or not this article should be rendered.
+It should not be rendered in case...
+... the article is missing both title and content
+... the article is scheduled to be displayed at another time
+... it's not published |
+| <strong>public function getSize()</strong> : <em>mixed</em> |
+| <strong>public function getAttachment()</strong> : <em>mixed</em> |
+| <strong>public function getImageAlignment()</strong> : <em>mixed</em> |
+| <strong>public function getImageSize()</strong> : <em>mixed</em> |
+| <strong>public function getImageURL()</strong> : <em>mixed</em> |
+| <strong>public function hasImage()</strong> : <em>bool</em> |
+| <strong>public function isChild()</strong> : <em>mixed</em> |
+| <strong>public function isScheduled()</strong> : <em>bool</em> |
+| <strong>public function isEmpty()</strong> : <em>bool</em>
+
+Is this article considered empty? No title nor content nor image |
+| <strong>public function isPublished()</strong> : <em>bool</em> |
+| <strong>public function hasPost()</strong> : <em>bool</em> |
+| <strong>public function getURL()</strong> : <em>string</em>
+
+Get the URL of this article which is either the URL of the post connected to the article
+or the option "overridingURL". This function will return an empty string if
+the article does'nt have any URL |
+| <strong>public function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false</strong><strong>)</strong> : <em>string</em>
+
+Get an article option, will return the value of $default if the option does'nt exist |
+| <strong>protected function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval</strong><strong>)</strong> : <em>bool</em>
+
+Will try to parse a schedule-interval-formatted string and determine
+if we're currently in this time interval |
+
