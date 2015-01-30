@@ -78,41 +78,41 @@ Note that you also can use the template function [arlima_load_list](https://gith
 
 | Visibility | Function |
 |:-----------|:---------|
-| public | <strong>public function count()</strong> : <em>int</em> |
-| public | <strong>public function offsetGet(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em> |
-| public | <strong>public function offsetUnset(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em> |
-| public | <strong>public function offsetExists(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em> |
-| public | <strong>public function offsetSet(</strong><em>mixed</em> <strong>$offset</strong>, <em>mixed</em> <strong>$value</strong><strong>)</strong> : <em>mixed</em> |
-| public | <strong>public function toArray()</strong> : <em>array</em> |
-| public | <strong>public function hasChildren()</strong> : <em>mixed</em> |
-| public | <strong>public function addChild(</strong><em>mixed</em> <strong>$article_data</strong><strong>)</strong> : <em>mixed</em> |
-| public | <strong>public function getChildArticles()</strong> : <em>Arlima_Article[]</em> |
-| public | <strong>public function getPublishTime()</strong> : <em>mixed</em> |
-| public | <strong>public function getCreationTime()</strong> : <em>mixed</em> |
-| public | <strong>public function getId()</strong> : <em>mixed</em> |
-| public | <strong>public function getParentIndex()</strong> : <em>mixed</em> |
-| public | <strong>public function getPostID()</strong> : <em>mixed</em> |
-| public | <strong>public function getTitle(</strong><em>string</em> <strong>$linebreak_replace=' '</strong><strong>)</strong> : <em>mixed</em> |
-| public | <strong>public function getContent()</strong> : <em>mixed</em> |
-| public | <strong>public function canBeRendered()</strong> : <em>bool</em><br /><br />Whether or not this article should be rendered.<br />
+| public | <strong>function count()</strong> : <em>int</em></em> |
+| public | <strong>function offsetGet(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em></em> |
+| public | <strong>function offsetUnset(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em></em> |
+| public | <strong>function offsetExists(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em></em> |
+| public | <strong>function offsetSet(</strong><em>mixed</em> <strong>$offset</strong>, <em>mixed</em> <strong>$value</strong><strong>)</strong> : <em>mixed</em></em> |
+| public | <strong>function toArray()</strong> : <em>array</em></em> |
+| public | <strong>function hasChildren()</strong> : <em>mixed</em></em> |
+| public | <strong>function addChild(</strong><em>mixed</em> <strong>$article_data</strong><strong>)</strong> : <em>mixed</em></em> |
+| public | <strong>function getChildArticles()</strong> : <em>Arlima_Article[]</em></em> |
+| public | <strong>function getPublishTime()</strong> : <em>mixed</em></em> |
+| public | <strong>function getCreationTime()</strong> : <em>mixed</em></em> |
+| public | <strong>function getId()</strong> : <em>mixed</em></em> |
+| public | <strong>function getParentIndex()</strong> : <em>mixed</em></em> |
+| public | <strong>function getPostID()</strong> : <em>mixed</em></em> |
+| public | <strong>function getTitle(</strong><em>string</em> <strong>$linebreak_replace=' '</strong><strong>)</strong> : <em>mixed</em></em> |
+| public | <strong>function getContent()</strong> : <em>mixed</em></em> |
+| public | <strong>function canBeRendered()</strong> : <em>bool</em><hr /><em>Whether or not this article should be rendered.<br />
 It should not be rendered in case...<br />
 ... the article is missing both title and content<br />
 ... the article is scheduled to be displayed at another time<br />
-... it's not published |
-| public | <strong>public function getSize()</strong> : <em>mixed</em> |
-| public | <strong>public function getAttachment()</strong> : <em>mixed</em> |
-| public | <strong>public function getImageAlignment()</strong> : <em>mixed</em> |
-| public | <strong>public function getImageSize()</strong> : <em>mixed</em> |
-| public | <strong>public function getImageURL()</strong> : <em>mixed</em> |
-| public | <strong>public function hasImage()</strong> : <em>bool</em> |
-| public | <strong>public function isChild()</strong> : <em>mixed</em> |
-| public | <strong>public function isScheduled()</strong> : <em>bool</em> |
-| public | <strong>public function isEmpty()</strong> : <em>bool</em><br /><br />Is this article considered empty? No title nor content nor image |
-| public | <strong>public function isPublished()</strong> : <em>bool</em> |
-| public | <strong>public function hasPost()</strong> : <em>bool</em> |
-| public | <strong>public function getURL()</strong> : <em>string</em><br /><br />Get the URL of this article which is either the URL of the post connected to the article<br />
+... it's not published</em> |
+| public | <strong>function getSize()</strong> : <em>mixed</em></em> |
+| public | <strong>function getAttachment()</strong> : <em>mixed</em></em> |
+| public | <strong>function getImageAlignment()</strong> : <em>mixed</em></em> |
+| public | <strong>function getImageSize()</strong> : <em>mixed</em></em> |
+| public | <strong>function getImageURL()</strong> : <em>mixed</em></em> |
+| public | <strong>function hasImage()</strong> : <em>bool</em></em> |
+| public | <strong>function isChild()</strong> : <em>mixed</em></em> |
+| public | <strong>function isScheduled()</strong> : <em>bool</em></em> |
+| public | <strong>function isEmpty()</strong> : <em>bool</em><hr /><em>Is this article considered empty? No title nor content nor image</em> |
+| public | <strong>function isPublished()</strong> : <em>bool</em></em> |
+| public | <strong>function hasPost()</strong> : <em>bool</em></em> |
+| public | <strong>function getURL()</strong> : <em>string</em><hr /><em>Get the URL of this article which is either the URL of the post connected to the article<br />
 or the option "overridingURL". This function will return an empty string if<br />
-the article does'nt have any URL |
-| public | <strong>public function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false</strong><strong>)</strong> : <em>string</em><br /><br />Get an article option, will return the value of $default if the option does'nt exist |
-| protected | <strong>protected function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval</strong><strong>)</strong> : <em>bool</em><br /><br />Will try to parse a schedule-interval-formatted string and determine<br />
-if we're currently in this time interval |
+the article does'nt have any URL</em> |
+| public | <strong>function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false</strong><strong>)</strong> : <em>string</em><hr /><em>Get an article option, will return the value of $default if the option does'nt exist</em> |
+| protected | <strong>function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval</strong><strong>)</strong> : <em>bool</em><hr /><em>Will try to parse a schedule-interval-formatted string and determine<br />
+if we're currently in this time interval</em> |
