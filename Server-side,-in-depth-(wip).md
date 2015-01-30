@@ -76,6 +76,8 @@ $list = Arlima_List::builder()->import('http://website.de/feed')->build();
 
 Note that you also can use the template function [arlima_load_list](https://github.com/victorjonsson/Arlima/wiki/Writing-a-custom-page-template#arlima_load_list-id_or_slug-versionfalse-include_future_postfalse---arlima_list).
 
+<strong>function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false)</strong> : <em>string</em><br /><em>Get an article option, will return the value of $default if the option does'nt exist</em>
+
 | Visibility | Function |
 |:-----------|:---------|
 | public | <strong>function addChild(</strong><em>array</em> <strong>$article_data)</strong> : <em>void</em> |
@@ -102,5 +104,5 @@ Note that you also can use the template function [arlima_load_list](https://gith
 | protected | <strong>function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval)</strong> : <em>bool</em><br /><em>Will try to parse a schedule-interval-formatted string and determine if we're currently in the time interval</em> |
 | public | <strong>function isPublished()</strong> : <em>bool</em> |
 | public | <strong>function isScheduled()</strong> : <em>bool</em> |
-| public | <strong>function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false)</strong> : <em>string</em><br /><em>Get an article option, will return the value of $default if the option does'nt exist</em> |
+| public | <strong>function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool/false)</strong> : <em>string</em><br /><em>Get an article option, will return the value of $default if the option does'nt exist</em> |
 | public | <strong>function toArray()</strong> : <em>array</em><br /><em>Get all data of the article as an array</em> |
