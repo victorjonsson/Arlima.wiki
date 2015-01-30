@@ -76,9 +76,8 @@ $list = Arlima_List::builder()->import('http://website.de/feed')->build();
 
 Note that you also can use the template function [arlima_load_list](https://github.com/victorjonsson/Arlima/wiki/Writing-a-custom-page-template#arlima_load_list-id_or_slug-versionfalse-include_future_postfalse---arlima_list).
 
-
 | Visibility | Function |
-|------------|----------|
+|:-----------|:---------|
 | public | strong>public function count()</strong> : <em>int</em |
 | public | strong>public function offsetGet(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em |
 | public | strong>public function offsetUnset(</strong><em>mixed</em> <strong>$offset</strong><strong>)</strong> : <em>mixed</em |
@@ -110,4 +109,3 @@ Note that you also can use the template function [arlima_load_list](https://gith
 | public | strong>public function getURL()</strong> : <em>string</em<br />Get the URL of this article which is either the URL of the post connected to the article<br />or the option "overridingURL". This function will return an empty string if<br />the article does'nt have any URL |
 | public | strong>public function opt(</strong><em>string</em> <strong>$opt</strong>, <em>mixed</em> <strong>$default=bool|false</strong><strong>)</strong> : <em>string</em<br />Get an article option, will return the value of $default if the option does'nt exist |
 | protected | strong>protected function isInScheduledInterval(</strong><em>string</em> <strong>$schedule_interval</strong><strong>)</strong> : <em>bool</em<br />Will try to parse a schedule-interval-formatted string and determine<br />if we're currently in this time interval |
-
