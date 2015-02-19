@@ -1,7 +1,7 @@
 In this document we will go through the different filters you can use to modify the content of an article
 while it's being rendered. All filters has an array with the following variables:
 
-- **article** - Array with [article data](Filters-and-actions#wiki-article-array)
+- **article** - The [article object](Filters-and-actions#wiki-article-array)
 - **post** - Wordpress post object (may be false if no post is connected to the article)
 - **list** - Instance of the Arlima_List object that the article belongs to
 - **content** - Empty string, this is where you put the content that should be accessible in the template
