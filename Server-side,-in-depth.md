@@ -67,7 +67,7 @@ $list = Arlima_List::builder()
               ->fromPage(341)
               ->build();
 
-// Load external list, including future posts
+// Load external list, including future articles
 $list = Arlima_List::builder()
               ->import('http://website.fi/sport/arlima-export/')
               ->includeFutureArticles();
