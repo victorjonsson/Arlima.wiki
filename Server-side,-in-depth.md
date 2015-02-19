@@ -3,7 +3,7 @@ In this document we will go through the integral parts of Arlimas system design 
 **Table of contents**
 
 - [UML](#uml) — The overall design of the core system. 
-- [Conceptual model](#conceptual-model) — What is what and how do they all relate to one another.
+- [Conceptual model](#conceptual-model) — What is what and how do they all relate to one another
 - [Object repositories](#object-repositories) — Managing of CRUD-operations on objects
 - [List builder](#constructing-list-objects) — Putting it all together
 
