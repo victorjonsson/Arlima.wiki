@@ -4,13 +4,14 @@ In this document we will go through the integral parts of Arlimas system design 
 
 - [UML](#uml) — The overall design of the core system. 
 - [Conceptual model](#conceptual-model) — What is what and how do they all relate to one another.
-- [Object repositories](#object-repositories) — Lorem te ipsum
+- [Object repositories](#object-repositories) — Managing of CRUD-operations on objects
 - [List builder](#constructing-list-objects) — Putting it all together
 
+*In addition to this documentation we also have the auto-generated [class docs](lslds) that you can take look at if you really want to dig deep into the code.*
 
 ### UML
 
-Looking at the model below you'll see the design of Arlima at its core. Arlima has two responsibilites on the server side, creation of objects and rendering of lists. Arlima does this with help of the underlying CMS (WordPress) and Mustache. Arlima never interacts directly with these two helper systems, all is handled via the facades `TemplateEngine` and `CMSInterface`
+Looking at the model below you'll see the design of Arlima at its core. Arlima has two responsibilites on the server side, creation of objects and rendering of lists. Arlima does this with help of the underlying CMS (WordPress) and template engine (Mustache). Arlima never interacts directly with these two helper systems, all is handled via the facades `TemplateEngineInterface` and `CMSInterface`
 
 ![UML](uml.png?v3)
 
