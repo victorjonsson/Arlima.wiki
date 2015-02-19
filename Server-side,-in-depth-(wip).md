@@ -25,7 +25,7 @@ In the conceptual model below we try to illustrate some of the entities and how 
 
 ### Object repositories
 
-Lorem te ipsum dolor sit amet...
+Arlima has two repositories that it uses to perform CRUD-operations on objects that is persisted in the data storage provided by the underlying content management system. When wanting to modify any of these objects the repository classes is where you turn to. When rendering lists, on the other hand, you should turn to the list builder. This class is capable of constructing list objects with certain versions ([read more here](lala)) and it also has a built in object cache that might improve the performance.
 
 ![UML, repositories](repos2.png)
 
