@@ -255,8 +255,9 @@ add_filter('arlima_tmpl_width', 'my_arlima_tmpl_width', 10, 2);
 
 <h2 id="wiki-article-array">Article array</h2>
 
-> **NOTICE!** As of version 3.1 the article data is represented as an object instead of an array. Here you can read the [class docs](https://github.com/victorjonsson/Arlima/blob/master/classes/docs.md#class-arlima_article)
-The article array available in the filter callbacks and article templates (all variables may be undefined). The class implements ArrayAccess and Countable and can therefor still be used as an array (this may however become deprecated in the future)*
+> **NOTICE!** As of version 3.1 the article data is represented as an object instead of an array. Here you can read the [class docs](https://github.com/victorjonsson/Arlima/blob/master/classes/docs.md#class-arlima_article). The class implements ArrayAccess and Countable and can therefor still be used as an array (this may however become deprecated in the future)
+
+The article array available in the filter callbacks and article templates (all variables may be undefined).
 
 ```js
 'id' => 0, // Article id
