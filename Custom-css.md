@@ -17,7 +17,7 @@ The CSS-files declared using this filter will become enqueued on front end by Ar
 
 ```php
 add_filter('arlima_template_stylesheets', function($files) {
-    if( is_admin() )
+    if( !is_admin() )
         return false; // don't let arlima enqueue any styles on front end
 
     $files[] = get_stylesheet_directory_uri() . '/arlima-styles.css';
