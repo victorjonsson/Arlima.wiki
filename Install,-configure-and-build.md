@@ -8,8 +8,7 @@ Here's what you need to do if you want to contribute to the Arlima project.
 Now you can call the grunt tasks for Arlima!
 
 ```                               
- current-version  Get current version                                          
-        composer  Update composer                                              
+ current-version  Get current version                                                   
   change-version  Bump up the version number, or change version name by adding 
                   --new-version=3.1.0                                          
      validate-js  Check that we're not doing anything wrong in our javascripts 
