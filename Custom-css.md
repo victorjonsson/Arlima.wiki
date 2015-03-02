@@ -11,4 +11,16 @@ function my_arlima_css($files) {
 add_filter('arlima_template_stylesheets', 'my_arlima_css');
 ```
 
-<hr />
+#### As of version 3.1.*
+
+The CSS-files declared using this filter will become enqueued on front end by Arlima. To prevent this you can return false from the filter callback. Example:
+
+```php
+add_filter('arlima_template_stylesheets', function($files) {
+    if( is_admin() )
+        return false; // don't let arlima enqueue any styles on front end
+
+    $files[] = get_stylesheet_directory_uri() . '/arlima-styles.css';
+    return $files;
+});
+```
