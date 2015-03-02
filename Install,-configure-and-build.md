@@ -9,18 +9,21 @@ Now you can call the grunt tasks for Arlima!
 
 ```                               
  current-version  Get current version                                          
+        composer  Update composer                                              
   change-version  Bump up the version number, or change version name by adding 
                   --new-version=3.1.0                                          
      validate-js  Check that we're not doing anything wrong in our javascripts 
         build-js  Alias for "validate-js", "current-version", "concat",        
                   "uglify", "change-version" tasks.                            
+     create-docs  Create markdown-formatted class documentation in             
+                  classes/docs.md                                              
          phpunit  Run phpUnit tests                                            
     localization  Translate .pot-files                                         
  validate-readme  Validate readme.txt                                          
   create-release  Copy source code to release directory                        
-         default  Alias for "phpunit", "validate-js", "validate-readme",       
-                  "change-version", "localization", "less", "concat", "uglify" 
-                  tasks. 
+         default  Alias for "composer", "phpunit", "validate-js",              
+                  "validate-readme", "change-version", "localization",         
+                  "create-docs", "less", "concat", "uglify" tasks.
 ```
 
 ### PHPunit
