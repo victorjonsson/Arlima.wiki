@@ -11,7 +11,7 @@ function my_arlima_css($files) {
 add_filter('arlima_template_stylesheets', 'my_arlima_css');
 ```
 
-#### As of version 3.1.*
+#### As of version 3.1.* (3.1.beta.35)
 
 The CSS-files declared using this filter will become enqueued on front end by Arlima. To prevent this you can return false from the filter callback. Example:
 
