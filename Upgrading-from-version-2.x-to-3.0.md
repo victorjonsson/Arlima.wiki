@@ -7,7 +7,9 @@ The major changes in the new version can be boiled down to the following:
 - Some major refactoring of the javascript code in the list manager
 - All previously deprecated functions and arguments are now removed.
 
-There should not be any problems to upgrade form version 2.x to 3.0 as long as you don't have custom code that interacts with Arlima, here's what you need to look into if that is the case:
+**The first stable version of Arlima 3.1 will be released some time during the spring of 2015**
+
+There should not be any problems to upgrade form version 2.x to 3.1 as long as you don't have custom code that interacts with Arlima, here's what you need to look into if that is the case:
 
 **Article templates** has to be re-written following the Mustache syntax. You can take a look at article.tmpl shipped with the plugin to get you going. [Click here for more info](https://github.com/victorjonsson/Arlima/wiki/Custom-article-templates)
 
