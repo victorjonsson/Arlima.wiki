@@ -26,6 +26,6 @@ else:
       <?php arlima_render_list($current_list, array('section'=>$i, 'width'=>$connection['attr']['width'])) ?>
     </div>
   <?php endfor;
-endif; ?>
-<?php the_footer(); ?>
+endif; 
+the_footer();
 ```
